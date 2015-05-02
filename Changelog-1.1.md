@@ -54,8 +54,8 @@ hitchance and shootrange
 	* ItemType.getHitChange(self)
 	* ItemType.getRequiredLevel(self)
 	* ItemType.getShootRange(self)
-	* ItemType.getLastLogout(self)
 	* Monster.isInSpawnRange(self[, position])
+	* Player.getLastLogout(self)
 * Removed function
 	* Monster.despawn(self)
 		* removed in favor of Monster.isInSpawnRange
