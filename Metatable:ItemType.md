@@ -9,6 +9,7 @@ No description available at the moment.
 [getDecayId()](#getDecayId{})  
 [getDefense()](#getDefense{})  
 [getDescription()](#getDescription{})  
+[getDestroyId()](#getDestroyId{})  
 [getElementDamage()](#getElementDamage{})  
 [getElementType()](#getElementType{})  
 [getExtraDefense()](#getExtraDefense{})  
@@ -162,6 +163,20 @@ local itemtype = ItemType(...)
 itemtype:getDescription()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getDestroyId{}"/>
+###### getDestroyId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local itemtype = ItemType(...)
+itemtype:getDestroyId()
+```
+> **Added in version:** 1.2
 
 ***
 
