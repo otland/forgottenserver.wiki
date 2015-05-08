@@ -1,10 +1,12 @@
 =====================
 #### Engine
+* Fixed a bug with conjured items not decaying
 * Fixed a potential memory leak when reloading monsters
 
 #### Features
 
 #### Source code
+* Updated pugixml to version 1.6
 
 #### Script interface
 * New functions
