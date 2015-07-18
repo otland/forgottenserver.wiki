@@ -1,6 +1,8 @@
 =====================
 #### Engine
 * Decreased memory footprint of static tiles that only have ground
+* Refactored network stack with optimizations to the output message pool
+* Fixed packet ordering when a network message is re-queued due to pending write
 * Fixed a bug with conjured items not decaying
 * Fixed potential race conditions in dispatcher and scheduler when shutting down
 * Fixed a potential memory leak when reloading monsters
