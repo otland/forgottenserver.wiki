@@ -12,6 +12,7 @@
 
 #### Source code
 * Updated pugixml to version 1.6
+* Use of newer boost features requires at least boost 1.53.0 to compile
 
 #### Script interface
 * New functions
