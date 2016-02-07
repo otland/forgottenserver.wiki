@@ -20,8 +20,6 @@
 * Consider major changes to map, tile and item structures to decrease memory usage
   * must not negatively affect the performance of Map::getSpectatorsInternal, Map::getPathMatching, Map::getTile or ProtocolGame::GetTileDescription
 * Update all log messages to be consistent
-* ~~Rename data members not to use "m_"-style names~~
-  * use this-> to avoid conflicting names
 * Rename functions and variables that begin with underscore as they are reserved
 * Move old Lua functions to compat.lua
 * Move commands to talkactions
