@@ -1,18 +1,22 @@
 =====================
 #### Engine
+* Lots of optimizations all over the place
 * Decreased memory footprint of static tiles that only have ground
 * Refactored network stack with optimizations to the output message pool
+* Fixed multiple issues with normal random distribution
 * Fixed packet ordering when a network message is re-queued due to pending write
 * Fixed a bug with conjured items not decaying
 * Fixed potential race conditions in dispatcher and scheduler when shutting down
 * Fixed a potential memory leak when reloading monsters
+* Fixed a memory leak when reloading quests
 
 #### Features
 * Automatically mount when leaving protection zone if player was mounted when entering protection zone
 
 #### Source code
-* Updated pugixml to version 1.6
+* Updated pugixml to version 1.7
 * Use of newer boost features requires at least boost 1.53.0 to compile
+* Renamed data members to not use "m_"-style names
 
 #### Script interface
 * New functions
@@ -20,4 +24,6 @@
 
 #### Data pack
 * Added destroyTo attribute to items.xml, which is the item id that an item can be destroyed to
+* Lots of updates to spells and weapons
+* Fixed a bug with quests.lua
 * Fixed a bug with the create_item talk action that was preventing creation of empty fluid containers
