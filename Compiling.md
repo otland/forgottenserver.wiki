@@ -23,6 +23,7 @@ The following libraries are required to compile The Forgotten Server:
 * [GMP](http://gmplib.org/)
 * [Lua](http://www.lua.org/)
 * [MySQL C connector](http://dev.mysql.com/downloads/connector/c/)
+* [PugiXML](http://pugixml.org/)
 
 Once you have installed all the libraries, create a directory with the name "build" in the root directory of the forgottenserver directory that you downloaded using Git. Now target the parent directory from the build directory using CMake to generate the build files. If you are using the CMake GUI, it could look like this:
 
