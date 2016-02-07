@@ -19,10 +19,10 @@ To compile the required libraries and The Forgotten Server, you will need a comp
 You will have to install [CMake](http://www.cmake.org/) to generate build files for your compiler.
 
 The following libraries are required to compile The Forgotten Server:
-* [Boost](http://boost.org/)
-* [GMP](http://gmplib.org/)
+* [Boost](https://boost.org/)
+* [GMP](https://gmplib.org/)
 * [Lua](http://www.lua.org/)
-* [MySQL C connector](http://dev.mysql.com/downloads/connector/c/)
+* [MySQL C connector](https://dev.mysql.com/downloads/connector/c/)
 * [PugiXML](http://pugixml.org/)
 
 Once you have installed all the libraries, create a directory with the name "build" in the root directory of the forgottenserver directory that you downloaded using Git. Now target the parent directory from the build directory using CMake to generate the build files. If you are using the CMake GUI, it could look like this:
