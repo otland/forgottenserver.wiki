@@ -6,7 +6,7 @@ Homebrew is a package manager for Mac OS X. It uses formulae scripts to compile 
 
 Open a Terminal window and run:
 
-	$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+	$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ##### 1.2. Installing software and libraries
 
@@ -14,7 +14,7 @@ The following command will install Git, CMake and the libraries used by The Forg
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	$ brew install git cmake gmp mysql-connector-c luajit boost
+	$ brew install git cmake gmp mysql-connector-c luajit boost pugixml
 
 #### 2. Download the source code
 
