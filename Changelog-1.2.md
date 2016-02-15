@@ -6,6 +6,7 @@
 * Fixed multiple issues with normal random distribution
 * Fixed packet ordering when a network message is re-queued due to pending write
 * Fixed a bug with conjured items not decaying
+* Fixed a bug where players would get protection zone lock in PVP zones
 * Fixed potential race conditions in dispatcher and scheduler when shutting down
 * Fixed a potential memory leak when reloading monsters
 * Fixed a memory leak when reloading quests
@@ -14,7 +15,7 @@
 * Automatically mount when leaving protection zone if player was mounted when entering protection zone
 
 #### Source code
-* Updated pugixml to version 1.7
+* Moved pugixml from the repository to TFS SDK
 * Use of newer boost features requires at least boost 1.53.0 to compile
 * Renamed data members to not use "m_"-style names
 
@@ -24,6 +25,7 @@
 
 #### Data pack
 * Added destroyTo attribute to items.xml, which is the item id that an item can be destroyed to
-* Lots of updates to spells and weapons
+* Lots of updates to items, spells and weapons
+* Fixed a few issues with disintegrate rune
 * Fixed a bug with quests.lua
 * Fixed a bug with the create_item talk action that was preventing creation of empty fluid containers
