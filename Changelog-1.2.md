@@ -3,8 +3,10 @@
 * Lots of optimizations all over the place
 * Decreased memory footprint of static tiles that only have ground
 * Refactored network stack with optimizations to the output message pool
+* Guild ranks are no longer limited to 3 entries
 * Fixed multiple issues with normal random distribution
 * Fixed packet ordering when a network message is re-queued due to pending write
+* Fixed a few bugs with summons
 * Fixed a bug with conjured items not decaying
 * Fixed a bug where players would get protection zone lock in PVP zones
 * Fixed potential race conditions in dispatcher and scheduler when shutting down
@@ -13,11 +15,13 @@
 
 #### Features
 * Automatically mount when leaving protection zone if player was mounted when entering protection zone
+* Two factor authentication using TOTP (Time-based One-time Password)
 
 #### Source code
 * Moved pugixml from the repository to TFS SDK
 * Use of newer boost features requires at least boost 1.53.0 to compile
 * Renamed data members to not use "m_"-style names
+* Removed use of underscore in front of variable names
 
 #### Script interface
 * New functions
