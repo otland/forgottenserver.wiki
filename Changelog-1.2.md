@@ -15,7 +15,7 @@
 
 #### Features
 * Automatically mount when leaving protection zone if player was mounted when entering protection zone
-* Two factor authentication using TOTP (Time-based One-time Password)
+* [[Two factor authentication using TOTP (Time-based One-time Password)|Two-factor-authentication]]
 
 #### Source code
 * Moved pugixml from the repository to TFS SDK
