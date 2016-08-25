@@ -18,6 +18,7 @@ local creature = Creature(name)
 [getDamageMap()](#getDamageMap{})  
 [getDescription(distance)](#getDescription{distance})  
 [getDirection()](#getDirection{})  
+[getEvents()](#getEvents{})  
 [getFollowCreature()](#getFollowCreature{})  
 [getHealth()](#getHealth{})  
 [getId()](#getId{})  
@@ -214,6 +215,20 @@ creature:getDescription(1)
 ```Lua
 local creature = Creature(...)
 creature:getDirection()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getEvents{}"/>
+###### getEvents()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+creature:getEvents()
 ```
 > **Added in version:** 1.0
 
