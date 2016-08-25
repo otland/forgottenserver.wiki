@@ -230,7 +230,7 @@ creature:getDirection()
 local creature = Creature(...)
 creature:getEvents()
 ```
-> **Added in version:** 1.0
+> **Added in version:** 1.2
 
 ***
 
