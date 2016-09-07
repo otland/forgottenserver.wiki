@@ -29,6 +29,7 @@
 
 #### Data pack
 * Added destroyTo attribute to items.xml, which is the item id that an item can be destroyed to
+* Added support for `max` attribute to monster summon tags
 * Lots of updates to items, spells and weapons
 * Fixed a few issues with disintegrate rune
 * Fixed a bug with quests.lua
