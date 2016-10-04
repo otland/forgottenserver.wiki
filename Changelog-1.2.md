@@ -14,6 +14,7 @@
 * Fixed a memory leak when reloading quests
 
 #### Features
+* Game protocol 10.98 support
 * Automatically mount when leaving protection zone if player was mounted when entering protection zone
 * [[Two factor authentication using TOTP (Time-based One-time Password)|Two-factor-authentication]]
 
