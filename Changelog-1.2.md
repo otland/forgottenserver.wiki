@@ -27,6 +27,15 @@
 #### Script interface
 * New functions
 	* ItemType.getDestroyId(self)
+	* Creature.getEvents(self, type)
+	* Player.getBaseMaxHealth(self)
+	* Player.getBaseMaxMana(self)
+	* Player.addOfflineTrainingTime(self, time)
+	* Player.getOfflineTrainingTime(self)
+	* Player.removeOfflineTrainingTime(self, time)
+	* Player.addOfflineTrainingTries(self, skillType, tries)
+	* Player.getOfflineTrainingSkill(self)
+	* Player.setOfflineTrainingSkill(self, skillId)
 
 #### Data pack
 * Added destroyTo attribute to items.xml, which is the item id that an item can be destroyed to
