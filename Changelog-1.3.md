@@ -1,5 +1,6 @@
 =====================
 #### Engine
+* Updated party share experience formula
 
 #### Features
 
@@ -8,3 +9,4 @@
 #### Script interface
 
 #### Data pack
+* Updated potions script
