@@ -23,7 +23,7 @@ Git will be used to download the source code, and CMake will be used to generate
 #### 3. Generate the build files
 
 	$ cd forgottenserver
-	$ mkdir build && cd build
+	$ mkdir build; cd build
 	$ cmake ..
 
 #### 4. Build
