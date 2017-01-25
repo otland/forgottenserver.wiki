@@ -24,8 +24,6 @@
 * Move old Lua functions to compat.lua
 * Move commands to talkactions
 * onStepIn/onStepOut return value should matter, return false should cancel the step, default to return true
-* Idle state for NPCs
-	* there is no reason for NPCs to walk or talk if no one is there to see it
 * Support custom RSA keys
 	* IP Changers must support this, should be supported by the otserv:// specifier, the public key could be specified after version, e.g.:
 		* otserv://shadowcores.twifysoft.net/7171/1041/**publickey**
