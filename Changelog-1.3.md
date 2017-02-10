@@ -24,4 +24,3 @@
 * Updated potions script
 * Updated monsters
 * Moved illusion and summon creature spells to Lua
-* Moved `/raid` and `/reload` talkactions to Lua
