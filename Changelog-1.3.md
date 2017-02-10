@@ -2,6 +2,7 @@
 #### Engine
 * Updated party share experience formula
 * Fixed debug assertions when using mount on unsupported outfit
+* Moved remaining commands to talkactions and dropped support.
 
 #### Features
 * Added POSIX signal handling
