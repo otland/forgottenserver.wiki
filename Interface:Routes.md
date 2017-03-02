@@ -31,7 +31,7 @@ The routes interface was added in order to allow external web application to que
 <a name="AuthenticatoronSessionClose"/>
 ###### Authenticator:onSessionClose(session)
 > **Description:** This event runs every time a remote peer closes the connection and terminates the session.
-> **Parameters:** <ul><li>session - a table that represents the remote peer's session._</li></ul>
+> **Parameters:** <ul><li>session - a table that represents the remote peer's session.</li></ul>
 > **Accepted return values:** nil
 >
 **Example:** 
