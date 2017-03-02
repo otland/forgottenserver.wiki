@@ -2,6 +2,7 @@ HTTP API routes
 The routes interface was added in order to allow external web application to query and mutate internal game state via a REST API. By default the REST server is started on port 7174 and is only bound to localhost. It is possible to change these via config.lua, however make sure that if you do you know what you're doing. It is recommended that you run this API behind a reverse proxy (e.g. nginx) to provide TLS and rate limiting.
 ###Available events:
 [Authenticator:hasPermissions(session, permissions)](#AuthenticatorhasPermissions)
+
 [Authenticator:onSessionClose()](#AuthenticatoronSessionClose)
 
 
