@@ -70,3 +70,96 @@ responder:setResponseBody(body)
 
 
 ***
+
+<a name="respondergetRequestField()"/>
+###### responder:getRequestField(fieldName)
+> **Description:** Retrieves the value of the HTTP header field fieldName
+
+> **Parameters:** fieldName - string containing the name of the HTTP header field.
+
+> **Returns:** string with the HTTP field value 
+> **Example:** 
+```Lua
+local contentType = responder:getRequestField('Content-Type')
+```
+> **Added in version:** 1.3
+
+***
+
+<a name="respondersetResponseField()"/>
+###### responder:setResponseField(fieldName, fieldValue)
+> **Description:** Sets the value of the HTTP header field fieldName with value fieldValue
+
+> **Parameters:**
+>
+> fieldName - string containing the name of the HTTP header field.
+>
+> fieldValue - string containing the value of the HTTP header field.
+
+> **Returns:** N/A 
+> **Example:** 
+>```Lua
+>responder:setResponseField("Content-type", "application/json")
+>```
+> **Added in version:** 1.3
+
+***
+
+<a name="respondergetRequestMethod()"/>
+###### responder:getRequestMethod()
+> **Description:** Retrieves the HTTP request method(e.g. GET, POST)
+>
+> **Parameters:** N/A
+>
+> **Returns:** string containing the HTTP request method
+>
+> **Example:** 
+>```Lua
+> local method = responder:getRequestMethod()
+> if (method ~= 'GET')
+> 	return
+> end
+>```
+> **Added in version:** 1.3
+
+
+***
+
+
+<a name="respondersetResponseStatus()"/>
+###### responder:setResponseStatus(status, reason)
+> **Description:** Sets the value of the HTTP header field fieldName with value fieldValue
+
+> **Parameters:**
+>
+> status - number containing a RFC 7230 defined HTTP response status code.
+>
+> fieldValue - string containing the reason for the provided status code.
+
+> **Returns:** N/A 
+> **Example:** 
+>```Lua
+> responder:setResponseStatus(200, 'OK')
+>```
+> **Added in version:** 1.3
+
+***
+
+<a name="respondergetRequestURL()"/>
+###### responder:getRequestURL()
+> **Description:** Retrieves the HTTP request URL.
+
+> **Parameters:** N/A
+
+> **Returns:** string containing the HTTP request URL
+> **Example:** 
+>```Lua
+> local url = responder:getRequestMethod()
+> if (url ~= '/players')
+> 	return
+> end
+>```
+> **Added in version:** 1.3
+
+
+***
