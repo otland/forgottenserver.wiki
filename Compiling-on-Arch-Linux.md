@@ -9,7 +9,7 @@ Git will be used to download the source code, and CMake will be used to generate
 
 #### 2. Download the source code
 
-	$ git clone https://github.com/otland/forgottenserver.git
+	$ git clone --recursive https://github.com/otland/forgottenserver.git
 
 #### 3. Generate the build files
 
