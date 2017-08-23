@@ -14,7 +14,7 @@ The following command will install Git, CMake and the libraries used by The Forg
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	$ brew install git cmake gmp mysql-connector-c luajit boost pugixml
+	$ brew install git cmake gmp mysql-connector-c luajit boost pugixml pkg-config
 
 #### 2. Download the source code
 
