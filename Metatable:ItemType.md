@@ -1,47 +1,48 @@
 No description available at the moment.
-###Available methods:
-[getArmor()](#getArmor{})  
-[getArticle()](#getArticle{})  
-[getAttack()](#getAttack{})  
-[getCapacity()](#getCapacity{})  
-[getCharges()](#getCharges{})  
-[getClientId()](#getClientId{})  
-[getDecayId()](#getDecayId{})  
-[getDefense()](#getDefense{})  
-[getDescription()](#getDescription{})  
-[getDestroyId()](#getDestroyId{})  
-[getElementDamage()](#getElementDamage{})  
-[getElementType()](#getElementType{})  
-[getExtraDefense()](#getExtraDefense{})  
-[getFluidSource()](#getFluidSource{})  
-[getHitChance()](#getHitChance{})  
-[getId()](#getId{})  
-[getName()](#getName{})  
-[getPluralName()](#getPluralName{})  
-[getRequiredLevel()](#getRequiredLevel{})  
-[getShootRange()](#getShootRange{})  
-[getSlotPosition()](#getSlotPosition{})  
-[getTransformDeEquipId()](#getTransformDeEquipId{})  
-[getTransformEquipId()](#getTransformEquipId{})  
-[getType()](#getType{})  
-[getWeaponType()](#getWeaponType{})  
-[getWeight([count = 1])](#getWeight{[count = 1]})  
-[hasSubType()](#hasSubType{})  
-[isContainer()](#isContainer{})  
-[isCorpse()](#isCorpse{})  
-[isDoor()](#isDoor{})  
-[isFluidContainer()](#isFluidContainer{})  
-[isMovable()](#isMovable{})  
-[isReadable()](#isReadable{})  
-[isRune()](#isRune{})  
-[isStackable()](#isStackable{})  
-[isWritable()](#isWritable{})  
+### Available methods:
+[getArmor()](#getArmor)  
+[getArticle()](#getArticle)  
+[getAttack()](#getAttack)  
+[getCapacity()](#getCapacity)  
+[getCharges()](#getCharges)  
+[getClientId()](#getClientId)  
+[getDecayId()](#getDecayId)  
+[getDefense()](#getDefense)  
+[getDescription()](#getDescription)  
+[getDestroyId()](#getDestroyId)  
+[getElementDamage()](#getElementDamage)  
+[getElementType()](#getElementType)  
+[getExtraDefense()](#getExtraDefense)  
+[getFluidSource()](#getFluidSource)  
+[getHitChance()](#getHitChance)  
+[getId()](#getId)  
+[getName()](#getName)  
+[getPluralName()](#getPluralName)  
+[getRequiredLevel()](#getRequiredLevel)  
+[getShootRange()](#getShootRange)  
+[getSlotPosition()](#getSlotPosition)  
+[getTransformDeEquipId()](#getTransformDeEquipId)  
+[getTransformEquipId()](#getTransformEquipId)  
+[getType()](#getType)  
+[getWeaponType()](#getWeaponType)  
+[getWeight(count = 1)](#getWeight)  
+[hasSubType()](#hasSubType)  
+[isContainer()](#isContainer)  
+[isCorpse()](#isCorpse)  
+[isDoor()](#isDoor)  
+[isFluidContainer()](#isFluidContainer)  
+[isMovable()](#isMovable)  
+[isReadable()](#isReadable)  
+[isRune()](#isRune)  
+[isStackable()](#isStackable)  
+[isWritable()](#isWritable)  
 
 
 ***
 
-<a name="getArmor{}"/>
-###### getArmor()
+<a name="getArmor"/>
+
+##### getArmor()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -54,8 +55,9 @@ itemtype:getArmor()
 
 ***
 
-<a name="getArticle{}"/>
-###### getArticle()
+<a name="getArticle"/>
+
+##### getArticle()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -68,8 +70,9 @@ itemtype:getArticle()
 
 ***
 
-<a name="getAttack{}"/>
-###### getAttack()
+<a name="getAttack"/>
+
+##### getAttack()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -82,8 +85,9 @@ itemtype:getAttack()
 
 ***
 
-<a name="getCapacity{}"/>
-###### getCapacity()
+<a name="getCapacity"/>
+
+##### getCapacity()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -96,8 +100,9 @@ itemtype:getCapacity()
 
 ***
 
-<a name="getCharges{}"/>
-###### getCharges()
+<a name="getCharges"/>
+
+##### getCharges()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -110,8 +115,9 @@ itemtype:getCharges()
 
 ***
 
-<a name="getClientId{}"/>
-###### getClientId()
+<a name="getClientId"/>
+
+##### getClientId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -124,8 +130,9 @@ itemtype:getClientId()
 
 ***
 
-<a name="getDecayId{}"/>
-###### getDecayId()
+<a name="getDecayId"/>
+
+##### getDecayId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -138,8 +145,9 @@ itemtype:getDecayId()
 
 ***
 
-<a name="getDefense{}"/>
-###### getDefense()
+<a name="getDefense"/>
+
+##### getDefense()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -152,8 +160,9 @@ itemtype:getDefense()
 
 ***
 
-<a name="getDescription{}"/>
-###### getDescription()
+<a name="getDescription"/>
+
+##### getDescription()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -166,8 +175,9 @@ itemtype:getDescription()
 
 ***
 
-<a name="getDestroyId{}"/>
-###### getDestroyId()
+<a name="getDestroyId"/>
+
+##### getDestroyId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -180,8 +190,9 @@ itemtype:getDestroyId()
 
 ***
 
-<a name="getElementDamage{}"/>
-###### getElementDamage()
+<a name="getElementDamage"/>
+
+##### getElementDamage()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -194,8 +205,9 @@ itemtype:getElementDamage()
 
 ***
 
-<a name="getElementType{}"/>
-###### getElementType()
+<a name="getElementType"/>
+
+##### getElementType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -208,8 +220,9 @@ itemtype:getElementType()
 
 ***
 
-<a name="getExtraDefense{}"/>
-###### getExtraDefense()
+<a name="getExtraDefense"/>
+
+##### getExtraDefense()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -222,8 +235,9 @@ itemtype:getExtraDefense()
 
 ***
 
-<a name="getFluidSource{}"/>
-###### getFluidSource()
+<a name="getFluidSource"/>
+
+##### getFluidSource()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -236,8 +250,9 @@ itemtype:getFluidSource()
 
 ***
 
-<a name="getHitChance{}"/>
-###### getHitChance()
+<a name="getHitChance"/>
+
+##### getHitChance()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -250,8 +265,9 @@ itemtype:getHitChance()
 
 ***
 
-<a name="getId{}"/>
-###### getId()
+<a name="getId"/>
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -264,8 +280,9 @@ itemtype:getId()
 
 ***
 
-<a name="getName{}"/>
-###### getName()
+<a name="getName"/>
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -278,8 +295,9 @@ itemtype:getName()
 
 ***
 
-<a name="getPluralName{}"/>
-###### getPluralName()
+<a name="getPluralName"/>
+
+##### getPluralName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -292,8 +310,9 @@ itemtype:getPluralName()
 
 ***
 
-<a name="getRequiredLevel{}"/>
-###### getRequiredLevel()
+<a name="getRequiredLevel"/>
+
+##### getRequiredLevel()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -306,8 +325,9 @@ itemtype:getRequiredLevel()
 
 ***
 
-<a name="getShootRange{}"/>
-###### getShootRange()
+<a name="getShootRange"/>
+
+##### getShootRange()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -320,8 +340,9 @@ itemtype:getShootRange()
 
 ***
 
-<a name="getSlotPosition{}"/>
-###### getSlotPosition()
+<a name="getSlotPosition"/>
+
+##### getSlotPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -334,8 +355,9 @@ itemtype:getSlotPosition()
 
 ***
 
-<a name="getTransformDeEquipId{}"/>
-###### getTransformDeEquipId()
+<a name="getTransformDeEquipId"/>
+
+##### getTransformDeEquipId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -348,8 +370,9 @@ itemtype:getTransformDeEquipId()
 
 ***
 
-<a name="getTransformEquipId{}"/>
-###### getTransformEquipId()
+<a name="getTransformEquipId"/>
+
+##### getTransformEquipId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -362,8 +385,9 @@ itemtype:getTransformEquipId()
 
 ***
 
-<a name="getType{}"/>
-###### getType()
+<a name="getType"/>
+
+##### getType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -376,8 +400,9 @@ itemtype:getType()
 
 ***
 
-<a name="getWeaponType{}"/>
-###### getWeaponType()
+<a name="getWeaponType"/>
+
+##### getWeaponType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -390,8 +415,9 @@ itemtype:getWeaponType()
 
 ***
 
-<a name="getWeight{[count = 1]}"/>
-###### getWeight([count = 1])
+<a name="getWeight"/>
+
+##### getWeight([count = 1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_count_ - _(optional, default: 1)_</li></ul>
 > **Returns:** N/A  
@@ -404,8 +430,9 @@ itemtype:getWeight(1)
 
 ***
 
-<a name="hasSubType{}"/>
-###### hasSubType()
+<a name="hasSubType"/>
+
+##### hasSubType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -418,8 +445,9 @@ itemtype:hasSubType()
 
 ***
 
-<a name="isContainer{}"/>
-###### isContainer()
+<a name="isContainer"/>
+
+##### isContainer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -432,8 +460,9 @@ itemtype:isContainer()
 
 ***
 
-<a name="isCorpse{}"/>
-###### isCorpse()
+<a name="isCorpse"/>
+
+##### isCorpse()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -446,8 +475,9 @@ itemtype:isCorpse()
 
 ***
 
-<a name="isDoor{}"/>
-###### isDoor()
+<a name="isDoor"/>
+
+##### isDoor()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -460,8 +490,9 @@ itemtype:isDoor()
 
 ***
 
-<a name="isFluidContainer{}"/>
-###### isFluidContainer()
+<a name="isFluidContainer"/>
+
+##### isFluidContainer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -474,8 +505,9 @@ itemtype:isFluidContainer()
 
 ***
 
-<a name="isMovable{}"/>
-###### isMovable()
+<a name="isMovable"/>
+
+##### isMovable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -488,8 +520,9 @@ itemtype:isMovable()
 
 ***
 
-<a name="isReadable{}"/>
-###### isReadable()
+<a name="isReadable"/>
+
+##### isReadable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -502,8 +535,9 @@ itemtype:isReadable()
 
 ***
 
-<a name="isRune{}"/>
-###### isRune()
+<a name="isRune"/>
+
+##### isRune()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -516,8 +550,9 @@ itemtype:isRune()
 
 ***
 
-<a name="isStackable{}"/>
-###### isStackable()
+<a name="isStackable"/>
+
+##### isStackable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -530,8 +565,9 @@ itemtype:isStackable()
 
 ***
 
-<a name="isWritable{}"/>
-###### isWritable()
+<a name="isWritable"/>
+
+##### isWritable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
