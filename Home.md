@@ -10,7 +10,7 @@
 * [[Ubuntu|Compiling-on-Ubuntu]]  
 * [[Windows|Compiling-on-Windows]]  
 
-**[Scripting](wiki/Script-Interface)**: 
+**[Scripting](wiki/Script-Interface)**: The scripting interface in TFS is supported by the Lua language where you can customize the server with scripts.
 * [[actions|Interface:Actions]]  
 * [[chat channels|Interface:Chat Channel Events]]  
 * [[creature scripts|Interface:Creature Events]]  
