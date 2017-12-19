@@ -51,7 +51,7 @@ No description available at the moment.
 local itemtype = ItemType(...)
 itemtype:getArmor()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -66,7 +66,7 @@ itemtype:getArmor()
 local itemtype = ItemType(...)
 itemtype:getArticle()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -81,7 +81,7 @@ itemtype:getArticle()
 local itemtype = ItemType(...)
 itemtype:getAttack()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -96,7 +96,7 @@ itemtype:getAttack()
 local itemtype = ItemType(...)
 itemtype:getCapacity()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -111,7 +111,7 @@ itemtype:getCapacity()
 local itemtype = ItemType(...)
 itemtype:getCharges()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -126,7 +126,7 @@ itemtype:getCharges()
 local itemtype = ItemType(...)
 itemtype:getClientId()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -141,7 +141,7 @@ itemtype:getClientId()
 local itemtype = ItemType(...)
 itemtype:getDecayId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -156,7 +156,7 @@ itemtype:getDecayId()
 local itemtype = ItemType(...)
 itemtype:getDefense()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -171,7 +171,7 @@ itemtype:getDefense()
 local itemtype = ItemType(...)
 itemtype:getDescription()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -186,7 +186,7 @@ itemtype:getDescription()
 local itemtype = ItemType(...)
 itemtype:getDestroyId()
 ```
-> **Added in version:** 1.2
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.2
 
 ***
 
@@ -201,7 +201,7 @@ itemtype:getDestroyId()
 local itemtype = ItemType(...)
 itemtype:getElementDamage()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -216,7 +216,7 @@ itemtype:getElementDamage()
 local itemtype = ItemType(...)
 itemtype:getElementType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -231,7 +231,7 @@ itemtype:getElementType()
 local itemtype = ItemType(...)
 itemtype:getExtraDefense()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -246,7 +246,7 @@ itemtype:getExtraDefense()
 local itemtype = ItemType(...)
 itemtype:getFluidSource()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -261,7 +261,7 @@ itemtype:getFluidSource()
 local itemtype = ItemType(...)
 itemtype:getHitChance()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -276,7 +276,7 @@ itemtype:getHitChance()
 local itemtype = ItemType(...)
 itemtype:getId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -291,7 +291,7 @@ itemtype:getId()
 local itemtype = ItemType(...)
 itemtype:getName()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -306,7 +306,7 @@ itemtype:getName()
 local itemtype = ItemType(...)
 itemtype:getPluralName()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -321,7 +321,7 @@ itemtype:getPluralName()
 local itemtype = ItemType(...)
 itemtype:getRequiredLevel()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -336,7 +336,7 @@ itemtype:getRequiredLevel()
 local itemtype = ItemType(...)
 itemtype:getShootRange()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -351,7 +351,7 @@ itemtype:getShootRange()
 local itemtype = ItemType(...)
 itemtype:getSlotPosition()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -366,7 +366,7 @@ itemtype:getSlotPosition()
 local itemtype = ItemType(...)
 itemtype:getTransformDeEquipId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -381,7 +381,7 @@ itemtype:getTransformDeEquipId()
 local itemtype = ItemType(...)
 itemtype:getTransformEquipId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -396,7 +396,7 @@ itemtype:getTransformEquipId()
 local itemtype = ItemType(...)
 itemtype:getType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -411,7 +411,7 @@ itemtype:getType()
 local itemtype = ItemType(...)
 itemtype:getWeaponType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -426,7 +426,7 @@ itemtype:getWeaponType()
 local itemtype = ItemType(...)
 itemtype:getWeight(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -441,7 +441,7 @@ itemtype:getWeight(1)
 local itemtype = ItemType(...)
 itemtype:hasSubType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -456,7 +456,7 @@ itemtype:hasSubType()
 local itemtype = ItemType(...)
 itemtype:isContainer()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -471,7 +471,7 @@ itemtype:isContainer()
 local itemtype = ItemType(...)
 itemtype:isCorpse()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -486,7 +486,7 @@ itemtype:isCorpse()
 local itemtype = ItemType(...)
 itemtype:isDoor()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -501,7 +501,7 @@ itemtype:isDoor()
 local itemtype = ItemType(...)
 itemtype:isFluidContainer()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -516,7 +516,7 @@ itemtype:isFluidContainer()
 local itemtype = ItemType(...)
 itemtype:isMovable()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -531,7 +531,7 @@ itemtype:isMovable()
 local itemtype = ItemType(...)
 itemtype:isReadable()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -546,7 +546,7 @@ itemtype:isReadable()
 local itemtype = ItemType(...)
 itemtype:isRune()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -561,7 +561,7 @@ itemtype:isRune()
 local itemtype = ItemType(...)
 itemtype:isStackable()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -576,4 +576,4 @@ itemtype:isStackable()
 local itemtype = ItemType(...)
 itemtype:isWritable()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
