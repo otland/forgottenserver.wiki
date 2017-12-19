@@ -14,9 +14,9 @@ Global stuff... (TODO)
 <a name="onRecord"/>
 
 ##### onRecord()
-> **Description:** Execute Lua code when a new concurrent players online record occurs.
-> **Parameters:** current, old
-> **Accepted return values:** boolean (true/false)
+> **Description:** Execute Lua code when a new concurrent players online record occurs.  
+> **Parameters:** current, old  
+> **Accepted return values:** boolean (true/false)  
 > **Example:** 
 ```Lua
 function onRecord(current, old)
