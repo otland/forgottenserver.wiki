@@ -2,7 +2,9 @@ Chat stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+
+### Available events:
+
 [canJoin()](#canJoin)  
 [onJoin()](#onJoin)  
 [onLeave()](#onLeave)  
@@ -12,7 +14,8 @@ Chat stuff... (TODO)
 ***
 
 <a name="canJoin"/>
-###### canJoin()
+
+##### canJoin()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -25,7 +28,8 @@ Added in version: 1.0
 ***
 
 <a name="onJoin"/>
-###### onJoin()
+
+##### onJoin()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -38,7 +42,8 @@ Added in version: 1.0
 ***
 
 <a name="onLeave"/>
-###### onLeave()
+
+##### onLeave()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -51,7 +56,8 @@ Added in version: 1.0
 ***
 
 <a name="onSpeak"/>
-###### onSpeak()
+
+##### onSpeak()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
