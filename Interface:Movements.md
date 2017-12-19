@@ -2,7 +2,7 @@ Movement stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onAddItem()](#onAddItem)  
 [onDeEquip()](#onDeEquip)  
 [onEquip()](#onEquip)  
@@ -14,7 +14,8 @@ Movement stuff... (TODO)
 ***
 
 <a name="onAddItem"/>
-###### onAddItem()
+
+##### onAddItem()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -27,7 +28,8 @@ Added in version: 1.0
 ***
 
 <a name="onDeEquip"/>
-###### onDeEquip()
+
+##### onDeEquip()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -40,7 +42,8 @@ Added in version: 1.0
 ***
 
 <a name="onEquip"/>
-###### onEquip()
+
+##### onEquip()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -53,7 +56,8 @@ Added in version: 1.0
 ***
 
 <a name="onRemoveItem"/>
-###### onRemoveItem()
+
+##### onRemoveItem()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -66,7 +70,8 @@ Added in version: 1.0
 ***
 
 <a name="onStepIn"/>
-###### onStepIn()
+
+##### onStepIn()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -79,7 +84,8 @@ Added in version: 1.0
 ***
 
 <a name="onStepOut"/>
-###### onStepOut()
+
+##### onStepOut()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
