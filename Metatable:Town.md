@@ -1,14 +1,15 @@
 No description available at the moment.
-###Available methods:
-[getId()](#getId{})  
-[getName()](#getName{})  
-[getTemplePosition()](#getTemplePosition{})  
+### Available methods:
+[getId()](#getId)  
+[getName()](#getName)  
+[getTemplePosition()](#getTemplePosition)  
 
 
 ***
 
-<a name="getId{}"/>
-###### getId()
+<a name="getId"/>
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -21,8 +22,9 @@ town:getId()
 
 ***
 
-<a name="getName{}"/>
-###### getName()
+<a name="getName"/>
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -35,8 +37,9 @@ town:getName()
 
 ***
 
-<a name="getTemplePosition{}"/>
-###### getTemplePosition()
+<a name="getTemplePosition"/>
+
+##### getTemplePosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
