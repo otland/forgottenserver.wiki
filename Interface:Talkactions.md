@@ -2,14 +2,15 @@ Other chat stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onSay()](#onSay)  
 
 
 ***
 
 <a name="onSay"/>
-###### onSay()
+
+##### onSay()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
