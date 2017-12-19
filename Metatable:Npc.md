@@ -1,15 +1,16 @@
 No description available at the moment.
-###Available methods:
-[getSpeechBubble()](#getSpeechBubble{})  
-[isNpc()](#isNpc{})  
-[setMasterPos(pos[, radius])](#setMasterPos{pos[, radius]})  
-[setSpeechBubble(speechBubble)](#setSpeechBubble{speechBubble})  
+### Available methods:
+[getSpeechBubble()](#getSpeechBubble)  
+[isNpc()](#isNpc)  
+[setMasterPos(pos, radius)](#setMasterPos)  
+[setSpeechBubble(speechBubble)](#setSpeechBubble)  
 
 
 ***
 
-<a name="getSpeechBubble{}"/>
-###### getSpeechBubble()
+<a name="getSpeechBubble"/>
+
+##### getSpeechBubble()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -22,8 +23,9 @@ npc:getSpeechBubble()
 
 ***
 
-<a name="isNpc{}"/>
-###### isNpc()
+<a name="isNpc"/>
+
+##### isNpc()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -36,8 +38,9 @@ npc:isNpc()
 
 ***
 
-<a name="setMasterPos{pos[, radius]}"/>
-###### setMasterPos(pos[, radius])
+<a name="setMasterPos"/>
+
+##### setMasterPos(pos[, radius])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_pos_ - _No description_</li><li>_radius_ - _(optional)_</li></ul>
 > **Returns:** N/A  
@@ -50,8 +53,9 @@ npc:setMasterPos(Position(), nil)
 
 ***
 
-<a name="setSpeechBubble{speechBubble}"/>
-###### setSpeechBubble(speechBubble)
+<a name="setSpeechBubble"/>
+
+##### setSpeechBubble(speechBubble)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_speechBubble_ - _No description_</li></ul>
 > **Returns:** N/A  
