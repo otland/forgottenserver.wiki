@@ -1,4 +1,4 @@
-No description available at the moment.
+The Monster metatable is an extention of the [[Creature|Metatable:Creature]] metatable, and so can handle those methods as well.  
 ### Available methods:
 [addFriend(creature)](#addFriend)  
 [addTarget(creature, pushFront = false)](#addTarget)  
