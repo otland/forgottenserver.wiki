@@ -1,27 +1,28 @@
 No description available at the moment.
-###Available methods:
-[addButton(id, text)](#addButton{id, text})  
-[addChoice(id, text)](#addChoice{id, text})  
-[getButtonCount()](#getButtonCount{})  
-[getChoiceCount()](#getChoiceCount{})  
-[getDefaultEnterButton()](#getDefaultEnterButton{})  
-[getDefaultEscapeButton()](#getDefaultEscapeButton{})  
-[getId()](#getId{})  
-[getMessage()](#getMessage{})  
-[getTitle()](#getTitle{})  
-[hasPriority()](#hasPriority{})  
-[sendToPlayer(player)](#sendToPlayer{player})  
-[setDefaultEnterButton(buttonId)](#setDefaultEnterButton{buttonId})  
-[setDefaultEscapeButton(buttonId)](#setDefaultEscapeButton{buttonId})  
-[setMessage(text)](#setMessage{text})  
-[setPriority(priority)](#setPriority{priority})  
-[setTitle(text)](#setTitle{text})  
+### Available methods:
+[addButton(id, text)](#addButton)  
+[addChoice(id, text)](#addChoice)  
+[getButtonCount()](#getButtonCount)  
+[getChoiceCount()](#getChoiceCount)  
+[getDefaultEnterButton()](#getDefaultEnterButton)  
+[getDefaultEscapeButton()](#getDefaultEscapeButton)  
+[getId()](#getId)  
+[getMessage()](#getMessage)  
+[getTitle()](#getTitle)  
+[hasPriority()](#hasPriority)  
+[sendToPlayer(player)](#sendToPlayer)  
+[setDefaultEnterButton(buttonId)](#setDefaultEnterButton)  
+[setDefaultEscapeButton(buttonId)](#setDefaultEscapeButton)  
+[setMessage(text)](#setMessage)  
+[setPriority(priority)](#setPriority)  
+[setTitle(text)](#setTitle)  
 
 
 ***
 
-<a name="addButton{id, text}"/>
-###### addButton(id, text)
+<a name="addButton"/>
+
+##### addButton(id, text)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_id_ - _No description_</li><li>_text_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -34,8 +35,9 @@ modalwindow:addButton(some_id, any_string)
 
 ***
 
-<a name="addChoice{id, text}"/>
-###### addChoice(id, text)
+<a name="addChoice"/>
+
+##### addChoice(id, text)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_id_ - _No description_</li><li>_text_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -48,8 +50,9 @@ modalwindow:addChoice(some_id, any_string)
 
 ***
 
-<a name="getButtonCount{}"/>
-###### getButtonCount()
+<a name="getButtonCount"/>
+
+##### getButtonCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -62,8 +65,9 @@ modalwindow:getButtonCount()
 
 ***
 
-<a name="getChoiceCount{}"/>
-###### getChoiceCount()
+<a name="getChoiceCount"/>
+
+##### getChoiceCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -76,8 +80,9 @@ modalwindow:getChoiceCount()
 
 ***
 
-<a name="getDefaultEnterButton{}"/>
-###### getDefaultEnterButton()
+<a name="getDefaultEnterButton"/>
+
+##### getDefaultEnterButton()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -90,8 +95,9 @@ modalwindow:getDefaultEnterButton()
 
 ***
 
-<a name="getDefaultEscapeButton{}"/>
-###### getDefaultEscapeButton()
+<a name="getDefaultEscapeButton"/>
+
+##### getDefaultEscapeButton()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -104,8 +110,9 @@ modalwindow:getDefaultEscapeButton()
 
 ***
 
-<a name="getId{}"/>
-###### getId()
+<a name="getId"/>
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -118,8 +125,9 @@ modalwindow:getId()
 
 ***
 
-<a name="getMessage{}"/>
-###### getMessage()
+<a name="getMessage"/>
+
+##### getMessage()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -132,8 +140,9 @@ modalwindow:getMessage()
 
 ***
 
-<a name="getTitle{}"/>
-###### getTitle()
+<a name="getTitle"/>
+
+##### getTitle()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -146,8 +155,9 @@ modalwindow:getTitle()
 
 ***
 
-<a name="hasPriority{}"/>
-###### hasPriority()
+<a name="hasPriority"/>
+
+##### hasPriority()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -160,8 +170,9 @@ modalwindow:hasPriority()
 
 ***
 
-<a name="sendToPlayer{player}"/>
-###### sendToPlayer(player)
+<a name="sendToPlayer"/>
+
+##### sendToPlayer(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -174,8 +185,9 @@ modalwindow:sendToPlayer(some_userdata)
 
 ***
 
-<a name="setDefaultEnterButton{buttonId}"/>
-###### setDefaultEnterButton(buttonId)
+<a name="setDefaultEnterButton"/>
+
+##### setDefaultEnterButton(buttonId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_buttonId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -188,8 +200,9 @@ modalwindow:setDefaultEnterButton(unknown)
 
 ***
 
-<a name="setDefaultEscapeButton{buttonId}"/>
-###### setDefaultEscapeButton(buttonId)
+<a name="setDefaultEscapeButton"/>
+
+##### setDefaultEscapeButton(buttonId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_buttonId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -202,8 +215,9 @@ modalwindow:setDefaultEscapeButton(unknown)
 
 ***
 
-<a name="setMessage{text}"/>
-###### setMessage(text)
+<a name="setMessage"/>
+
+##### setMessage(text)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_text_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -216,8 +230,9 @@ modalwindow:setMessage(any_string)
 
 ***
 
-<a name="setPriority{priority}"/>
-###### setPriority(priority)
+<a name="setPriority"/>
+
+##### setPriority(priority)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_priority_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -230,8 +245,9 @@ modalwindow:setPriority(true)
 
 ***
 
-<a name="setTitle{text}"/>
-###### setTitle(text)
+<a name="setTitle"/>
+
+##### setTitle(text)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_text_ - _No description_</li></ul>
 > **Returns:** N/A  
