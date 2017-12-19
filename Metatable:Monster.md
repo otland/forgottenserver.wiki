@@ -1,30 +1,31 @@
 No description available at the moment.
-###Available methods:
-[addFriend(creature)](#addFriend{creature})  
-[addTarget(creature[, pushFront = false])](#addTarget{creature[, pushFront = false]})  
-[isInSpawnRange([position])](#isInSpawnRange{[position]})  
-[getFriendCount()](#getFriendCount{})  
-[getFriendList()](#getFriendList{})  
-[getSpawnPosition()](#getSpawnPosition{})  
-[getTargetCount()](#getTargetCount{})  
-[getTargetList()](#getTargetList{})  
-[getType()](#getType{})  
-[isFriend(creature)](#isFriend{creature})  
-[isIdle()](#isIdle{})  
-[isMonster()](#isMonster{})  
-[isOpponent(creature)](#isOpponent{creature})  
-[isTarget(creature)](#isTarget{creature})  
-[removeFriend(creature)](#removeFriend{creature})  
-[removeTarget(creature)](#removeTarget{creature})  
-[searchTarget([searchType = TARGETSEARCH_DEFAULT])](#searchTarget{[searchType = TARGETSEARCH_DEFAULT]})  
-[selectTarget(creature)](#selectTarget{creature})  
-[setIdle(idle)](#setIdle{idle})  
+### Available methods:
+[addFriend(creature)](#addFriend)  
+[addTarget(creature, pushFront = false)](#addTarget)  
+[isInSpawnRange([position])](#isInSpawnRange)  
+[getFriendCount()](#getFriendCount)  
+[getFriendList()](#getFriendList)  
+[getSpawnPosition()](#getSpawnPosition)  
+[getTargetCount()](#getTargetCount)  
+[getTargetList()](#getTargetList)  
+[getType()](#getType)  
+[isFriend(creature)](#isFriend)  
+[isIdle()](#isIdle)  
+[isMonster()](#isMonster)  
+[isOpponent(creature)](#isOpponent)  
+[isTarget(creature)](#isTarget)  
+[removeFriend(creature)](#removeFriend)  
+[removeTarget(creature)](#removeTarget)  
+[searchTarget(searchType = TARGETSEARCH_DEFAULT)](#searchTarget)  
+[selectTarget(creature)](#selectTarget)  
+[setIdle(idle)](#setIdle)  
 
 
 ***
 
-<a name="addFriend{creature}"/>
-###### addFriend(creature)
+<a name="addFriend"/>
+
+##### addFriend(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -37,8 +38,9 @@ monster:addFriend(some_userdata)
 
 ***
 
-<a name="addTarget{creature[, pushFront = false]}"/>
-###### addTarget(creature[, pushFront = false])
+<a name="addTarget"/>
+
+##### addTarget(creature[, pushFront = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li><li>_pushFront_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -51,8 +53,9 @@ monster:addTarget(some_userdata, false)
 
 ***
 
-<a name="isInSpawnRange{[position]}"/>
-###### isInSpawnRange()
+<a name="isInSpawnRange"/>
+
+##### isInSpawnRange()
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position_ - _(optional, default: monster position)_</li></ul>  
 > **Returns:** true if the position is in spawn range, otherwise false  
@@ -65,8 +68,9 @@ monster:isInSpawnRange()
 
 ***
 
-<a name="getFriendCount{}"/>
-###### getFriendCount()
+<a name="getFriendCount"/>
+
+##### getFriendCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -79,8 +83,9 @@ monster:getFriendCount()
 
 ***
 
-<a name="getFriendList{}"/>
-###### getFriendList()
+<a name="getFriendList"/>
+
+##### getFriendList()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -93,8 +98,9 @@ monster:getFriendList()
 
 ***
 
-<a name="getSpawnPosition{}"/>
-###### getSpawnPosition()
+<a name="getSpawnPosition"/>
+
+##### getSpawnPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -107,8 +113,9 @@ monster:getSpawnPosition()
 
 ***
 
-<a name="getTargetCount{}"/>
-###### getTargetCount()
+<a name="getTargetCount"/>
+
+##### getTargetCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -121,8 +128,9 @@ monster:getTargetCount()
 
 ***
 
-<a name="getTargetList{}"/>
-###### getTargetList()
+<a name="getTargetList"/>
+
+##### getTargetList()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -135,8 +143,9 @@ monster:getTargetList()
 
 ***
 
-<a name="getType{}"/>
-###### getType()
+<a name="getType"/>
+
+##### getType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -149,8 +158,9 @@ monster:getType()
 
 ***
 
-<a name="isFriend{creature}"/>
-###### isFriend(creature)
+<a name="isFriend"/>
+
+##### isFriend(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -163,8 +173,9 @@ monster:isFriend(some_userdata)
 
 ***
 
-<a name="isIdle{}"/>
-###### isIdle()
+<a name="isIdle"/>
+
+##### isIdle()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -177,8 +188,9 @@ monster:isIdle()
 
 ***
 
-<a name="isMonster{}"/>
-###### isMonster()
+<a name="isMonster"/>
+
+##### isMonster()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -191,8 +203,9 @@ monster:isMonster()
 
 ***
 
-<a name="isOpponent{creature}"/>
-###### isOpponent(creature)
+<a name="isOpponent"/>
+
+##### isOpponent(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -205,8 +218,9 @@ monster:isOpponent(some_userdata)
 
 ***
 
-<a name="isTarget{creature}"/>
-###### isTarget(creature)
+<a name="isTarget"/>
+
+##### isTarget(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -219,8 +233,9 @@ monster:isTarget(some_userdata)
 
 ***
 
-<a name="removeFriend{creature}"/>
-###### removeFriend(creature)
+<a name="removeFriend"/>
+
+##### removeFriend(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -233,8 +248,9 @@ monster:removeFriend(some_userdata)
 
 ***
 
-<a name="removeTarget{creature}"/>
-###### removeTarget(creature)
+<a name="removeTarget"/>
+
+##### removeTarget(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -247,8 +263,9 @@ monster:removeTarget(some_userdata)
 
 ***
 
-<a name="searchTarget{[searchType = TARGETSEARCH_DEFAULT]}"/>
-###### searchTarget([searchType = TARGETSEARCH_DEFAULT])
+<a name="searchTarget"/>
+
+##### searchTarget([searchType = TARGETSEARCH_DEFAULT])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_searchType_ - _(optional, default: TARGETSEARCH_DEFAULT)_</li></ul>
 > **Returns:** N/A  
@@ -261,8 +278,9 @@ monster:searchTarget(TARGETSEARCH_DEFAULT)
 
 ***
 
-<a name="selectTarget{creature}"/>
-###### selectTarget(creature)
+<a name="selectTarget"/>
+
+##### selectTarget(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -275,8 +293,9 @@ monster:selectTarget(some_userdata)
 
 ***
 
-<a name="setIdle{idle}"/>
-###### setIdle(idle)
+<a name="setIdle"/>
+
+##### setIdle(idle)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_idle_ - _No description_</li></ul>
 > **Returns:** N/A  
