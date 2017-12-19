@@ -1,5 +1,5 @@
 No description available at the moment.
-###Available methods:
+### Available methods:
 [clone()](#clone{})  
 [decay()](#decay{})  
 [getActionId()](#getActionId{})  
@@ -28,19 +28,20 @@ No description available at the moment.
 [isPlayer()](#isPlayer{})  
 [isTeleport()](#isTeleport{})  
 [isTile()](#isTile{})  
-[moveTo(position or cylinder)](#moveTo{position or cylinder})  
-[remove([count = -1])](#remove{[count = -1]})  
+[moveTo(position or cylinder)](#moveTo{positionorcylinder})  
+[remove(count = -1)](#remove)  
 [removeAttribute(key)](#removeAttribute{key})  
 [setActionId(actionId)](#setActionId{actionId})  
-[setAttribute(key, value)](#setAttribute{key, value})  
-[split([count = 1])](#split{[count = 1]})  
-[transform(itemId[, count/subType = -1])](#transform{itemId[, count/subType = -1]})  
+[setAttribute(key, value)](#setAttribute{key,value})  
+[split(count = 1)](#split)  
+[transform(itemId, count/subType = -1)](#transform)  
 
 
 ***
 
 <a name="clone{}"/>
-###### clone()
+
+##### clone()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -54,7 +55,8 @@ item:clone()
 ***
 
 <a name="decay{}"/>
-###### decay()
+
+##### decay()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -68,7 +70,8 @@ item:decay()
 ***
 
 <a name="getActionId{}"/>
-###### getActionId()
+
+##### getActionId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -82,7 +85,8 @@ item:getActionId()
 ***
 
 <a name="getArticle{}"/>
-###### getArticle()
+
+##### getArticle()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -96,7 +100,8 @@ item:getArticle()
 ***
 
 <a name="getAttribute{key}"/>
-###### getAttribute(key)
+
+##### getAttribute(key)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -110,7 +115,8 @@ item:getAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 ***
 
 <a name="getCharges{}"/>
-###### getCharges()
+
+##### getCharges()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -124,7 +130,8 @@ item:getCharges()
 ***
 
 <a name="getCount{}"/>
-###### getCount()
+
+##### getCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -138,7 +145,8 @@ item:getCount()
 ***
 
 <a name="getDescription{distance}"/>
-###### getDescription(distance)
+
+##### getDescription(distance)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_distance_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -152,7 +160,8 @@ item:getDescription(1)
 ***
 
 <a name="getFluidType{}"/>
-###### getFluidType()
+
+##### getFluidType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -166,7 +175,8 @@ item:getFluidType()
 ***
 
 <a name="getId{}"/>
-###### getId()
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -180,7 +190,8 @@ item:getId()
 ***
 
 <a name="getName{}"/>
-###### getName()
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -194,7 +205,8 @@ item:getName()
 ***
 
 <a name="getParent{}"/>
-###### getParent()
+
+##### getParent()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -208,7 +220,8 @@ item:getParent()
 ***
 
 <a name="getPluralName{}"/>
-###### getPluralName()
+
+##### getPluralName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -222,7 +235,8 @@ item:getPluralName()
 ***
 
 <a name="getPosition{}"/>
-###### getPosition()
+
+##### getPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -236,7 +250,8 @@ item:getPosition()
 ***
 
 <a name="getSubType{}"/>
-###### getSubType()
+
+##### getSubType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -250,7 +265,8 @@ item:getSubType()
 ***
 
 <a name="getTile{}"/>
-###### getTile()
+
+##### getTile()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -264,7 +280,8 @@ item:getTile()
 ***
 
 <a name="getTopParent{}"/>
-###### getTopParent()
+
+##### getTopParent()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -278,7 +295,8 @@ item:getTopParent()
 ***
 
 <a name="getType{}"/>
-###### getType()
+
+##### getType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -292,7 +310,8 @@ item:getType()
 ***
 
 <a name="getUniqueId{}"/>
-###### getUniqueId()
+
+##### getUniqueId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -306,7 +325,8 @@ item:getUniqueId()
 ***
 
 <a name="getWeight{}"/>
-###### getWeight()
+
+##### getWeight()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -320,7 +340,8 @@ item:getWeight()
 ***
 
 <a name="hasAttribute{key}"/>
-###### hasAttribute(key)
+
+##### hasAttribute(key)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -334,7 +355,8 @@ item:hasAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 ***
 
 <a name="hasProperty{property}"/>
-###### hasProperty(property)
+
+##### hasProperty(property)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_property_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -348,7 +370,8 @@ item:hasProperty(unknown)
 ***
 
 <a name="isContainer{}"/>
-###### isContainer()
+
+##### isContainer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -362,7 +385,8 @@ item:isContainer()
 ***
 
 <a name="isCreature{}"/>
-###### isCreature()
+
+##### isCreature()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -376,7 +400,8 @@ item:isCreature()
 ***
 
 <a name="isItem{}"/>
-###### isItem()
+
+##### isItem()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -390,7 +415,8 @@ item:isItem()
 ***
 
 <a name="isPlayer{}"/>
-###### isPlayer()
+
+##### isPlayer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** false  
@@ -404,7 +430,8 @@ item:isPlayer()
 ***
 
 <a name="isTeleport{}"/>
-###### isTeleport()
+
+##### isTeleport()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -418,7 +445,8 @@ item:isTeleport()
 ***
 
 <a name="isTile{}"/>
-###### isTile()
+
+##### isTile()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** false  
@@ -431,8 +459,9 @@ item:isTile()
 
 ***
 
-<a name="moveTo{position or cylinder}"/>
-###### moveTo(position or cylinder)
+<a name="moveTo{positionorcylinder}"/>
+
+##### moveTo(position or cylinder)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position or cylinder_ - _Supported cylinders are: Container, Player and Tile._</li></ul>
 > **Returns:** N/A  
@@ -445,8 +474,9 @@ item:moveTo(Position())
 
 ***
 
-<a name="remove{[count = -1]}"/>
-###### remove([count = -1])
+<a name="remove"/>
+
+##### remove([count = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_count_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
@@ -460,7 +490,8 @@ item:remove(-1)
 ***
 
 <a name="removeAttribute{key}"/>
-###### removeAttribute(key)
+
+##### removeAttribute(key)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -474,7 +505,8 @@ item:removeAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 ***
 
 <a name="setActionId{actionId}"/>
-###### setActionId(actionId)
+
+##### setActionId(actionId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_actionId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -487,8 +519,9 @@ item:setActionId(1000)
 
 ***
 
-<a name="setAttribute{key, value}"/>
-###### setAttribute(key, value)
+<a name="setAttribute{key,value}"/>
+
+##### setAttribute(key, value)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -501,8 +534,9 @@ item:setAttribute(ITEM_ATTRIBUTE_DESCRIPTION, any_string)
 
 ***
 
-<a name="split{[count = 1]}"/>
-###### split([count = 1])
+<a name="split"/>
+
+##### split([count = 1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_count_ - _(optional, default: 1)_</li></ul>
 > **Returns:** N/A  
@@ -515,8 +549,9 @@ item:split(1)
 
 ***
 
-<a name="transform{itemId[, count/subType = -1]}"/>
-###### transform(itemId[, count/subType = -1])
+<a name="transform"/>
+
+##### transform(itemId[, count/subType = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_count/subType_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
