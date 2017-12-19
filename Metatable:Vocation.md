@@ -24,7 +24,8 @@ No description available at the moment.
 ***
 
 <a name="getAttackSpeed"/>
-###### getAttackSpeed()
+
+##### getAttackSpeed()
 ```Lua
 local vocation = Vocation(...)
 vocation:getAttackSpeed()
@@ -36,12 +37,13 @@ vocation:getAttackSpeed()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getBaseSpeed"/>
-###### getBaseSpeed()
+
+##### getBaseSpeed()
 ```Lua
 local vocation = Vocation(...)
 vocation:getBaseSpeed()
@@ -53,12 +55,13 @@ vocation:getBaseSpeed()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getCapacityGain"/>
-###### getCapacityGain()
+
+##### getCapacityGain()
 ```Lua
 local vocation = Vocation(...)
 vocation:getCapacityGain()
@@ -70,12 +73,13 @@ vocation:getCapacityGain()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getClientId"/>
-###### getClientId()
+
+##### getClientId()
 ```Lua
 local vocation = Vocation(...)
 vocation:getClientId()
@@ -87,12 +91,13 @@ vocation:getClientId()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getDemotion"/>
-###### getDemotion()
+
+##### getDemotion()
 ```Lua
 local vocation = Vocation(...)
 vocation:getDemotion()
@@ -104,12 +109,13 @@ vocation:getDemotion()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getDescription"/>
-###### getDescription()
+
+##### getDescription()
 ```Lua
 local vocation = Vocation(...)
 vocation:getDescription()
@@ -121,12 +127,13 @@ vocation:getDescription()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getHealthGain"/>
-###### getHealthGain()
+
+##### getHealthGain()
 ```Lua
 local vocation = Vocation(...)
 vocation:getHealthGain()
@@ -138,12 +145,13 @@ vocation:getHealthGain()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getHealthGainAmount"/>
-###### getHealthGainAmount()
+
+##### getHealthGainAmount()
 ```Lua
 local vocation = Vocation(...)
 vocation:getHealthGainAmount()
@@ -155,12 +163,13 @@ vocation:getHealthGainAmount()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getHealthGainTicks"/>
-###### getHealthGainTicks()
+
+##### getHealthGainTicks()
 ```Lua
 local vocation = Vocation(...)
 vocation:getHealthGainTicks()
@@ -172,12 +181,13 @@ vocation:getHealthGainTicks()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getId"/>
-###### getId()
+
+##### getId()
 ```Lua
 local vocation = Vocation(...)
 vocation:getId()
@@ -189,12 +199,13 @@ vocation:getId()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getManaGain"/>
-###### getManaGain()
+
+##### getManaGain()
 ```Lua
 local vocation = Vocation(...)
 vocation:getManaGain()
@@ -206,12 +217,13 @@ vocation:getManaGain()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getManaGainAmount"/>
-###### getManaGainAmount()
+
+##### getManaGainAmount()
 ```Lua
 local vocation = Vocation(...)
 vocation:getManaGainAmount()
@@ -223,12 +235,13 @@ vocation:getManaGainAmount()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getManaGainTicks"/>
-###### getManaGainTicks()
+
+##### getManaGainTicks()
 ```Lua
 local vocation = Vocation(...)
 vocation:getManaGainTicks()
@@ -240,12 +253,13 @@ vocation:getManaGainTicks()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getMaxSoul"/>
-###### getMaxSoul()
+
+##### getMaxSoul()
 ```Lua
 local vocation = Vocation(...)
 vocation:getMaxSoul()
@@ -257,12 +271,13 @@ vocation:getMaxSoul()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getName"/>
-###### getName()
+
+##### getName()
 ```Lua
 local vocation = Vocation(...)
 vocation:getName()
@@ -274,12 +289,13 @@ vocation:getName()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getPromotion"/>
-###### getPromotion()
+
+##### getPromotion()
 ```Lua
 local vocation = Vocation(...)
 vocation:getPromotion()
@@ -291,12 +307,13 @@ vocation:getPromotion()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getRequiredManaSpent"/>
-###### getRequiredManaSpent()
+
+##### getRequiredManaSpent()
 ```Lua
 local vocation = Vocation(...)
 vocation:getRequiredManaSpent()
@@ -308,12 +325,13 @@ vocation:getRequiredManaSpent()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getRequiredSkillTries"/>
-###### getRequiredSkillTries()
+
+##### getRequiredSkillTries()
 ```Lua
 local vocation = Vocation(...)
 vocation:getRequiredSkillTries()
@@ -325,12 +343,13 @@ vocation:getRequiredSkillTries()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
 
 ***
 
 <a name="getSoulGainTicks"/>
-###### getSoulGainTicks()
+
+##### getSoulGainTicks()
 ```Lua
 local vocation = Vocation(...)
 vocation:getSoulGainTicks()
@@ -342,4 +361,4 @@ vocation:getSoulGainTicks()
 ```Lua
 N/A  
 ```
-Added in version: 1.0
+[[To the top]](#wiki-wrapper) Added in version: 1.0
