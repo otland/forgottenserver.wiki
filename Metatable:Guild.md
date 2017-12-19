@@ -1,7 +1,7 @@
 No description available at the moment.
-###Available methods:
+### Available methods:
 [addMember(player)](#addMember{player})  
-[addRank(id, name, level)](#addRank{id, name, level})  
+[addRank(id, name, level)](#addRank{id,name,level})  
 [getId()](#getId{})  
 [getMembersOnline()](#getMembersOnline{})  
 [getMotd()](#getMotd{})  
@@ -15,7 +15,8 @@ No description available at the moment.
 ***
 
 <a name="addMember{player}"/>
-###### addMember(player)
+
+##### addMember(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -28,8 +29,9 @@ guild:addMember(some_userdata)
 
 ***
 
-<a name="addRank{id, name, level}"/>
-###### addRank(id, name, level)
+<a name="addRank{id,name,level}"/>
+
+##### addRank(id, name, level)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_id_ - _No description_</li><li>_name_ - _No description_</li><li>_level_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -43,7 +45,8 @@ guild:addRank(some_id, some_name, 1)
 ***
 
 <a name="getId{}"/>
-###### getId()
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -57,7 +60,8 @@ guild:getId()
 ***
 
 <a name="getMembersOnline{}"/>
-###### getMembersOnline()
+
+##### getMembersOnline()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -71,7 +75,8 @@ guild:getMembersOnline()
 ***
 
 <a name="getMotd{}"/>
-###### getMotd()
+
+##### getMotd()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -85,7 +90,8 @@ guild:getMotd()
 ***
 
 <a name="getName{}"/>
-###### getName()
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -99,7 +105,8 @@ guild:getName()
 ***
 
 <a name="getRankById{id}"/>
-###### getRankById(id)
+
+##### getRankById(id)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_id_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -113,7 +120,8 @@ guild:getRankById(some_id)
 ***
 
 <a name="getRankByLevel{level}"/>
-###### getRankByLevel(level)
+
+##### getRankByLevel(level)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_level_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -127,7 +135,8 @@ guild:getRankByLevel(1)
 ***
 
 <a name="removeMember{player}"/>
-###### removeMember(player)
+
+##### removeMember(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -141,7 +150,8 @@ guild:removeMember(some_userdata)
 ***
 
 <a name="setMotd{motd}"/>
-###### setMotd(motd)
+
+##### setMotd(motd)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_motd_ - _No description_</li></ul>
 > **Returns:** N/A  
