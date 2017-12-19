@@ -2,14 +2,15 @@ Raid stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onRaid()](#onRaid)  
 
 
 ***
 
 <a name="onRaid"/>
-###### onRaid()
+
+##### onRaid()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
