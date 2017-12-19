@@ -2,7 +2,7 @@ NPC stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onCreatureAppear()](#onCreatureAppear)  
 [onCreatureDisappear()](#onCreatureDisappear)  
 [onCreatureMove()](#onCreatureMove)  
@@ -15,7 +15,8 @@ NPC stuff... (TODO)
 ***
 
 <a name="onCreatureAppear"/>
-###### onCreatureAppear()
+
+##### onCreatureAppear()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -28,7 +29,8 @@ Added in version: 1.0
 ***
 
 <a name="onCreatureDisappear"/>
-###### onCreatureDisappear()
+
+##### onCreatureDisappear()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -41,7 +43,8 @@ Added in version: 1.0
 ***
 
 <a name="onCreatureMove"/>
-###### onCreatureMove()
+
+##### onCreatureMove()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -54,7 +57,8 @@ Added in version: 1.0
 ***
 
 <a name="onCreatureSay"/>
-###### onCreatureSay()
+
+##### onCreatureSay()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -67,7 +71,8 @@ Added in version: 1.0
 ***
 
 <a name="onPlayerCloseChannel"/>
-###### onPlayerCloseChannel()
+
+##### onPlayerCloseChannel()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -80,7 +85,8 @@ Added in version: 1.0
 ***
 
 <a name="onPlayerEndTrade"/>
-###### onPlayerEndTrade()
+
+##### onPlayerEndTrade()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -93,7 +99,8 @@ Added in version: 1.0
 ***
 
 <a name="onThink"/>
-###### onThink()
+
+##### onThink()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
