@@ -1,14 +1,15 @@
 No description available at the moment.
-###Available methods:
-[getDestination()](#getDestination{})  
-[isTeleport()](#isTeleport{})  
-[setDestination(position)](#setDestination{position})  
+### Available methods:
+[getDestination()](#getDestination)  
+[isTeleport()](#isTeleport)  
+[setDestination(position)](#setDestination)  
 
 
 ***
 
-<a name="getDestination{}"/>
-###### getDestination()
+<a name="getDestination"/>
+
+##### getDestination()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -21,8 +22,9 @@ teleport:getDestination()
 
 ***
 
-<a name="isTeleport{}"/>
-###### isTeleport()
+<a name="isTeleport"/>
+
+##### isTeleport()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -35,8 +37,9 @@ teleport:isTeleport()
 
 ***
 
-<a name="setDestination{position}"/>
-###### setDestination(position)
+<a name="setDestination"/>
+
+##### setDestination(position)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position_ - _No description_</li></ul>
 > **Returns:** N/A  
