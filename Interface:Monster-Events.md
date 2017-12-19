@@ -1,8 +1,9 @@
-Monster stuff... (TODO)
+You can create event names in creatureevents.xml, which will link a creatureevent name to a script file located in data/creatureevents/scripts. 
+You must also register events to monsters. This can either be done through the monster.xml file in data/monsters/scripts, or through Lua
 ```Lua
--- Empty!
+monster:registerEvent("EventNameFromCreaturescriptsXML")
 ```
-###Available events:
+### Available events:
 [onCreatureAppear()](#onCreatureAppear)  
 [onCreatureDisappear()](#onCreatureDisappear)  
 [onCreatureMove()](#onCreatureMove)  
@@ -13,7 +14,8 @@ Monster stuff... (TODO)
 ***
 
 <a name="onCreatureAppear"/>
-###### onCreatureAppear()
+
+##### onCreatureAppear()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -26,7 +28,8 @@ Added in version: 1.0
 ***
 
 <a name="onCreatureDisappear"/>
-###### onCreatureDisappear()
+
+##### onCreatureDisappear()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -39,7 +42,8 @@ Added in version: 1.0
 ***
 
 <a name="onCreatureMove"/>
-###### onCreatureMove()
+
+##### onCreatureMove()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -52,7 +56,8 @@ Added in version: 1.0
 ***
 
 <a name="onCreatureSay"/>
-###### onCreatureSay()
+
+##### onCreatureSay()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -65,7 +70,8 @@ Added in version: 1.0
 ***
 
 <a name="onThink"/>
-###### onThink()
+
+##### onThink()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
