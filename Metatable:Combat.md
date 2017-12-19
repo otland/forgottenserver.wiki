@@ -1,18 +1,19 @@
 No description available at the moment.
-###Available methods:
-[execute(creature, variant)](#execute{creature, variant})  
+### Available methods:
+[execute(creature, variant)](#execute{creature,variant})  
 [setArea(area)](#setArea{area})  
-[setCallback(key, function)](#setCallback{key, function})  
+[setCallback(key, function)](#setCallback{key,function})  
 [setCondition(condition)](#setCondition{condition})  
-[setFormula(type, mina, minb, maxa, maxb)](#setFormula{type, mina, minb, maxa, maxb})  
+[setFormula(type, mina, minb, maxa, maxb)](#setFormula{type,mina,minb,maxa,maxb})  
 [setOrigin(origin)](#setOrigin{origin})  
-[setParameter(key, value)](#setParameter{key, value})  
+[setParameter(key, value)](#setParameter{key,value})  
 
 
 ***
 
-<a name="execute{creature, variant}"/>
-###### execute(creature, variant)
+<a name="execute{creature,variant}"/>
+
+##### execute(creature, variant)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li><li>_variant_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -26,7 +27,8 @@ combat:execute(some_userdata, Variant(0))
 ***
 
 <a name="setArea{area}"/>
-###### setArea(area)
+
+##### setArea(area)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_area_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -39,8 +41,9 @@ combat:setArea(unknown)
 
 ***
 
-<a name="setCallback{key, function}"/>
-###### setCallback(key, function)
+<a name="setCallback{key,function}"/>
+
+##### setCallback(key, function)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li><li>_function_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -54,7 +57,8 @@ combat:setCallback(CALLBACK_PARAM_TARGETCREATURE, function_name)
 ***
 
 <a name="setCondition{condition}"/>
-###### setCondition(condition)
+
+##### setCondition(condition)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_condition_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -67,8 +71,9 @@ combat:setCondition(some_userdata)
 
 ***
 
-<a name="setFormula{type, mina, minb, maxa, maxb}"/>
-###### setFormula(type, mina, minb, maxa, maxb)
+<a name="setFormula{type,mina,minb,maxa,maxb}"/>
+
+##### setFormula(type, mina, minb, maxa, maxb)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_type_ - _No description_</li><li>_mina_ - _No description_</li><li>_minb_ - _No description_</li><li>_maxa_ - _No description_</li><li>_maxb_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -82,7 +87,8 @@ combat:setFormula(COMBAT_FORMULA_LEVELMAGIC, 0, 0, 1, 1)
 ***
 
 <a name="setOrigin{origin}"/>
-###### setOrigin(origin)
+
+##### setOrigin(origin)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_origin_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -95,8 +101,9 @@ combat:setOrigin(ORIGIN_MELEE)
 
 ***
 
-<a name="setParameter{key, value}"/>
-###### setParameter(key, value)
+<a name="setParameter{key,value}"/>
+
+##### setParameter(key, value)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
 > **Returns:** N/A  
