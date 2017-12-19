@@ -1,45 +1,45 @@
 No description available at the moment.
 ### Available methods:
-[clone()](#clone{})  
-[decay()](#decay{})  
-[getActionId()](#getActionId{})  
-[getArticle()](#getArticle{})  
-[getAttribute(key)](#getAttribute{key})  
-[getCharges()](#getCharges{})  
-[getCount()](#getCount{})  
-[getDescription(distance)](#getDescription{distance})  
-[getFluidType()](#getFluidType{})  
-[getId()](#getId{})  
-[getName()](#getName{})  
-[getParent()](#getParent{})  
-[getPluralName()](#getPluralName{})  
-[getPosition()](#getPosition{})  
-[getSubType()](#getSubType{})  
-[getTile()](#getTile{})  
-[getTopParent()](#getTopParent{})  
-[getType()](#getType{})  
-[getUniqueId()](#getUniqueId{})  
-[getWeight()](#getWeight{})  
-[hasAttribute(key)](#hasAttribute{key})  
-[hasProperty(property)](#hasProperty{property})  
-[isContainer()](#isContainer{})  
-[isCreature()](#isCreature{})  
-[isItem()](#isItem{})  
-[isPlayer()](#isPlayer{})  
-[isTeleport()](#isTeleport{})  
-[isTile()](#isTile{})  
-[moveTo(position or cylinder)](#moveTo{positionorcylinder})  
+[clone()](#clone)  
+[decay()](#decay)  
+[getActionId()](#getActionId)  
+[getArticle()](#getArticle)  
+[getAttribute(key)](#getAttribute)  
+[getCharges()](#getCharges)  
+[getCount()](#getCount)  
+[getDescription(distance)](#getDescription)  
+[getFluidType()](#getFluidType)  
+[getId()](#getId)  
+[getName()](#getName)  
+[getParent()](#getParent)  
+[getPluralName()](#getPluralName)  
+[getPosition()](#getPosition)  
+[getSubType()](#getSubType)  
+[getTile()](#getTile)  
+[getTopParent()](#getTopParent)  
+[getType()](#getType)  
+[getUniqueId()](#getUniqueId)  
+[getWeight()](#getWeight)  
+[hasAttribute(key)](#hasAttribute)  
+[hasProperty(property)](#hasProperty)  
+[isContainer()](#isContainer)  
+[isCreature()](#isCreature)  
+[isItem()](#isItem)  
+[isPlayer()](#isPlayer)  
+[isTeleport()](#isTeleport)  
+[isTile()](#isTile)  
+[moveTo(position or cylinder)](#moveTo)  
 [remove(count = -1)](#remove)  
-[removeAttribute(key)](#removeAttribute{key})  
-[setActionId(actionId)](#setActionId{actionId})  
-[setAttribute(key, value)](#setAttribute{key,value})  
+[removeAttribute(key)](#removeAttribute)  
+[setActionId(actionId)](#setActionId)  
+[setAttribute(key, value)](#setAttribute)  
 [split(count = 1)](#split)  
 [transform(itemId, count/subType = -1)](#transform)  
 
 
 ***
 
-<a name="clone{}"/>
+<a name="clone"/>
 
 ##### clone()
 > **Description:** N/A  
@@ -54,7 +54,7 @@ item:clone()
 
 ***
 
-<a name="decay{}"/>
+<a name="decay"/>
 
 ##### decay()
 > **Description:** N/A  
@@ -69,7 +69,7 @@ item:decay()
 
 ***
 
-<a name="getActionId{}"/>
+<a name="getActionId"/>
 
 ##### getActionId()
 > **Description:** N/A  
@@ -84,7 +84,7 @@ item:getActionId()
 
 ***
 
-<a name="getArticle{}"/>
+<a name="getArticle"/>
 
 ##### getArticle()
 > **Description:** N/A  
@@ -99,7 +99,7 @@ item:getArticle()
 
 ***
 
-<a name="getAttribute{key}"/>
+<a name="getAttribute"/>
 
 ##### getAttribute(key)
 > **Description:** N/A  
@@ -114,7 +114,7 @@ item:getAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 
 ***
 
-<a name="getCharges{}"/>
+<a name="getCharges"/>
 
 ##### getCharges()
 > **Description:** N/A  
@@ -129,7 +129,7 @@ item:getCharges()
 
 ***
 
-<a name="getCount{}"/>
+<a name="getCount"/>
 
 ##### getCount()
 > **Description:** N/A  
@@ -144,7 +144,7 @@ item:getCount()
 
 ***
 
-<a name="getDescription{distance}"/>
+<a name="getDescription"/>
 
 ##### getDescription(distance)
 > **Description:** N/A  
@@ -159,7 +159,7 @@ item:getDescription(1)
 
 ***
 
-<a name="getFluidType{}"/>
+<a name="getFluidType"/>
 
 ##### getFluidType()
 > **Description:** N/A  
@@ -174,7 +174,7 @@ item:getFluidType()
 
 ***
 
-<a name="getId{}"/>
+<a name="getId"/>
 
 ##### getId()
 > **Description:** N/A  
@@ -189,7 +189,7 @@ item:getId()
 
 ***
 
-<a name="getName{}"/>
+<a name="getName"/>
 
 ##### getName()
 > **Description:** N/A  
@@ -204,7 +204,7 @@ item:getName()
 
 ***
 
-<a name="getParent{}"/>
+<a name="getParent"/>
 
 ##### getParent()
 > **Description:** N/A  
@@ -219,7 +219,7 @@ item:getParent()
 
 ***
 
-<a name="getPluralName{}"/>
+<a name="getPluralName"/>
 
 ##### getPluralName()
 > **Description:** N/A  
@@ -234,7 +234,7 @@ item:getPluralName()
 
 ***
 
-<a name="getPosition{}"/>
+<a name="getPosition"/>
 
 ##### getPosition()
 > **Description:** N/A  
@@ -249,7 +249,7 @@ item:getPosition()
 
 ***
 
-<a name="getSubType{}"/>
+<a name="getSubType"/>
 
 ##### getSubType()
 > **Description:** N/A  
@@ -264,7 +264,7 @@ item:getSubType()
 
 ***
 
-<a name="getTile{}"/>
+<a name="getTile"/>
 
 ##### getTile()
 > **Description:** N/A  
@@ -279,7 +279,7 @@ item:getTile()
 
 ***
 
-<a name="getTopParent{}"/>
+<a name="getTopParent"/>
 
 ##### getTopParent()
 > **Description:** N/A  
@@ -294,7 +294,7 @@ item:getTopParent()
 
 ***
 
-<a name="getType{}"/>
+<a name="getType"/>
 
 ##### getType()
 > **Description:** N/A  
@@ -309,7 +309,7 @@ item:getType()
 
 ***
 
-<a name="getUniqueId{}"/>
+<a name="getUniqueId"/>
 
 ##### getUniqueId()
 > **Description:** N/A  
@@ -324,7 +324,7 @@ item:getUniqueId()
 
 ***
 
-<a name="getWeight{}"/>
+<a name="getWeight"/>
 
 ##### getWeight()
 > **Description:** N/A  
@@ -339,7 +339,7 @@ item:getWeight()
 
 ***
 
-<a name="hasAttribute{key}"/>
+<a name="hasAttribute"/>
 
 ##### hasAttribute(key)
 > **Description:** N/A  
@@ -354,7 +354,7 @@ item:hasAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 
 ***
 
-<a name="hasProperty{property}"/>
+<a name="hasProperty"/>
 
 ##### hasProperty(property)
 > **Description:** N/A  
@@ -369,7 +369,7 @@ item:hasProperty(unknown)
 
 ***
 
-<a name="isContainer{}"/>
+<a name="isContainer"/>
 
 ##### isContainer()
 > **Description:** N/A  
@@ -384,7 +384,7 @@ item:isContainer()
 
 ***
 
-<a name="isCreature{}"/>
+<a name="isCreature"/>
 
 ##### isCreature()
 > **Description:** N/A  
@@ -399,7 +399,7 @@ item:isCreature()
 
 ***
 
-<a name="isItem{}"/>
+<a name="isItem"/>
 
 ##### isItem()
 > **Description:** N/A  
@@ -414,7 +414,7 @@ item:isItem()
 
 ***
 
-<a name="isPlayer{}"/>
+<a name="isPlayer"/>
 
 ##### isPlayer()
 > **Description:** N/A  
@@ -429,7 +429,7 @@ item:isPlayer()
 
 ***
 
-<a name="isTeleport{}"/>
+<a name="isTeleport"/>
 
 ##### isTeleport()
 > **Description:** N/A  
@@ -444,7 +444,7 @@ item:isTeleport()
 
 ***
 
-<a name="isTile{}"/>
+<a name="isTile"/>
 
 ##### isTile()
 > **Description:** N/A  
@@ -459,7 +459,7 @@ item:isTile()
 
 ***
 
-<a name="moveTo{positionorcylinder}"/>
+<a name="moveTo"/>
 
 ##### moveTo(position or cylinder)
 > **Description:** N/A  
@@ -489,7 +489,7 @@ item:remove(-1)
 
 ***
 
-<a name="removeAttribute{key}"/>
+<a name="removeAttribute"/>
 
 ##### removeAttribute(key)
 > **Description:** N/A  
@@ -504,7 +504,7 @@ item:removeAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 
 ***
 
-<a name="setActionId{actionId}"/>
+<a name="setActionId"/>
 
 ##### setActionId(actionId)
 > **Description:** N/A  
@@ -519,7 +519,7 @@ item:setActionId(1000)
 
 ***
 
-<a name="setAttribute{key,value}"/>
+<a name="setAttribute"/>
 
 ##### setAttribute(key, value)
 > **Description:** N/A  
