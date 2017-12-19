@@ -1,14 +1,15 @@
 No description available at the moment.
-###Available methods:
-[getNumber()](#getNumber{})  
-[getPosition()](#getPosition{})  
-[getString()](#getString{})  
+### Available methods:
+[getNumber()](#getNumber)  
+[getPosition()](#getPosition)  
+[getString()](#getString)  
 
 
 ***
 
-<a name="getNumber{}"/>
-###### getNumber()
+<a name="getNumber"/>
+
+##### getNumber()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -21,8 +22,9 @@ variant:getNumber()
 
 ***
 
-<a name="getPosition{}"/>
-###### getPosition()
+<a name="getPosition"/>
+
+##### getPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -35,8 +37,9 @@ variant:getPosition()
 
 ***
 
-<a name="getString{}"/>
-###### getString()
+<a name="getString"/>
+
+##### getString()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
