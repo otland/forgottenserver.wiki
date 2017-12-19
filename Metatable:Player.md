@@ -5,113 +5,114 @@ Creating an instance of the Player metatable (2 options):
 local player = Player(uid)
 local player = Player(name or wildcard)
 ```
-###Available methods:
-[addBlessing(blessing)](#addBlessing{blessing})  
-[addExperience(experience[, sendText = false])](#addExperience{experience[, sendText = false]})  
-[addItem(itemId[, count = 1[, canDropOnMap = true[, subType = 1[, slot = CONST_SLOT_WHEREEVER]]]])](#addItem{itemId[, count = 1[, canDropOnMap = true[, subType = 1[, slot = CONST_SLOT_WHEREEVER]]]]})  
-[addItemEx(item[, canDropOnMap = false[, index = INDEX_WHEREEVER[, flags = 0]]])](#addItemEx{item[, canDropOnMap = false[, index = INDEX_WHEREEVER[, flags = 0]]]})  
-[addItemEx(item[, canDropOnMap = true[, slot = CONST_SLOT_WHEREEVER]])](#addItemEx{item[, canDropOnMap = true[, slot = CONST_SLOT_WHEREEVER]]})  
-[addManaSpent(amount)](#addManaSpent{amount})  
-[addMapMark(position, type, description)](#addMapMark{position, type, description})  
-[addMoney(money)](#addMoney{money})  
-[addMount(mountId)](#addMount{mountId})  
-[addOutfit(lookType)](#addOutfit{lookType})  
-[addOutfitAddon(lookType, addon)](#addOutfitAddon{lookType, addon})  
-[addPremiumDays(days)](#addPremiumDays{days})  
-[addSkillTries(skillType, tries)](#addSkillTries{skillType, tries})  
-[addSoul(soulChange)](#addSoul{soulChange})  
-[canLearnSpell(spellName)](#canLearnSpell{spellName})  
-[channelSay(speaker, type, text, channelId)](#channelSay{speaker, type, text, channelId})  
-[forgetSpell(spellName)](#forgetSpell{spellName})  
-[getAccountId()](#getAccountId{})  
-[getAccountType()](#getAccountType{})  
-[getBankBalance()](#getBankBalance{})  
-[getBaseMagicLevel()](#getBaseMagicLevel{})  
-[getCapacity()](#getCapacity{})  
-[getClient()](#getClient{})  
-[getContainerById(id)](#getContainerById{id})  
-[getContainerId(container)](#getContainerId{container})  
-[getContainerIndex(id)](#getContainerIndex{id})  
-[getDeathPenalty()](#getDeathPenalty{})  
-[getDepotChest(depotId[, autoCreate = false])](#getDepotChest{depotId[, autoCreate = false]})  
-[getEffectiveSkillLevel(skillType)](#getEffectiveSkillLevel{skillType})  
-[getExperience()](#getExperience{})  
-[getFreeCapacity()](#getFreeCapacity{})  
-[getGroup()](#getGroup{})  
-[getGuid()](#getGuid{})  
-[getGuild()](#getGuild{})  
-[getGuildLevel()](#getGuildLevel{})  
-[getGuildNick()](#getGuildNick{})  
-[getHouse()](#getHouse{})  
-[getInbox()](#getInbox{})  
-[getIp()](#getIp{})  
-[getItemById(itemId, deepSearch[, subType = -1])](#getItemById{itemId, deepSearch[, subType = -1]})  
-[getItemCount(itemId[, subType = -1])](#getItemCount{itemId[, subType = -1]})  
-[getLastLoginSaved()](#getLastLoginSaved{})  
-[getLastLogout()](#getLastLogout{})  
-[getLevel()](#getLevel{})  
-[getMagicLevel()](#getMagicLevel{})  
-[getManaSpent()](#getManaSpent{})  
-[getMaxSoul()](#getMaxSoul{})  
-[getMoney()](#getMoney{})  
-[getParty()](#getParty{})  
-[getPremiumDays()](#getPremiumDays{})  
-[getSex()](#getSex{})  
-[getSkillLevel(skillType)](#getSkillLevel{skillType})  
-[getSkillPercent(skillType)](#getSkillPercent{skillType})  
-[getSkillTries(skillType)](#getSkillTries{skillType})  
-[getSkullTime()](#getSkullTime{})  
-[getSlotItem(slot)](#getSlotItem{slot})  
-[getSoul()](#getSoul{})  
-[getStamina()](#getStamina{})  
-[getStorageValue(key)](#getStorageValue{key})  
-[getTown()](#getTown{})  
-[getVocation()](#getVocation{})  
-[hasBlessing(blessing)](#hasBlessing{blessing})  
-[hasLearnedSpell(spellName)](#hasLearnedSpell{spellName})  
-[hasMount(mountId)](#hasMount{mountId})  
-[hasOutfit(lookType[, addon = 0])](#hasOutfit{lookType[, addon = 0]})  
-[isPlayer()](#isPlayer{})  
-[isPzLocked()](#isPzLocked{})  
-[learnSpell(spellName)](#learnSpell{spellName})  
-[openChannel(channelId)](#openChannel{channelId})  
-[popupFYI(message)](#popupFYI{message})  
-[removeBlessing(blessing)](#removeBlessing{blessing})  
-[removeExperience(experience[, sendText = false])](#removeExperience{experience[, sendText = false]})  
-[removeItem(itemId, count[, subType = -1[, ignoreEquipped = false]])](#removeItem{itemId, count[, subType = -1[, ignoreEquipped = false]]})  
-[removeMoney(money)](#removeMoney{money})  
-[removeMount(mountId)](#removeMount{mountId})  
-[removeOutfit(lookType)](#removeOutfit{lookType})  
-[removeOutfitAddon(lookType, addon)](#removeOutfitAddon{lookType, addon})  
-[removePremiumDays(days)](#removePremiumDays{days})  
-[save()](#save{})  
-[sendChannelMessage(author, text, type, channelId)](#sendChannelMessage{author, text, type, channelId})  
-[sendOutfitWindow()](#sendOutfitWindow{})  
-[sendPrivateMessage(speaker, text[, type])](#sendPrivateMessage{speaker, text[, type]})  
-[sendTextMessage(type, text[, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE[, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE]])](#sendTextMessage{type, text[, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE[, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE]]})  
-[sendTutorial(tutorialId)](#sendTutorial{tutorialId})  
-[setAccountType(accountType)](#setAccountType{accountType})  
-[setBankBalance(bankBalance)](#setBankBalance{bankBalance})  
-[setCapacity(capacity)](#setCapacity{capacity})  
-[setGhostMode(enabled)](#setGhostMode{enabled})  
-[setGroup(group)](#setGroup{group})  
-[setGuild(guild)](#setGuild{guild})  
-[setGuildLevel(level)](#setGuildLevel{level})  
-[setGuildNick(nick)](#setGuildNick{nick})  
-[setMaxMana(maxMana)](#setMaxMana{maxMana})  
-[setSex(newSex)](#setSex{newSex})  
-[setSkullTime(skullTime)](#setSkullTime{skullTime})  
-[setStamina(stamina)](#setStamina{stamina})  
-[setStorageValue(key, value)](#setStorageValue{key, value})  
-[setTown(town)](#setTown{town})  
-[setVocation(vocation)](#setVocation{vocation})  
-[showTextDialog(itemId[, text[, canWrite[, length]]])](#showTextDialog{itemId[, text[, canWrite[, length]]]})  
+### Available methods:
+[addBlessing(blessing)](#addBlessing)  
+[addExperience(experience, sendText = false)](#addExperience)  
+[addItem(itemId, count = 1, canDropOnMap = true, subType = 1, slot = CONST_SLOT_WHEREEVER)](#addItem)  
+[addItemEx(item, canDropOnMap = false, index = INDEX_WHEREEVER, flags = 0)](#addItemEx)  
+[addItemEx(item, canDropOnMap = true, slot = CONST_SLOT_WHEREEVER)](#addItemEx)  
+[addManaSpent(amount)](#addManaSpent)  
+[addMapMark(position, type, description)](#addMapMark)  
+[addMoney(money)](#addMoney)  
+[addMount(mountId)](#addMount)  
+[addOutfit(lookType)](#addOutfit)  
+[addOutfitAddon(lookType, addon)](#addOutfitAddon)  
+[addPremiumDays(days)](#addPremiumDays)  
+[addSkillTries(skillType, tries)](#addSkillTries)  
+[addSoul(soulChange)](#addSoul)  
+[canLearnSpell(spellName)](#canLearnSpell)  
+[channelSay(speaker, type, text, channelId)](#channelSay)  
+[forgetSpell(spellName)](#forgetSpell)  
+[getAccountId()](#getAccountId)  
+[getAccountType()](#getAccountType)  
+[getBankBalance()](#getBankBalance)  
+[getBaseMagicLevel()](#getBaseMagicLevel)  
+[getCapacity()](#getCapacity)  
+[getClient()](#getClient)  
+[getContainerById(id)](#getContainerById)  
+[getContainerId(container)](#getContainerId)  
+[getContainerIndex(id)](#getContainerIndex)  
+[getDeathPenalty()](#getDeathPenalty)  
+[getDepotChest(depotId, autoCreate = false)](#getDepotChest)  
+[getEffectiveSkillLevel(skillType)](#getEffectiveSkillLevel)  
+[getExperience()](#getExperience)  
+[getFreeCapacity()](#getFreeCapacity)  
+[getGroup()](#getGroup)  
+[getGuid()](#getGuid)  
+[getGuild()](#getGuild)  
+[getGuildLevel()](#getGuildLevel)  
+[getGuildNick()](#getGuildNick)  
+[getHouse()](#getHouse)  
+[getInbox()](#getInbox)  
+[getIp()](#getIp)  
+[getItemById(itemId, deepSearch, subType = -1)](#getItemById)  
+[getItemCount(itemId, subType = -1)](#getItemCount)  
+[getLastLoginSaved()](#getLastLoginSaved)  
+[getLastLogout()](#getLastLogout)  
+[getLevel()](#getLevel)  
+[getMagicLevel()](#getMagicLevel)  
+[getManaSpent()](#getManaSpent)  
+[getMaxSoul()](#getMaxSoul)  
+[getMoney()](#getMoney)  
+[getParty()](#getParty)  
+[getPremiumDays()](#getPremiumDays)  
+[getSex()](#getSex)  
+[getSkillLevel(skillType)](#getSkillLevel)  
+[getSkillPercent(skillType)](#getSkillPercent)  
+[getSkillTries(skillType)](#getSkillTries)  
+[getSkullTime()](#getSkullTime)  
+[getSlotItem(slot)](#getSlotItem)  
+[getSoul()](#getSoul)  
+[getStamina()](#getStamina)  
+[getStorageValue(key)](#getStorageValue)  
+[getTown()](#getTown)  
+[getVocation()](#getVocation)  
+[hasBlessing(blessing)](#hasBlessing)  
+[hasLearnedSpell(spellName)](#hasLearnedSpell)  
+[hasMount(mountId)](#hasMount)  
+[hasOutfit(lookType, addon = 0)](#hasOutfit)  
+[isPlayer()](#isPlayer)  
+[isPzLocked()](#isPzLocked)  
+[learnSpell(spellName)](#learnSpell)  
+[openChannel(channelId)](#openChannel)  
+[popupFYI(message)](#popupFYI)  
+[removeBlessing(blessing)](#removeBlessing)  
+[removeExperience(experience, sendText = false)](#removeExperience)  
+[removeItem(itemId, count, subType = -1, ignoreEquipped = false)](#removeItem)  
+[removeMoney(money)](#removeMoney)  
+[removeMount(mountId)](#removeMount)  
+[removeOutfit(lookType)](#removeOutfit)  
+[removeOutfitAddon(lookType, addon)](#removeOutfitAddon)  
+[removePremiumDays(days)](#removePremiumDays)  
+[save()](#save)  
+[sendChannelMessage(author, text, type, channelId)](#sendChannelMessage)  
+[sendOutfitWindow()](#sendOutfitWindow)  
+[sendPrivateMessage(speaker, text, type)](#sendPrivateMessage)  
+[sendTextMessage(type, text, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE)](#sendTextMessage)  
+[sendTutorial(tutorialId)](#sendTutorial)  
+[setAccountType(accountType)](#setAccountType)  
+[setBankBalance(bankBalance)](#setBankBalance)  
+[setCapacity(capacity)](#setCapacity)  
+[setGhostMode(enabled)](#setGhostMode)  
+[setGroup(group)](#setGroup)  
+[setGuild(guild)](#setGuild)  
+[setGuildLevel(level)](#setGuildLevel)  
+[setGuildNick(nick)](#setGuildNick)  
+[setMaxMana(maxMana)](#setMaxMana)  
+[setSex(newSex)](#setSex)  
+[setSkullTime(skullTime)](#setSkullTime)  
+[setStamina(stamina)](#setStamina)  
+[setStorageValue(key, value)](#setStorageValue)  
+[setTown(town)](#setTown)  
+[setVocation(vocation)](#setVocation)  
+[showTextDialog(itemId, text, canWrite, length)](#showTextDialog)  
 
 
 ***
 
-<a name="addBlessing{blessing}"/>
-###### addBlessing(blessing)
+<a name="addBlessing"/>
+
+##### addBlessing(blessing)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_blessing_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -124,8 +125,9 @@ player:addBlessing(1)
 
 ***
 
-<a name="addExperience{experience[, sendText = false]}"/>
-###### addExperience(experience[, sendText = false])
+<a name="addExperience"/>
+
+##### addExperience(experience[, sendText = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_experience_ - _No description_</li><li>_sendText_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -138,8 +140,9 @@ player:addExperience(100, false)
 
 ***
 
-<a name="addItem{itemId[, count = 1[, canDropOnMap = true[, subType = 1[, slot = CONST_SLOT_WHEREEVER]]]]}"/>
-###### addItem(itemId[, count = 1[, canDropOnMap = true[, subType = 1[, slot = CONST_SLOT_WHEREEVER]]]])
+<a name="addItem"/>
+
+##### addItem(itemId[, count = 1[, canDropOnMap = true[, subType = 1[, slot = CONST_SLOT_WHEREEVER]]]])
 > **Description:** This function gives the player a newly created item.  
 > **Parameters:** <ul><li>_itemId_ - _Type of item created._</li><li>_count_ - _How many items that are created. (optional, default = 1)_</li><li>_canDropOnMap_ - _Drops any remaining items on the map. (optional, default: true)_</li><li>_subType_ - _Subtype the item(s) should have. (optional, default: 1)_</li><li>_slot_ - _Slot the item should be assigned to. (optional, default: CONST_SLOT_WHEREEVER)_</li></ul>
 > **Returns:** N/A  
@@ -152,8 +155,9 @@ player:addItem(2400, 1, true, 1, CONST_SLOT_WHEREEVER)
 
 ***
 
-<a name="addItemEx{item[, canDropOnMap = false[, index = INDEX_WHEREEVER[, flags = 0]]]}"/>
-###### addItemEx(item[, canDropOnMap = false[, index = INDEX_WHEREEVER[, flags = 0]]])
+<a name="addItemEx"/>
+
+##### addItemEx(item[, canDropOnMap = false[, index = INDEX_WHEREEVER[, flags = 0]]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_item_ - _No description_</li><li>_canDropOnMap_ - _(optional, default: false)_</li><li>_index_ - _(optional, default: INDEX_WHEREEVER)_</li><li>_flags_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
@@ -166,8 +170,9 @@ player:addItemEx(some_userdata, false, INDEX_WHEREEVER, 0)
 
 ***
 
-<a name="addItemEx{item[, canDropOnMap = true[, slot = CONST_SLOT_WHEREEVER]]}"/>
-###### addItemEx(item[, canDropOnMap = true[, slot = CONST_SLOT_WHEREEVER]])
+<a name="addItemEx"/>
+
+##### addItemEx(item[, canDropOnMap = true[, slot = CONST_SLOT_WHEREEVER]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_item_ - _No description_</li><li>_canDropOnMap_ - _(optional, default: true)_</li><li>_slot_ - _(optional, default: CONST_SLOT_WHEREEVER)_</li></ul>
 > **Returns:** N/A  
@@ -180,8 +185,9 @@ player:addItemEx(some_userdata, true, CONST_SLOT_WHEREEVER)
 
 ***
 
-<a name="addManaSpent{amount}"/>
-###### addManaSpent(amount)
+<a name="addManaSpent"/>
+
+##### addManaSpent(amount)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_amount_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -194,8 +200,9 @@ player:addManaSpent(100)
 
 ***
 
-<a name="addMapMark{position, type, description}"/>
-###### addMapMark(position, type, description)
+<a name="addMapMark"/>
+
+##### addMapMark(position, type, description)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position_ - _No description_</li><li>_type_ - _No description_</li><li>_description_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -208,8 +215,9 @@ player:addMapMark(Position(), MAPMARK_LOCK, any_string)
 
 ***
 
-<a name="addMoney{money}"/>
-###### addMoney(money)
+<a name="addMoney"/>
+
+##### addMoney(money)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_money_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -222,8 +230,9 @@ player:addMoney(100)
 
 ***
 
-<a name="addMount{mountId}"/>
-###### addMount(mountId)
+<a name="addMount"/>
+
+##### addMount(mountId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_mountId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -236,8 +245,9 @@ player:addMount(unknown)
 
 ***
 
-<a name="addOutfit{lookType}"/>
-###### addOutfit(lookType)
+<a name="addOutfit"/>
+
+##### addOutfit(lookType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_lookType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -250,8 +260,9 @@ player:addOutfit(128)
 
 ***
 
-<a name="addOutfitAddon{lookType, addon}"/>
-###### addOutfitAddon(lookType, addon)
+<a name="addOutfitAddon"/>
+
+##### addOutfitAddon(lookType, addon)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_lookType_ - _No description_</li><li>_addon_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -264,8 +275,9 @@ player:addOutfitAddon(128, 2)
 
 ***
 
-<a name="addPremiumDays{days}"/>
-###### addPremiumDays(days)
+<a name="addPremiumDays"/>
+
+##### addPremiumDays(days)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_days_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -278,8 +290,9 @@ player:addPremiumDays(1)
 
 ***
 
-<a name="addSkillTries{skillType, tries}"/>
-###### addSkillTries(skillType, tries)
+<a name="addSkillTries"/>
+
+##### addSkillTries(skillType, tries)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skillType_ - _No description_</li><li>_tries_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -292,8 +305,9 @@ player:addSkillTries(SKILL_FIST, 10)
 
 ***
 
-<a name="addSoul{soulChange}"/>
-###### addSoul(soulChange)
+<a name="addSoul"/>
+
+##### addSoul(soulChange)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_soulChange_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -306,8 +320,9 @@ player:addSoul(1)
 
 ***
 
-<a name="canLearnSpell{spellName}"/>
-###### canLearnSpell(spellName)
+<a name="canLearnSpell"/>
+
+##### canLearnSpell(spellName)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_spellName_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -320,8 +335,9 @@ player:canLearnSpell(unknown)
 
 ***
 
-<a name="channelSay{speaker, type, text, channelId}"/>
-###### channelSay(speaker, type, text, channelId)
+<a name="channelSay"/>
+
+##### channelSay(speaker, type, text, channelId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_speaker_ - _No description_</li><li>_type_ - _No description_</li><li>_text_ - _No description_</li><li>_channelId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -334,8 +350,9 @@ player:channelSay(some_userdata, TALKTYPE_SAY, any_string, unknown)
 
 ***
 
-<a name="forgetSpell{spellName}"/>
-###### forgetSpell(spellName)
+<a name="forgetSpell"/>
+
+##### forgetSpell(spellName)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_spellName_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -348,8 +365,9 @@ player:forgetSpell(unknown)
 
 ***
 
-<a name="getAccountId{}"/>
-###### getAccountId()
+<a name="getAccountId"/>
+
+##### getAccountId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -362,8 +380,9 @@ player:getAccountId()
 
 ***
 
-<a name="getAccountType{}"/>
-###### getAccountType()
+<a name="getAccountType"/>
+
+##### getAccountType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -376,8 +395,9 @@ player:getAccountType()
 
 ***
 
-<a name="getBankBalance{}"/>
-###### getBankBalance()
+<a name="getBankBalance"/>
+
+##### getBankBalance()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -390,8 +410,9 @@ player:getBankBalance()
 
 ***
 
-<a name="getBaseMagicLevel{}"/>
-###### getBaseMagicLevel()
+<a name="getBaseMagicLevel"/>
+
+##### getBaseMagicLevel()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -404,8 +425,9 @@ player:getBaseMagicLevel()
 
 ***
 
-<a name="getCapacity{}"/>
-###### getCapacity()
+<a name="getCapacity"/>
+
+##### getCapacity()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -418,8 +440,9 @@ player:getCapacity()
 
 ***
 
-<a name="getClient{}"/>
-###### getClient()
+<a name="getClient"/>
+
+##### getClient()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -432,8 +455,9 @@ player:getClient()
 
 ***
 
-<a name="getContainerById{id}"/>
-###### getContainerById(id)
+<a name="getContainerById"/>
+
+##### getContainerById(id)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_id_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -446,8 +470,9 @@ player:getContainerById(some_id)
 
 ***
 
-<a name="getContainerId{container}"/>
-###### getContainerId(container)
+<a name="getContainerId"/>
+
+##### getContainerId(container)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_container_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -460,8 +485,9 @@ player:getContainerId(some_userdata)
 
 ***
 
-<a name="getContainerIndex{id}"/>
-###### getContainerIndex(id)
+<a name="getContainerIndex"/>
+
+##### getContainerIndex(id)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_id_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -474,8 +500,9 @@ player:getContainerIndex(some_id)
 
 ***
 
-<a name="getDeathPenalty{}"/>
-###### getDeathPenalty()
+<a name="getDeathPenalty"/>
+
+##### getDeathPenalty()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -488,8 +515,9 @@ player:getDeathPenalty()
 
 ***
 
-<a name="getDepotChest{depotId[, autoCreate = false]}"/>
-###### getDepotChest(depotId[, autoCreate = false])
+<a name="getDepotChest"/>
+
+##### getDepotChest(depotId[, autoCreate = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_depotId_ - _No description_</li><li>_autoCreate_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -502,8 +530,9 @@ player:getDepotChest(0, false)
 
 ***
 
-<a name="getEffectiveSkillLevel{skillType}"/>
-###### getEffectiveSkillLevel(skillType)
+<a name="getEffectiveSkillLevel"/>
+
+##### getEffectiveSkillLevel(skillType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skillType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -516,8 +545,9 @@ player:getEffectiveSkillLevel(SKILL_FIST)
 
 ***
 
-<a name="getExperience{}"/>
-###### getExperience()
+<a name="getExperience"/>
+
+##### getExperience()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -530,8 +560,9 @@ player:getExperience()
 
 ***
 
-<a name="getFreeCapacity{}"/>
-###### getFreeCapacity()
+<a name="getFreeCapacity"/>
+
+##### getFreeCapacity()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -544,8 +575,9 @@ player:getFreeCapacity()
 
 ***
 
-<a name="getGroup{}"/>
-###### getGroup()
+<a name="getGroup"/>
+
+##### getGroup()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -558,8 +590,9 @@ player:getGroup()
 
 ***
 
-<a name="getGuid{}"/>
-###### getGuid()
+<a name="getGuid"/>
+
+##### getGuid()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -572,8 +605,9 @@ player:getGuid()
 
 ***
 
-<a name="getGuild{}"/>
-###### getGuild()
+<a name="getGuild"/>
+
+##### getGuild()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -586,8 +620,9 @@ player:getGuild()
 
 ***
 
-<a name="getGuildLevel{}"/>
-###### getGuildLevel()
+<a name="getGuildLevel"/>
+
+##### getGuildLevel()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -600,8 +635,9 @@ player:getGuildLevel()
 
 ***
 
-<a name="getGuildNick{}"/>
-###### getGuildNick()
+<a name="getGuildNick"/>
+
+##### getGuildNick()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -614,8 +650,9 @@ player:getGuildNick()
 
 ***
 
-<a name="getHouse{}"/>
-###### getHouse()
+<a name="getHouse"/>
+
+##### getHouse()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -628,8 +665,9 @@ player:getHouse()
 
 ***
 
-<a name="getInbox{}"/>
-###### getInbox()
+<a name="getInbox"/>
+
+##### getInbox()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -642,8 +680,9 @@ player:getInbox()
 
 ***
 
-<a name="getIp{}"/>
-###### getIp()
+<a name="getIp"/>
+
+##### getIp()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -656,8 +695,9 @@ player:getIp()
 
 ***
 
-<a name="getItemById{itemId, deepSearch[, subType = -1]}"/>
-###### getItemById(itemId, deepSearch[, subType = -1])
+<a name="getItemById"/>
+
+##### getItemById(itemId, deepSearch[, subType = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_deepSearch_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
@@ -670,8 +710,9 @@ player:getItemById(2400, false, -1)
 
 ***
 
-<a name="getItemCount{itemId[, subType = -1]}"/>
-###### getItemCount(itemId[, subType = -1])
+<a name="getItemCount"/>
+
+##### getItemCount(itemId[, subType = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
@@ -684,8 +725,9 @@ player:getItemCount(2400, -1)
 
 ***
 
-<a name="getLastLoginSaved{}"/>
-###### getLastLoginSaved()
+<a name="getLastLoginSaved"/>
+
+##### getLastLoginSaved()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -698,8 +740,9 @@ player:getLastLoginSaved()
 
 ***
 
-<a name="getLastLogout{}"/>
-###### getLastLogout()
+<a name="getLastLogout"/>
+
+##### getLastLogout()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -712,8 +755,9 @@ player:getLastLogout()
 
 ***
 
-<a name="getLevel{}"/>
-###### getLevel()
+<a name="getLevel"/>
+
+##### getLevel()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -726,8 +770,9 @@ player:getLevel()
 
 ***
 
-<a name="getMagicLevel{}"/>
-###### getMagicLevel()
+<a name="getMagicLevel"/>
+
+##### getMagicLevel()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -740,8 +785,9 @@ player:getMagicLevel()
 
 ***
 
-<a name="getManaSpent{}"/>
-###### getManaSpent()
+<a name="getManaSpent"/>
+
+##### getManaSpent()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -754,8 +800,9 @@ player:getManaSpent()
 
 ***
 
-<a name="getMaxSoul{}"/>
-###### getMaxSoul()
+<a name="getMaxSoul"/>
+
+##### getMaxSoul()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -768,8 +815,9 @@ player:getMaxSoul()
 
 ***
 
-<a name="getMoney{}"/>
-###### getMoney()
+<a name="getMoney"/>
+
+##### getMoney()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -782,8 +830,9 @@ player:getMoney()
 
 ***
 
-<a name="getParty{}"/>
-###### getParty()
+<a name="getParty"/>
+
+##### getParty()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -796,8 +845,9 @@ player:getParty()
 
 ***
 
-<a name="getPremiumDays{}"/>
-###### getPremiumDays()
+<a name="getPremiumDays"/>
+
+##### getPremiumDays()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -810,8 +860,9 @@ player:getPremiumDays()
 
 ***
 
-<a name="getSex{}"/>
-###### getSex()
+<a name="getSex"/>
+
+##### getSex()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -824,8 +875,9 @@ player:getSex()
 
 ***
 
-<a name="getSkillLevel{skillType}"/>
-###### getSkillLevel(skillType)
+<a name="getSkillLevel"/>
+
+##### getSkillLevel(skillType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skillType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -838,8 +890,9 @@ player:getSkillLevel(SKILL_FIST)
 
 ***
 
-<a name="getSkillPercent{skillType}"/>
-###### getSkillPercent(skillType)
+<a name="getSkillPercent"/>
+
+##### getSkillPercent(skillType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skillType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -852,8 +905,9 @@ player:getSkillPercent(SKILL_FIST)
 
 ***
 
-<a name="getSkillTries{skillType}"/>
-###### getSkillTries(skillType)
+<a name="getSkillTries"/>
+
+##### getSkillTries(skillType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skillType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -866,8 +920,9 @@ player:getSkillTries(SKILL_FIST)
 
 ***
 
-<a name="getSkullTime{}"/>
-###### getSkullTime()
+<a name="getSkullTime"/>
+
+##### getSkullTime()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -880,8 +935,9 @@ player:getSkullTime()
 
 ***
 
-<a name="getSlotItem{slot}"/>
-###### getSlotItem(slot)
+<a name="getSlotItem"/>
+
+##### getSlotItem(slot)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_slot_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -894,8 +950,9 @@ player:getSlotItem(CONST_SLOT_LEFT)
 
 ***
 
-<a name="getSoul{}"/>
-###### getSoul()
+<a name="getSoul"/>
+
+##### getSoul()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -908,8 +965,9 @@ player:getSoul()
 
 ***
 
-<a name="getStamina{}"/>
-###### getStamina()
+<a name="getStamina"/>
+
+##### getStamina()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -922,8 +980,9 @@ player:getStamina()
 
 ***
 
-<a name="getStorageValue{key}"/>
-###### getStorageValue(key)
+<a name="getStorageValue"/>
+
+##### getStorageValue(key)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -936,8 +995,9 @@ player:getStorageValue(1000)
 
 ***
 
-<a name="getTown{}"/>
-###### getTown()
+<a name="getTown"/>
+
+##### getTown()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -950,8 +1010,9 @@ player:getTown()
 
 ***
 
-<a name="getVocation{}"/>
-###### getVocation()
+<a name="getVocation"/>
+
+##### getVocation()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -964,8 +1025,9 @@ player:getVocation()
 
 ***
 
-<a name="hasBlessing{blessing}"/>
-###### hasBlessing(blessing)
+<a name="hasBlessing"/>
+
+##### hasBlessing(blessing)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_blessing_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -978,8 +1040,9 @@ player:hasBlessing(1)
 
 ***
 
-<a name="hasLearnedSpell{spellName}"/>
-###### hasLearnedSpell(spellName)
+<a name="hasLearnedSpell"/>
+
+##### hasLearnedSpell(spellName)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_spellName_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -992,8 +1055,9 @@ player:hasLearnedSpell(unknown)
 
 ***
 
-<a name="hasMount{mountId}"/>
-###### hasMount(mountId)
+<a name="hasMount"/>
+
+##### hasMount(mountId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_mountId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1006,8 +1070,9 @@ player:hasMount(unknown)
 
 ***
 
-<a name="hasOutfit{lookType[, addon = 0]}"/>
-###### hasOutfit(lookType[, addon = 0])
+<a name="hasOutfit"/>
+
+##### hasOutfit(lookType[, addon = 0])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_lookType_ - _No description_</li><li>_addon_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
@@ -1020,8 +1085,9 @@ player:hasOutfit(128, 0)
 
 ***
 
-<a name="isPlayer{}"/>
-###### isPlayer()
+<a name="isPlayer"/>
+
+##### isPlayer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -1034,8 +1100,9 @@ player:isPlayer()
 
 ***
 
-<a name="isPzLocked{}"/>
-###### isPzLocked()
+<a name="isPzLocked"/>
+
+##### isPzLocked()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -1048,8 +1115,9 @@ player:isPzLocked()
 
 ***
 
-<a name="learnSpell{spellName}"/>
-###### learnSpell(spellName)
+<a name="learnSpell"/>
+
+##### learnSpell(spellName)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_spellName_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1062,8 +1130,9 @@ player:learnSpell(unknown)
 
 ***
 
-<a name="openChannel{channelId}"/>
-###### openChannel(channelId)
+<a name="openChannel"/>
+
+##### openChannel(channelId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_channelId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1076,8 +1145,9 @@ player:openChannel(unknown)
 
 ***
 
-<a name="popupFYI{message}"/>
-###### popupFYI(message)
+<a name="popupFYI"/>
+
+##### popupFYI(message)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_message_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1090,8 +1160,9 @@ player:popupFYI(any_string)
 
 ***
 
-<a name="removeBlessing{blessing}"/>
-###### removeBlessing(blessing)
+<a name="removeBlessing"/>
+
+##### removeBlessing(blessing)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_blessing_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1104,8 +1175,9 @@ player:removeBlessing(1)
 
 ***
 
-<a name="removeExperience{experience[, sendText = false]}"/>
-###### removeExperience(experience[, sendText = false])
+<a name="removeExperience"/>
+
+##### removeExperience(experience[, sendText = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_experience_ - _No description_</li><li>_sendText_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -1118,8 +1190,9 @@ player:removeExperience(100, false)
 
 ***
 
-<a name="removeItem{itemId, count[, subType = -1[, ignoreEquipped = false]]}"/>
-###### removeItem(itemId, count[, subType = -1[, ignoreEquipped = false]])
+<a name="removeItem"/>
+
+##### removeItem(itemId, count[, subType = -1[, ignoreEquipped = false]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_count_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li><li>_ignoreEquipped_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -1132,8 +1205,9 @@ player:removeItem(2400, 1, -1, false)
 
 ***
 
-<a name="removeMoney{money}"/>
-###### removeMoney(money)
+<a name="removeMoney"/>
+
+##### removeMoney(money)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_money_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1146,8 +1220,9 @@ player:removeMoney(100)
 
 ***
 
-<a name="removeMount{mountId}"/>
-###### removeMount(mountId)
+<a name="removeMount"/>
+
+##### removeMount(mountId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_mountId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1160,8 +1235,9 @@ player:removeMount(unknown)
 
 ***
 
-<a name="removeOutfit{lookType}"/>
-###### removeOutfit(lookType)
+<a name="removeOutfit"/>
+
+##### removeOutfit(lookType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_lookType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1174,8 +1250,9 @@ player:removeOutfit(128)
 
 ***
 
-<a name="removeOutfitAddon{lookType, addon}"/>
-###### removeOutfitAddon(lookType, addon)
+<a name="removeOutfitAddon"/>
+
+##### removeOutfitAddon(lookType, addon)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_lookType_ - _No description_</li><li>_addon_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1188,8 +1265,9 @@ player:removeOutfitAddon(128, 2)
 
 ***
 
-<a name="removePremiumDays{days}"/>
-###### removePremiumDays(days)
+<a name="removePremiumDays"/>
+
+##### removePremiumDays(days)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_days_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1202,8 +1280,9 @@ player:removePremiumDays(1)
 
 ***
 
-<a name="save{}"/>
-###### save()
+<a name="save"/>
+
+##### save()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -1216,8 +1295,9 @@ player:save()
 
 ***
 
-<a name="sendChannelMessage{author, text, type, channelId}"/>
-###### sendChannelMessage(author, text, type, channelId)
+<a name="sendChannelMessage"/>
+
+##### sendChannelMessage(author, text, type, channelId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_author_ - _No description_</li><li>_text_ - _No description_</li><li>_type_ - _No description_</li><li>_channelId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1230,8 +1310,9 @@ player:sendChannelMessage(some_name, any_string, TALKTYPE_SAY, unknown)
 
 ***
 
-<a name="sendOutfitWindow{}"/>
-###### sendOutfitWindow()
+<a name="sendOutfitWindow"/>
+
+##### sendOutfitWindow()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -1244,8 +1325,9 @@ player:sendOutfitWindow()
 
 ***
 
-<a name="sendPrivateMessage{speaker, text[, type]}"/>
-###### sendPrivateMessage(speaker, text[, type])
+<a name="sendPrivateMessage"/>
+
+##### sendPrivateMessage(speaker, text[, type])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_speaker_ - _No description_</li><li>_text_ - _No description_</li><li>_type_ - _(optional)_</li></ul>
 > **Returns:** N/A  
@@ -1258,7 +1340,7 @@ player:sendPrivateMessage(some_userdata, any_string, nil)
 
 ***
 
-<a name="sendTextMessage{type, text[, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE[, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE]]}"/>
+<a name="sendTextMessage"/>
 ###### sendTextMessage(type, text[, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE[, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_type_ - _No description_</li><li>_text_ - _No description_</li><li>_position_ - _(optional)_</li><li>_primaryValue_ - _(optional, default: 0)_</li><li>_primaryColor_ - _(optional, default: TEXTCOLOR_NONE)_</li><li>_secondaryValue_ - _(optional, default: 0)_</li><li>_secondaryColor_ - _(optional, default: TEXTCOLOR_NONE)_</li></ul>
@@ -1272,8 +1354,9 @@ player:sendTextMessage(MESSAGE_STATUS_WARNING, any_string, nil, 0, TEXTCOLOR_NON
 
 ***
 
-<a name="sendTutorial{tutorialId}"/>
-###### sendTutorial(tutorialId)
+<a name="sendTutorial"/>
+
+##### sendTutorial(tutorialId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_tutorialId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1286,8 +1369,9 @@ player:sendTutorial(unknown)
 
 ***
 
-<a name="setAccountType{accountType}"/>
-###### setAccountType(accountType)
+<a name="setAccountType"/>
+
+##### setAccountType(accountType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_accountType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1300,8 +1384,9 @@ player:setAccountType(ACCOUNT_TYPE_GOD)
 
 ***
 
-<a name="setBankBalance{bankBalance}"/>
-###### setBankBalance(bankBalance)
+<a name="setBankBalance"/>
+
+##### setBankBalance(bankBalance)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_bankBalance_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1314,8 +1399,9 @@ player:setBankBalance(100)
 
 ***
 
-<a name="setCapacity{capacity}"/>
-###### setCapacity(capacity)
+<a name="setCapacity"/>
+
+##### setCapacity(capacity)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_capacity_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1328,8 +1414,9 @@ player:setCapacity(15000)
 
 ***
 
-<a name="setGhostMode{enabled}"/>
-###### setGhostMode(enabled)
+<a name="setGhostMode"/>
+
+##### setGhostMode(enabled)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_enabled_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1342,8 +1429,9 @@ player:setGhostMode(true)
 
 ***
 
-<a name="setGroup{group}"/>
-###### setGroup(group)
+<a name="setGroup"/>
+
+##### setGroup(group)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_group_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1356,8 +1444,9 @@ player:setGroup(some_userdata)
 
 ***
 
-<a name="setGuild{guild}"/>
-###### setGuild(guild)
+<a name="setGuild"/>
+
+##### setGuild(guild)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_guild_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1370,8 +1459,9 @@ player:setGuild(some_userdata)
 
 ***
 
-<a name="setGuildLevel{level}"/>
-###### setGuildLevel(level)
+<a name="setGuildLevel"/>
+
+##### setGuildLevel(level)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_level_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1384,8 +1474,9 @@ player:setGuildLevel(1)
 
 ***
 
-<a name="setGuildNick{nick}"/>
-###### setGuildNick(nick)
+<a name="setGuildNick"/>
+
+##### setGuildNick(nick)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_nick_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1398,8 +1489,9 @@ player:setGuildNick(some_name)
 
 ***
 
-<a name="setMaxMana{maxMana}"/>
-###### setMaxMana(maxMana)
+<a name="setMaxMana"/>
+
+##### setMaxMana(maxMana)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_maxMana_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1412,8 +1504,9 @@ player:setMaxMana(35)
 
 ***
 
-<a name="setSex{newSex}"/>
-###### setSex(newSex)
+<a name="setSex"/>
+
+##### setSex(newSex)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_newSex_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1426,8 +1519,9 @@ player:setSex(PLAYERSEX_MALE)
 
 ***
 
-<a name="setSkullTime{skullTime}"/>
-###### setSkullTime(skullTime)
+<a name="setSkullTime"/>
+
+##### setSkullTime(skullTime)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skullTime_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1440,8 +1534,9 @@ player:setSkullTime(unknown)
 
 ***
 
-<a name="setStamina{stamina}"/>
-###### setStamina(stamina)
+<a name="setStamina"/>
+
+##### setStamina(stamina)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_stamina_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1454,8 +1549,9 @@ player:setStamina(50)
 
 ***
 
-<a name="setStorageValue{key, value}"/>
-###### setStorageValue(key, value)
+<a name="setStorageValue"/>
+
+##### setStorageValue(key, value)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1468,8 +1564,9 @@ player:setStorageValue(1000, any_number)
 
 ***
 
-<a name="setTown{town}"/>
-###### setTown(town)
+<a name="setTown"/>
+
+##### setTown(town)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_town_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1482,8 +1579,9 @@ player:setTown(Town(0))
 
 ***
 
-<a name="setVocation{vocation}"/>
-###### setVocation(vocation)
+<a name="setVocation"/>
+
+##### setVocation(vocation)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_vocation_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -1496,8 +1594,9 @@ player:setVocation(some_userdata)
 
 ***
 
-<a name="showTextDialog{itemId[, text[, canWrite[, length]]]}"/>
-###### showTextDialog(itemId[, text[, canWrite[, length]]])
+<a name="showTextDialog"/>
+
+##### showTextDialog(itemId[, text[, canWrite[, length]]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_text_ - _(optional)_</li><li>_canWrite_ - _(optional)_</li><li>_length_ - _(optional)_</li></ul>
 > **Returns:** N/A  
