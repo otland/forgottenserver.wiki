@@ -1,5 +1,5 @@
 No description available at the moment.
-###Available methods:
+### Available methods:
 [getAccessList(listId)](#getAccessList{listId})  
 [getBedCount()](#getBedCount{})  
 [getBeds()](#getBeds{})  
@@ -13,14 +13,15 @@ No description available at the moment.
 [getTileCount()](#getTileCount{})  
 [getTiles()](#getTiles{})  
 [getTown()](#getTown{})  
-[setAccessList(listId, list)](#setAccessList{listId, list})  
-[setOwnerGuid(guid[, updateDatabase = true])](#setOwnerGuid{guid[, updateDatabase = true]})  
+[setAccessList(listId, list)](#setAccessList{listId,list})  
+[setOwnerGuid(guid, updateDatabase = true)](#setOwnerGuid)  
 
 
 ***
 
 <a name="getAccessList{listId}"/>
-###### getAccessList(listId)
+
+##### getAccessList(listId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_listId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -34,7 +35,8 @@ house:getAccessList(GUEST_LIST)
 ***
 
 <a name="getBedCount{}"/>
-###### getBedCount()
+
+##### getBedCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -48,7 +50,8 @@ house:getBedCount()
 ***
 
 <a name="getBeds{}"/>
-###### getBeds()
+
+##### getBeds()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -62,7 +65,8 @@ house:getBeds()
 ***
 
 <a name="getDoorCount{}"/>
-###### getDoorCount()
+
+##### getDoorCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -76,7 +80,8 @@ house:getDoorCount()
 ***
 
 <a name="getDoors{}"/>
-###### getDoors()
+
+##### getDoors()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -90,7 +95,8 @@ house:getDoors()
 ***
 
 <a name="getExitPosition{}"/>
-###### getExitPosition()
+
+##### getExitPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -104,7 +110,8 @@ house:getExitPosition()
 ***
 
 <a name="getId{}"/>
-###### getId()
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -118,7 +125,8 @@ house:getId()
 ***
 
 <a name="getName{}"/>
-###### getName()
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -132,7 +140,8 @@ house:getName()
 ***
 
 <a name="getOwnerGuid{}"/>
-###### getOwnerGuid()
+
+##### getOwnerGuid()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -146,7 +155,8 @@ house:getOwnerGuid()
 ***
 
 <a name="getRent{}"/>
-###### getRent()
+
+##### getRent()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -160,7 +170,8 @@ house:getRent()
 ***
 
 <a name="getTileCount{}"/>
-###### getTileCount()
+
+##### getTileCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -174,7 +185,8 @@ house:getTileCount()
 ***
 
 <a name="getTiles{}"/>
-###### getTiles()
+
+##### getTiles()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -188,7 +200,8 @@ house:getTiles()
 ***
 
 <a name="getTown{}"/>
-###### getTown()
+
+##### getTown()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -201,8 +214,9 @@ house:getTown()
 
 ***
 
-<a name="setAccessList{listId, list}"/>
-###### setAccessList(listId, list)
+<a name="setAccessList{listId,list}"/>
+
+##### setAccessList(listId, list)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_listId_ - _No description_</li><li>_list_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -215,8 +229,9 @@ house:setAccessList(GUEST_LIST, house_name_list)
 
 ***
 
-<a name="setOwnerGuid{guid[, updateDatabase = true]}"/>
-###### setOwnerGuid(guid[, updateDatabase = true])
+<a name="setOwnerGuid"/>
+
+##### setOwnerGuid(guid[, updateDatabase = true])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_guid_ - _No description_</li><li>_updateDatabase_ - _(optional, default: true)_</li></ul>
 > **Returns:** N/A  
