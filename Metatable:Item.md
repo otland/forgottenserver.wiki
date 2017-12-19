@@ -50,7 +50,7 @@ No description available at the moment.
 local item = Item(...)
 item:clone()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -65,7 +65,7 @@ item:clone()
 local item = Item(...)
 item:decay()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -80,7 +80,7 @@ item:decay()
 local item = Item(...)
 item:getActionId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -95,7 +95,7 @@ item:getActionId()
 local item = Item(...)
 item:getArticle()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -110,7 +110,7 @@ item:getArticle()
 local item = Item(...)
 item:getAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -125,7 +125,7 @@ item:getAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 local item = Item(...)
 item:getCharges()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -140,7 +140,7 @@ item:getCharges()
 local item = Item(...)
 item:getCount()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -155,7 +155,7 @@ item:getCount()
 local item = Item(...)
 item:getDescription(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -170,7 +170,7 @@ item:getDescription(1)
 local item = Item(...)
 item:getFluidType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -185,7 +185,7 @@ item:getFluidType()
 local item = Item(...)
 item:getId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -200,7 +200,7 @@ item:getId()
 local item = Item(...)
 item:getName()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -215,7 +215,7 @@ item:getName()
 local item = Item(...)
 item:getParent()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -230,7 +230,7 @@ item:getParent()
 local item = Item(...)
 item:getPluralName()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -245,7 +245,7 @@ item:getPluralName()
 local item = Item(...)
 item:getPosition()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -260,7 +260,7 @@ item:getPosition()
 local item = Item(...)
 item:getSubType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -275,7 +275,7 @@ item:getSubType()
 local item = Item(...)
 item:getTile()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -290,7 +290,7 @@ item:getTile()
 local item = Item(...)
 item:getTopParent()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -305,7 +305,7 @@ item:getTopParent()
 local item = Item(...)
 item:getType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -320,7 +320,7 @@ item:getType()
 local item = Item(...)
 item:getUniqueId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -335,7 +335,7 @@ item:getUniqueId()
 local item = Item(...)
 item:getWeight()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -350,7 +350,7 @@ item:getWeight()
 local item = Item(...)
 item:hasAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -365,7 +365,7 @@ item:hasAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 local item = Item(...)
 item:hasProperty(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -380,7 +380,7 @@ item:hasProperty(unknown)
 local item = Item(...)
 item:isContainer()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -395,7 +395,7 @@ item:isContainer()
 local item = Item(...)
 item:isCreature()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -410,7 +410,7 @@ item:isCreature()
 local item = Item(...)
 item:isItem()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -425,7 +425,7 @@ item:isItem()
 local item = Item(...)
 item:isPlayer()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -440,7 +440,7 @@ item:isPlayer()
 local item = Item(...)
 item:isTeleport()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -455,7 +455,7 @@ item:isTeleport()
 local item = Item(...)
 item:isTile()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -470,7 +470,7 @@ item:isTile()
 local item = Item(...)
 item:moveTo(Position())
 ```
-> **Added in version:** 1.0 (only position), extended with support for cylinders in 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0 (only position), extended with support for cylinders in 1.1
 
 ***
 
@@ -485,7 +485,7 @@ item:moveTo(Position())
 local item = Item(...)
 item:remove(-1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -500,7 +500,7 @@ item:remove(-1)
 local item = Item(...)
 item:removeAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -515,7 +515,7 @@ item:removeAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
 local item = Item(...)
 item:setActionId(1000)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -530,7 +530,7 @@ item:setActionId(1000)
 local item = Item(...)
 item:setAttribute(ITEM_ATTRIBUTE_DESCRIPTION, any_string)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -545,7 +545,7 @@ item:setAttribute(ITEM_ATTRIBUTE_DESCRIPTION, any_string)
 local item = Item(...)
 item:split(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -560,4 +560,4 @@ item:split(1)
 local item = Item(...)
 item:transform(2400, -1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
