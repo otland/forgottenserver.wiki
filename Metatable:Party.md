@@ -1,26 +1,27 @@
 No description available at the moment.
-###Available methods:
-[addInvite(player)](#addInvite{player})  
-[addMember(player)](#addMember{player})  
-[disband()](#disband{})  
-[getInviteeCount()](#getInviteeCount{})  
-[getInvitees()](#getInvitees{})  
-[getLeader()](#getLeader{})  
-[getMemberCount()](#getMemberCount{})  
-[getMembers()](#getMembers{})  
-[isSharedExperienceActive()](#isSharedExperienceActive{})  
-[isSharedExperienceEnabled()](#isSharedExperienceEnabled{})  
-[removeInvite(player)](#removeInvite{player})  
-[removeMember(player)](#removeMember{player})  
-[setLeader(player)](#setLeader{player})  
-[setSharedExperience(active)](#setSharedExperience{active})  
-[shareExperience(experience)](#shareExperience{experience})  
+### Available methods:
+[addInvite(player)](#addInvite)  
+[addMember(player)](#addMember)  
+[disband()](#disband)  
+[getInviteeCount()](#getInviteeCount)  
+[getInvitees()](#getInvitees)  
+[getLeader()](#getLeader)  
+[getMemberCount()](#getMemberCount)  
+[getMembers()](#getMembers)  
+[isSharedExperienceActive()](#isSharedExperienceActive)  
+[isSharedExperienceEnabled()](#isSharedExperienceEnabled)  
+[removeInvite(player)](#removeInvite)  
+[removeMember(player)](#removeMember)  
+[setLeader(player)](#setLeader)  
+[setSharedExperience(active)](#setSharedExperience)  
+[shareExperience(experience)](#shareExperience)  
 
 
 ***
 
-<a name="addInvite{player}"/>
-###### addInvite(player)
+<a name="addInvite"/>
+
+##### addInvite(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -33,8 +34,9 @@ party:addInvite(some_userdata)
 
 ***
 
-<a name="addMember{player}"/>
-###### addMember(player)
+<a name="addMember"/>
+
+##### addMember(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -47,8 +49,9 @@ party:addMember(some_userdata)
 
 ***
 
-<a name="disband{}"/>
-###### disband()
+<a name="disband"/>
+
+##### disband()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -61,8 +64,9 @@ party:disband()
 
 ***
 
-<a name="getInviteeCount{}"/>
-###### getInviteeCount()
+<a name="getInviteeCount"/>
+
+##### getInviteeCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -75,8 +79,9 @@ party:getInviteeCount()
 
 ***
 
-<a name="getInvitees{}"/>
-###### getInvitees()
+<a name="getInvitees"/>
+
+##### getInvitees()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -89,8 +94,9 @@ party:getInvitees()
 
 ***
 
-<a name="getLeader{}"/>
-###### getLeader()
+<a name="getLeader"/>
+
+##### getLeader()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -103,8 +109,9 @@ party:getLeader()
 
 ***
 
-<a name="getMemberCount{}"/>
-###### getMemberCount()
+<a name="getMemberCount"/>
+
+##### getMemberCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -117,8 +124,9 @@ party:getMemberCount()
 
 ***
 
-<a name="getMembers{}"/>
-###### getMembers()
+<a name="getMembers"/>
+
+##### getMembers()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -131,8 +139,9 @@ party:getMembers()
 
 ***
 
-<a name="isSharedExperienceActive{}"/>
-###### isSharedExperienceActive()
+<a name="isSharedExperienceActive"/>
+
+##### isSharedExperienceActive()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -145,8 +154,9 @@ party:isSharedExperienceActive()
 
 ***
 
-<a name="isSharedExperienceEnabled{}"/>
-###### isSharedExperienceEnabled()
+<a name="isSharedExperienceEnabled"/>
+
+##### isSharedExperienceEnabled()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -159,8 +169,9 @@ party:isSharedExperienceEnabled()
 
 ***
 
-<a name="removeInvite{player}"/>
-###### removeInvite(player)
+<a name="removeInvite"/>
+
+##### removeInvite(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -173,8 +184,9 @@ party:removeInvite(some_userdata)
 
 ***
 
-<a name="removeMember{player}"/>
-###### removeMember(player)
+<a name="removeMember"/>
+
+##### removeMember(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -187,8 +199,9 @@ party:removeMember(some_userdata)
 
 ***
 
-<a name="setLeader{player}"/>
-###### setLeader(player)
+<a name="setLeader"/>
+
+##### setLeader(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -201,8 +214,9 @@ party:setLeader(some_userdata)
 
 ***
 
-<a name="setSharedExperience{active}"/>
-###### setSharedExperience(active)
+<a name="setSharedExperience"/>
+
+##### setSharedExperience(active)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_active_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -215,8 +229,9 @@ party:setSharedExperience(unknown)
 
 ***
 
-<a name="shareExperience{experience}"/>
-###### shareExperience(experience)
+<a name="shareExperience"/>
+
+##### shareExperience(experience)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_experience_ - _No description_</li></ul>
 > **Returns:** N/A  
