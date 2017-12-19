@@ -8,60 +8,60 @@ local creature = Creature(name)
 ```
 ### Available methods:
 [addCondition(condition, force = false)](#addCondition)  
-[addHealth(healthChange)](#addHealth{healthChange})  
+[addHealth(healthChange)](#addHealth)  
 [addMana(manaChange, animationOnLoss = false)](#addMana)  
-[canSee(position)](#canSee{position})  
-[canSeeCreature(creature)](#canSeeCreature{creature})  
-[changeSpeed(delta)](#changeSpeed{delta})  
-[getBaseSpeed()](#getBaseSpeed{})  
+[canSee(position)](#canSee)  
+[canSeeCreature(creature)](#canSeeCreature)  
+[changeSpeed(delta)](#changeSpeed)  
+[getBaseSpeed()](#getBaseSpeed)  
 [getCondition(conditionType, conditionId = CONDITIONID_COMBAT, subId = 0)](#getCondition)  
-[getDamageMap()](#getDamageMap{})  
-[getDescription(distance)](#getDescription{distance})  
-[getDirection()](#getDirection{})  
-[getEvents()](#getEvents{})  
-[getFollowCreature()](#getFollowCreature{})  
-[getHealth()](#getHealth{})  
-[getId()](#getId{})  
-[getLight()](#getLight{})  
-[getMana()](#getMana{})  
-[getMaster()](#getMaster{})  
-[getMaxHealth()](#getMaxHealth{})  
-[getMaxMana()](#getMaxMana{})  
-[getName()](#getName{})  
-[getOutfit()](#getOutfit{})  
-[getParent()](#getParent{})  
+[getDamageMap()](#getDamageMap)  
+[getDescription(distance)](#getDescription)  
+[getDirection()](#getDirection)  
+[getEvents()](#getEvents)  
+[getFollowCreature()](#getFollowCreature)  
+[getHealth()](#getHealth)  
+[getId()](#getId)  
+[getLight()](#getLight)  
+[getMana()](#getMana)  
+[getMaster()](#getMaster)  
+[getMaxHealth()](#getMaxHealth)  
+[getMaxMana()](#getMaxMana)  
+[getName()](#getName)  
+[getOutfit()](#getOutfit)  
+[getParent()](#getParent)  
 [getPathTo(pos, minTargetDist = 0, maxTargetDist = 1, fullPathSearch = true, clearSight = true, maxSearchDist = 0)](#getPathTo)  
-[getPosition()](#getPosition{})  
-[getSkull()](#getSkull{})  
-[getSpeed()](#getSpeed{})  
-[getSummons()](#getSummons{})  
-[getTarget()](#getTarget{})  
-[getTile()](#getTile{})  
-[isCreature()](#isCreature{})  
-[isHealthHidden()](#isHealthHidden{})  
-[isInGhostMode()](#isInGhostMode{})  
-[isItem()](#isItem{})  
-[isMonster()](#isMonster{})  
-[isNpc()](#isNpc{})  
-[isPlayer()](#isPlayer{})  
-[isRemoved()](#isRemoved{})  
-[isTile()](#isTile{})  
-[registerEvent(name)](#registerEvent{name})  
-[remove()](#remove{})  
+[getPosition()](#getPosition)  
+[getSkull()](#getSkull)  
+[getSpeed()](#getSpeed)  
+[getSummons()](#getSummons)  
+[getTarget()](#getTarget)  
+[getTile()](#getTile)  
+[isCreature()](#isCreature)  
+[isHealthHidden()](#isHealthHidden)  
+[isInGhostMode()](#isInGhostMode)  
+[isItem()](#isItem)  
+[isMonster()](#isMonster)  
+[isNpc()](#isNpc)  
+[isPlayer()](#isPlayer)  
+[isRemoved()](#isRemoved)  
+[isTile()](#isTile)  
+[registerEvent(name)](#registerEvent)  
+[remove()](#remove)  
 [removeCondition(conditionType, conditionId = CONDITIONID_COMBAT, subId = 0, force = false)](#removeCondition)  
 [say(text, type, ghost = false, target = nil, position)](#say)  
-[setDirection(direction)](#setDirection{direction})  
-[setDropLoot(doDrop)](#setDropLoot{doDrop})  
-[setFollowCreature(followedCreature)](#setFollowCreature{followedCreature})  
-[setHiddenHealth(hide)](#setHiddenHealth{hide})  
-[setLight(color, level)](#setLight{color,level})  
-[setMaster(master)](#setMaster{master})  
-[setMaxHealth(maxHealth)](#setMaxHealth{maxHealth})  
-[setOutfit(outfit)](#setOutfit{outfit})  
-[setSkull(skull)](#setSkull{skull}) 
-[setTarget(target)](#setTarget{target})  
+[setDirection(direction)](#setDirection)  
+[setDropLoot(doDrop)](#setDropLoot)  
+[setFollowCreature(followedCreature)](#setFollowCreature)  
+[setHiddenHealth(hide)](#setHiddenHealth)  
+[setLight(color, level)](#setLight)  
+[setMaster(master)](#setMaster)  
+[setMaxHealth(maxHealth)](#setMaxHealth)  
+[setOutfit(outfit)](#setOutfit)  
+[setSkull(skull)](#setSkull}) 
+[setTarget(target)](#setTarget)  
 [teleportTo(position, pushMovement = false)](#teleportTo)  
-[unregisterEvent(name)](#unregisterEvent{name})  
+[unregisterEvent(name)](#unregisterEvent)  
 
 
 ***
@@ -77,11 +77,11 @@ local creature = Creature(name)
 local creature = Creature(...)
 creature:addCondition(some_userdata, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="addHealth{healthChange}"/>
+<a name="addHealth"/>
 
 ##### addHealth(healthChange)
 > **Description:** N/A  
@@ -92,7 +92,7 @@ creature:addCondition(some_userdata, false)
 local creature = Creature(...)
 creature:addHealth(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -107,11 +107,11 @@ creature:addHealth(1)
 local creature = Creature(...)
 creature:addMana(1, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="canSee{position}"/>
+<a name="canSee"/>
 
 ##### canSee(position)
 > **Description:** N/A  
@@ -122,11 +122,11 @@ creature:addMana(1, false)
 local creature = Creature(...)
 creature:canSee(Position())
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="canSeeCreature{creature}"/>
+<a name="canSeeCreature"/>
 
 ##### canSeeCreature(creature)
 > **Description:** N/A  
@@ -137,11 +137,11 @@ creature:canSee(Position())
 local creature = Creature(...)
 creature:canSeeCreature(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="changeSpeed{delta}"/>
+<a name="changeSpeed"/>
 
 ##### changeSpeed(delta)
 > **Description:** N/A  
@@ -152,11 +152,11 @@ creature:canSeeCreature(some_userdata)
 local creature = Creature(...)
 creature:changeSpeed(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getBaseSpeed{}"/>
+<a name="getBaseSpeed"/>
 
 ##### getBaseSpeed()
 > **Description:** N/A  
@@ -167,7 +167,7 @@ creature:changeSpeed(unknown)
 local creature = Creature(...)
 creature:getBaseSpeed()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -182,11 +182,11 @@ creature:getBaseSpeed()
 local creature = Creature(...)
 creature:getCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getDamageMap{}"/>
+<a name="getDamageMap"/>
 
 ##### getDamageMap()
 > **Description:** N/A  
@@ -197,11 +197,11 @@ creature:getCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0)
 local creature = Creature(...)
 creature:getDamageMap()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getDescription{distance}"/>
+<a name="getDescription"/>
 
 ##### getDescription(distance)
 > **Description:** N/A  
@@ -212,11 +212,11 @@ creature:getDamageMap()
 local creature = Creature(...)
 creature:getDescription(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getDirection{}"/>
+<a name="getDirection"/>
 
 ##### getDirection()
 > **Description:** N/A  
@@ -227,11 +227,11 @@ creature:getDescription(1)
 local creature = Creature(...)
 creature:getDirection()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getEvents{}"/>
+<a name="getEvents"/>
 
 ##### getEvents()
 > **Description:** N/A  
@@ -242,11 +242,11 @@ creature:getDirection()
 local creature = Creature(...)
 creature:getEvents()
 ```
-> **Added in version:** 1.2
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.2
 
 ***
 
-<a name="getFollowCreature{}"/>
+<a name="getFollowCreature"/>
 
 ##### getFollowCreature()
 > **Description:** N/A  
@@ -257,11 +257,11 @@ creature:getEvents()
 local creature = Creature(...)
 creature:getFollowCreature()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getHealth{}"/>
+<a name="getHealth"/>
 
 ##### getHealth()
 > **Description:** N/A  
@@ -272,11 +272,11 @@ creature:getFollowCreature()
 local creature = Creature(...)
 creature:getHealth()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getId{}"/>
+<a name="getId"/>
 
 ##### getId()
 > **Description:** N/A  
@@ -287,11 +287,11 @@ creature:getHealth()
 local creature = Creature(...)
 creature:getId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getLight{}"/>
+<a name="getLight"/>
 
 ##### getLight()
 > **Description:** N/A  
@@ -302,11 +302,11 @@ creature:getId()
 local creature = Creature(...)
 creature:getLight()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getMana{}"/>
+<a name="getMana"/>
 
 ##### getMana()
 > **Description:** N/A  
@@ -317,11 +317,11 @@ creature:getLight()
 local creature = Creature(...)
 creature:getMana()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getMaster{}"/>
+<a name="getMaster"/>
 
 ##### getMaster()
 > **Description:** N/A  
@@ -332,11 +332,11 @@ creature:getMana()
 local creature = Creature(...)
 creature:getMaster()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getMaxHealth{}"/>
+<a name="getMaxHealth"/>
 
 ##### getMaxHealth()
 > **Description:** N/A  
@@ -347,11 +347,11 @@ creature:getMaster()
 local creature = Creature(...)
 creature:getMaxHealth()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getMaxMana{}"/>
+<a name="getMaxMana"/>
 
 ##### getMaxMana()
 > **Description:** N/A  
@@ -362,11 +362,11 @@ creature:getMaxHealth()
 local creature = Creature(...)
 creature:getMaxMana()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getName{}"/>
+<a name="getName"/>
 
 ##### getName()
 > **Description:** N/A  
@@ -377,11 +377,11 @@ creature:getMaxMana()
 local creature = Creature(...)
 creature:getName()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getOutfit{}"/>
+<a name="getOutfit"/>
 
 ##### getOutfit()
 > **Description:** N/A  
@@ -392,11 +392,11 @@ creature:getName()
 local creature = Creature(...)
 creature:getOutfit()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getParent{}"/>
+<a name="getParent"/>
 
 ##### getParent()
 > **Description:** N/A  
@@ -407,7 +407,7 @@ creature:getOutfit()
 local creature = Creature(...)
 creature:getParent()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -422,11 +422,11 @@ creature:getParent()
 local creature = Creature(...)
 creature:getPathTo(Position(), 0, 1, true, true, 0)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getPosition{}"/>
+<a name="getPosition"/>
 
 ##### getPosition()
 > **Description:** N/A  
@@ -437,11 +437,11 @@ creature:getPathTo(Position(), 0, 1, true, true, 0)
 local creature = Creature(...)
 creature:getPosition()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getSkull{}"/>
+<a name="getSkull"/>
 
 ##### getSkull()
 > **Description:** N/A  
@@ -452,11 +452,11 @@ creature:getPosition()
 local creature = Creature(...)
 creature:getSkull()
 ```
-> **Added in version:** 1.0 for players, since 1.1 for any creature
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0 for players, since 1.1 for any creature
 
 ***
 
-<a name="getSpeed{}"/>
+<a name="getSpeed"/>
 
 ##### getSpeed()
 > **Description:** N/A  
@@ -467,11 +467,11 @@ creature:getSkull()
 local creature = Creature(...)
 creature:getSpeed()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getSummons{}"/>
+<a name="getSummons"/>
 
 ##### getSummons()
 > **Description:** N/A  
@@ -482,11 +482,11 @@ creature:getSpeed()
 local creature = Creature(...)
 creature:getSummons()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getTarget{}"/>
+<a name="getTarget"/>
 
 ##### getTarget()
 > **Description:** N/A  
@@ -497,11 +497,11 @@ creature:getSummons()
 local creature = Creature(...)
 creature:getTarget()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="getTile{}"/>
+<a name="getTile"/>
 
 ##### getTile()
 > **Description:** N/A  
@@ -512,11 +512,11 @@ creature:getTarget()
 local creature = Creature(...)
 creature:getTile()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isCreature{}"/>
+<a name="isCreature"/>
 
 ##### isCreature()
 > **Description:** N/A  
@@ -527,11 +527,11 @@ creature:getTile()
 local creature = Creature(...)
 creature:isCreature()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isHealthHidden{}"/>
+<a name="isHealthHidden"/>
 
 ##### isHealthHidden()
 > **Description:** N/A  
@@ -542,11 +542,11 @@ creature:isCreature()
 local creature = Creature(...)
 creature:isHealthHidden()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isInGhostMode{}"/>
+<a name="isInGhostMode"/>
 
 ##### isInGhostMode()
 > **Description:** N/A  
@@ -557,11 +557,11 @@ creature:isHealthHidden()
 local creature = Creature(...)
 creature:isInGhostMode()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isItem{}"/>
+<a name="isItem"/>
 
 ##### isItem()
 > **Description:** N/A  
@@ -572,11 +572,11 @@ creature:isInGhostMode()
 local creature = Creature(...)
 creature:isItem()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isMonster{}"/>
+<a name="isMonster"/>
 
 ##### isMonster()
 > **Description:** N/A  
@@ -587,11 +587,11 @@ creature:isItem()
 local creature = Creature(...)
 creature:isMonster()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isNpc{}"/>
+<a name="isNpc"/>
 
 ##### isNpc()
 > **Description:** N/A  
@@ -602,11 +602,11 @@ creature:isMonster()
 local creature = Creature(...)
 creature:isNpc()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isPlayer{}"/>
+<a name="isPlayer"/>
 
 ##### isPlayer()
 > **Description:** N/A  
@@ -617,11 +617,11 @@ creature:isNpc()
 local creature = Creature(...)
 creature:isPlayer()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isRemoved{}"/>
+<a name="isRemoved"/>
 
 ##### isRemoved()
 > **Description:** N/A  
@@ -632,11 +632,11 @@ creature:isPlayer()
 local creature = Creature(...)
 creature:isRemoved()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="isTile{}"/>
+<a name="isTile"/>
 
 ##### isTile()
 > **Description:** N/A  
@@ -647,11 +647,11 @@ creature:isRemoved()
 local creature = Creature(...)
 creature:isTile()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
-<a name="registerEvent{name}"/>
+<a name="registerEvent"/>
 
 ##### registerEvent(name)
 > **Description:** N/A  
@@ -662,11 +662,11 @@ creature:isTile()
 local creature = Creature(...)
 creature:registerEvent(some_name)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="remove{}"/>
+<a name="remove"/>
 
 ##### remove()
 > **Description:** N/A  
@@ -677,7 +677,7 @@ creature:registerEvent(some_name)
 local creature = Creature(...)
 creature:remove()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -692,7 +692,7 @@ creature:remove()
 local creature = Creature(...)
 creature:removeCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -707,11 +707,11 @@ creature:removeCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0, false)
 local creature = Creature(...)
 creature:say(any_string, TALKTYPE_SAY, false, nil, nil)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setDirection{direction}"/>
+<a name="setDirection"/>
 
 ##### setDirection(direction)
 > **Description:** N/A  
@@ -722,11 +722,11 @@ creature:say(any_string, TALKTYPE_SAY, false, nil, nil)
 local creature = Creature(...)
 creature:setDirection(NORTH)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setDropLoot{doDrop}"/>
+<a name="setDropLoot"/>
 
 ##### setDropLoot(doDrop)
 > **Description:** N/A  
@@ -737,11 +737,11 @@ creature:setDirection(NORTH)
 local creature = Creature(...)
 creature:setDropLoot(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setFollowCreature{followedCreature}"/>
+<a name="setFollowCreature"/>
 
 ##### setFollowCreature(followedCreature)
 > **Description:** N/A  
@@ -752,11 +752,11 @@ creature:setDropLoot(unknown)
 local creature = Creature(...)
 creature:setFollowCreature(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setHiddenHealth{hide}"/>
+<a name="setHiddenHealth"/>
 
 ##### setHiddenHealth(hide)
 > **Description:** N/A  
@@ -767,11 +767,11 @@ creature:setFollowCreature(some_userdata)
 local creature = Creature(...)
 creature:setHiddenHealth(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setLight{color,level}"/>
+<a name="setLight"/>
 
 ##### setLight(color, level)
 > **Description:** N/A  
@@ -782,11 +782,11 @@ creature:setHiddenHealth(unknown)
 local creature = Creature(...)
 creature:setLight(0xD7, LIGHT_LEVEL_DAY)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setMaster{master}"/>
+<a name="setMaster"/>
 
 ##### setMaster(master)
 > **Description:** N/A  
@@ -797,11 +797,11 @@ creature:setLight(0xD7, LIGHT_LEVEL_DAY)
 local creature = Creature(...)
 creature:setMaster(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setMaxHealth{maxHealth}"/>
+<a name="setMaxHealth"/>
 
 ##### setMaxHealth(maxHealth)
 > **Description:** N/A  
@@ -812,11 +812,11 @@ creature:setMaster(some_userdata)
 local creature = Creature(...)
 creature:setMaxHealth(185)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setOutfit{outfit}"/>
+<a name="setOutfit"/>
 
 ##### setOutfit(outfit)
 > **Description:** N/A  
@@ -827,11 +827,11 @@ creature:setMaxHealth(185)
 local creature = Creature(...)
 creature:setOutfit(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="setSkull{skull}"/>
+<a name="setSkull"/>
 
 ##### setSkull(skull)
 > **Description:** N/A  
@@ -842,11 +842,11 @@ creature:setOutfit(unknown)
 local creature = Creature(...)
 creature:setSkull(SKULL_RED)
 ```
-> **Added in version:** 1.0 for players, since 1.1 for any creature
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0 for players, since 1.1 for any creature
 
 ***
 
-<a name="setTarget{target}"/>
+<a name="setTarget"/>
 
 ##### setTarget(target)
 > **Description:** N/A  
@@ -857,7 +857,7 @@ creature:setSkull(SKULL_RED)
 local creature = Creature(...)
 creature:setTarget(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -872,11 +872,11 @@ creature:setTarget(some_userdata)
 local creature = Creature(...)
 creature:teleportTo(Position(), false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
-<a name="unregisterEvent{name}"/>
+<a name="unregisterEvent"/>
 
 ##### unregisterEvent(name)
 > **Description:** N/A  
@@ -887,4 +887,4 @@ creature:teleportTo(Position(), false)
 local creature = Creature(...)
 creature:unregisterEvent(some_name)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
