@@ -2,14 +2,15 @@ Spells stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onCastSpell()](#onCastSpell)  
 
 
 ***
 
 <a name="onCastSpell"/>
-###### onCastSpell()
+
+##### onCastSpell()
 > **Description:** This event is called when a spell is casted.  
 > **Parameters:** <ul><li>_creature_ - _Creature userdata of the creature that is casting the spell_</li><li>_var_ - _[[Variant|Metatable:Variant]]_</li><li>_isHotkey_ - _Boolean, true if hotkey was used. This parameter is only available for rune spells_</li></ul>
 > **Accepted return values:** Boolean  
