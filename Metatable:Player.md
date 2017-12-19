@@ -121,7 +121,7 @@ local player = Player(name or wildcard)
 local player = Player(...)
 player:addBlessing(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -136,7 +136,7 @@ player:addBlessing(1)
 local player = Player(...)
 player:addExperience(100, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -151,7 +151,7 @@ player:addExperience(100, false)
 local player = Player(...)
 player:addItem(2400, 1, true, 1, CONST_SLOT_WHEREEVER)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -166,7 +166,7 @@ player:addItem(2400, 1, true, 1, CONST_SLOT_WHEREEVER)
 local player = Player(...)
 player:addItemEx(some_userdata, false, INDEX_WHEREEVER, 0)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -181,7 +181,7 @@ player:addItemEx(some_userdata, false, INDEX_WHEREEVER, 0)
 local player = Player(...)
 player:addItemEx(some_userdata, true, CONST_SLOT_WHEREEVER)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -196,7 +196,7 @@ player:addItemEx(some_userdata, true, CONST_SLOT_WHEREEVER)
 local player = Player(...)
 player:addManaSpent(100)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -211,7 +211,7 @@ player:addManaSpent(100)
 local player = Player(...)
 player:addMapMark(Position(), MAPMARK_LOCK, any_string)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -226,7 +226,7 @@ player:addMapMark(Position(), MAPMARK_LOCK, any_string)
 local player = Player(...)
 player:addMoney(100)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -241,7 +241,7 @@ player:addMoney(100)
 local player = Player(...)
 player:addMount(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -256,7 +256,7 @@ player:addMount(unknown)
 local player = Player(...)
 player:addOutfit(128)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -271,7 +271,7 @@ player:addOutfit(128)
 local player = Player(...)
 player:addOutfitAddon(128, 2)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -286,7 +286,7 @@ player:addOutfitAddon(128, 2)
 local player = Player(...)
 player:addPremiumDays(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -301,7 +301,7 @@ player:addPremiumDays(1)
 local player = Player(...)
 player:addSkillTries(SKILL_FIST, 10)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -316,7 +316,7 @@ player:addSkillTries(SKILL_FIST, 10)
 local player = Player(...)
 player:addSoul(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -331,7 +331,7 @@ player:addSoul(1)
 local player = Player(...)
 player:canLearnSpell(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -346,7 +346,7 @@ player:canLearnSpell(unknown)
 local player = Player(...)
 player:channelSay(some_userdata, TALKTYPE_SAY, any_string, unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -361,7 +361,7 @@ player:channelSay(some_userdata, TALKTYPE_SAY, any_string, unknown)
 local player = Player(...)
 player:forgetSpell(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -376,7 +376,7 @@ player:forgetSpell(unknown)
 local player = Player(...)
 player:getAccountId()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -391,7 +391,7 @@ player:getAccountId()
 local player = Player(...)
 player:getAccountType()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -406,7 +406,7 @@ player:getAccountType()
 local player = Player(...)
 player:getBankBalance()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -421,7 +421,7 @@ player:getBankBalance()
 local player = Player(...)
 player:getBaseMagicLevel()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -436,7 +436,7 @@ player:getBaseMagicLevel()
 local player = Player(...)
 player:getCapacity()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -451,7 +451,7 @@ player:getCapacity()
 local player = Player(...)
 player:getClient()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -466,7 +466,7 @@ player:getClient()
 local player = Player(...)
 player:getContainerById(some_id)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -481,7 +481,7 @@ player:getContainerById(some_id)
 local player = Player(...)
 player:getContainerId(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -496,7 +496,7 @@ player:getContainerId(some_userdata)
 local player = Player(...)
 player:getContainerIndex(some_id)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -511,7 +511,7 @@ player:getContainerIndex(some_id)
 local player = Player(...)
 player:getDeathPenalty()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -526,7 +526,7 @@ player:getDeathPenalty()
 local player = Player(...)
 player:getDepotChest(0, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -541,7 +541,7 @@ player:getDepotChest(0, false)
 local player = Player(...)
 player:getEffectiveSkillLevel(SKILL_FIST)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -556,7 +556,7 @@ player:getEffectiveSkillLevel(SKILL_FIST)
 local player = Player(...)
 player:getExperience()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -571,7 +571,7 @@ player:getExperience()
 local player = Player(...)
 player:getFreeCapacity()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -586,7 +586,7 @@ player:getFreeCapacity()
 local player = Player(...)
 player:getGroup()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -601,7 +601,7 @@ player:getGroup()
 local player = Player(...)
 player:getGuid()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -616,7 +616,7 @@ player:getGuid()
 local player = Player(...)
 player:getGuild()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -631,7 +631,7 @@ player:getGuild()
 local player = Player(...)
 player:getGuildLevel()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -646,7 +646,7 @@ player:getGuildLevel()
 local player = Player(...)
 player:getGuildNick()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -661,7 +661,7 @@ player:getGuildNick()
 local player = Player(...)
 player:getHouse()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -676,7 +676,7 @@ player:getHouse()
 local player = Player(...)
 player:getInbox()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -691,7 +691,7 @@ player:getInbox()
 local player = Player(...)
 player:getIp()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -706,7 +706,7 @@ player:getIp()
 local player = Player(...)
 player:getItemById(2400, false, -1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -721,7 +721,7 @@ player:getItemById(2400, false, -1)
 local player = Player(...)
 player:getItemCount(2400, -1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -736,7 +736,7 @@ player:getItemCount(2400, -1)
 local player = Player(...)
 player:getLastLoginSaved()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -751,7 +751,7 @@ player:getLastLoginSaved()
 local player = Player(...)
 player:getLastLogout()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -766,7 +766,7 @@ player:getLastLogout()
 local player = Player(...)
 player:getLevel()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -781,7 +781,7 @@ player:getLevel()
 local player = Player(...)
 player:getMagicLevel()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -796,7 +796,7 @@ player:getMagicLevel()
 local player = Player(...)
 player:getManaSpent()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -811,7 +811,7 @@ player:getManaSpent()
 local player = Player(...)
 player:getMaxSoul()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -826,7 +826,7 @@ player:getMaxSoul()
 local player = Player(...)
 player:getMoney()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -841,7 +841,7 @@ player:getMoney()
 local player = Player(...)
 player:getParty()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -856,7 +856,7 @@ player:getParty()
 local player = Player(...)
 player:getPremiumDays()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -871,7 +871,7 @@ player:getPremiumDays()
 local player = Player(...)
 player:getSex()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -886,7 +886,7 @@ player:getSex()
 local player = Player(...)
 player:getSkillLevel(SKILL_FIST)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -901,7 +901,7 @@ player:getSkillLevel(SKILL_FIST)
 local player = Player(...)
 player:getSkillPercent(SKILL_FIST)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -916,7 +916,7 @@ player:getSkillPercent(SKILL_FIST)
 local player = Player(...)
 player:getSkillTries(SKILL_FIST)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -931,7 +931,7 @@ player:getSkillTries(SKILL_FIST)
 local player = Player(...)
 player:getSkullTime()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -946,7 +946,7 @@ player:getSkullTime()
 local player = Player(...)
 player:getSlotItem(CONST_SLOT_LEFT)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -961,7 +961,7 @@ player:getSlotItem(CONST_SLOT_LEFT)
 local player = Player(...)
 player:getSoul()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -976,7 +976,7 @@ player:getSoul()
 local player = Player(...)
 player:getStamina()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -991,7 +991,7 @@ player:getStamina()
 local player = Player(...)
 player:getStorageValue(1000)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1006,7 +1006,7 @@ player:getStorageValue(1000)
 local player = Player(...)
 player:getTown()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1021,7 +1021,7 @@ player:getTown()
 local player = Player(...)
 player:getVocation()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1036,7 +1036,7 @@ player:getVocation()
 local player = Player(...)
 player:hasBlessing(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1051,7 +1051,7 @@ player:hasBlessing(1)
 local player = Player(...)
 player:hasLearnedSpell(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1066,7 +1066,7 @@ player:hasLearnedSpell(unknown)
 local player = Player(...)
 player:hasMount(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1081,7 +1081,7 @@ player:hasMount(unknown)
 local player = Player(...)
 player:hasOutfit(128, 0)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1096,7 +1096,7 @@ player:hasOutfit(128, 0)
 local player = Player(...)
 player:isPlayer()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1111,7 +1111,7 @@ player:isPlayer()
 local player = Player(...)
 player:isPzLocked()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1126,7 +1126,7 @@ player:isPzLocked()
 local player = Player(...)
 player:learnSpell(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1141,7 +1141,7 @@ player:learnSpell(unknown)
 local player = Player(...)
 player:openChannel(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1156,7 +1156,7 @@ player:openChannel(unknown)
 local player = Player(...)
 player:popupFYI(any_string)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1171,7 +1171,7 @@ player:popupFYI(any_string)
 local player = Player(...)
 player:removeBlessing(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1186,7 +1186,7 @@ player:removeBlessing(1)
 local player = Player(...)
 player:removeExperience(100, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1201,7 +1201,7 @@ player:removeExperience(100, false)
 local player = Player(...)
 player:removeItem(2400, 1, -1, false)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1216,7 +1216,7 @@ player:removeItem(2400, 1, -1, false)
 local player = Player(...)
 player:removeMoney(100)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1231,7 +1231,7 @@ player:removeMoney(100)
 local player = Player(...)
 player:removeMount(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1246,7 +1246,7 @@ player:removeMount(unknown)
 local player = Player(...)
 player:removeOutfit(128)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1261,7 +1261,7 @@ player:removeOutfit(128)
 local player = Player(...)
 player:removeOutfitAddon(128, 2)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1276,7 +1276,7 @@ player:removeOutfitAddon(128, 2)
 local player = Player(...)
 player:removePremiumDays(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1291,7 +1291,7 @@ player:removePremiumDays(1)
 local player = Player(...)
 player:save()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1306,7 +1306,7 @@ player:save()
 local player = Player(...)
 player:sendChannelMessage(some_name, any_string, TALKTYPE_SAY, unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1321,7 +1321,7 @@ player:sendChannelMessage(some_name, any_string, TALKTYPE_SAY, unknown)
 local player = Player(...)
 player:sendOutfitWindow()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1336,7 +1336,7 @@ player:sendOutfitWindow()
 local player = Player(...)
 player:sendPrivateMessage(some_userdata, any_string, nil)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1350,7 +1350,7 @@ player:sendPrivateMessage(some_userdata, any_string, nil)
 local player = Player(...)
 player:sendTextMessage(MESSAGE_STATUS_WARNING, any_string, nil, 0, TEXTCOLOR_NONE, 0, TEXTCOLOR_NONE)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1365,7 +1365,7 @@ player:sendTextMessage(MESSAGE_STATUS_WARNING, any_string, nil, 0, TEXTCOLOR_NON
 local player = Player(...)
 player:sendTutorial(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1380,7 +1380,7 @@ player:sendTutorial(unknown)
 local player = Player(...)
 player:setAccountType(ACCOUNT_TYPE_GOD)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1395,7 +1395,7 @@ player:setAccountType(ACCOUNT_TYPE_GOD)
 local player = Player(...)
 player:setBankBalance(100)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1410,7 +1410,7 @@ player:setBankBalance(100)
 local player = Player(...)
 player:setCapacity(15000)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1425,7 +1425,7 @@ player:setCapacity(15000)
 local player = Player(...)
 player:setGhostMode(true)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1440,7 +1440,7 @@ player:setGhostMode(true)
 local player = Player(...)
 player:setGroup(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1455,7 +1455,7 @@ player:setGroup(some_userdata)
 local player = Player(...)
 player:setGuild(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1470,7 +1470,7 @@ player:setGuild(some_userdata)
 local player = Player(...)
 player:setGuildLevel(1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1485,7 +1485,7 @@ player:setGuildLevel(1)
 local player = Player(...)
 player:setGuildNick(some_name)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1500,7 +1500,7 @@ player:setGuildNick(some_name)
 local player = Player(...)
 player:setMaxMana(35)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1515,7 +1515,7 @@ player:setMaxMana(35)
 local player = Player(...)
 player:setSex(PLAYERSEX_MALE)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1530,7 +1530,7 @@ player:setSex(PLAYERSEX_MALE)
 local player = Player(...)
 player:setSkullTime(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1545,7 +1545,7 @@ player:setSkullTime(unknown)
 local player = Player(...)
 player:setStamina(50)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1560,7 +1560,7 @@ player:setStamina(50)
 local player = Player(...)
 player:setStorageValue(1000, any_number)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1575,7 +1575,7 @@ player:setStorageValue(1000, any_number)
 local player = Player(...)
 player:setTown(Town(0))
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1590,7 +1590,7 @@ player:setTown(Town(0))
 local player = Player(...)
 player:setVocation(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -1605,4 +1605,4 @@ player:setVocation(some_userdata)
 local player = Player(...)
 player:showTextDialog(2400, nil, nil, nil)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
