@@ -6,15 +6,15 @@ Creating an instance of the Creature metatable (2 options):
 local creature = Creature(uid)
 local creature = Creature(name)
 ```
-###Available methods:
-[addCondition(condition[, force = false])](#addCondition{condition[, force = false]})  
+### Available methods:
+[addCondition(condition, force = false)](#addCondition)  
 [addHealth(healthChange)](#addHealth{healthChange})  
-[addMana(manaChange[, animationOnLoss = false])](#addMana{manaChange[, animationOnLoss = false]})  
+[addMana(manaChange, animationOnLoss = false)](#addMana)  
 [canSee(position)](#canSee{position})  
 [canSeeCreature(creature)](#canSeeCreature{creature})  
 [changeSpeed(delta)](#changeSpeed{delta})  
 [getBaseSpeed()](#getBaseSpeed{})  
-[getCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]])](#getCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]]})  
+[getCondition(conditionType, conditionId = CONDITIONID_COMBAT, subId = 0)](#getCondition)  
 [getDamageMap()](#getDamageMap{})  
 [getDescription(distance)](#getDescription{distance})  
 [getDirection()](#getDirection{})  
@@ -30,7 +30,7 @@ local creature = Creature(name)
 [getName()](#getName{})  
 [getOutfit()](#getOutfit{})  
 [getParent()](#getParent{})  
-[getPathTo(pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]])](#getPathTo{pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]]})  
+[getPathTo(pos, minTargetDist = 0, maxTargetDist = 1, fullPathSearch = true, clearSight = true, maxSearchDist = 0)](#getPathTo)  
 [getPosition()](#getPosition{})  
 [getSkull()](#getSkull{})  
 [getSpeed()](#getSpeed{})  
@@ -48,26 +48,27 @@ local creature = Creature(name)
 [isTile()](#isTile{})  
 [registerEvent(name)](#registerEvent{name})  
 [remove()](#remove{})  
-[removeCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]])](#removeCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]]})  
-[say(text, type[, ghost = false[, target = nil[, position]]])](#say{text, type[, ghost = false[, target = nil[, position]]]})  
+[removeCondition(conditionType, conditionId = CONDITIONID_COMBAT, subId = 0, force = false)](#removeCondition)  
+[say(text, type, ghost = false, target = nil, position)](#say)  
 [setDirection(direction)](#setDirection{direction})  
 [setDropLoot(doDrop)](#setDropLoot{doDrop})  
 [setFollowCreature(followedCreature)](#setFollowCreature{followedCreature})  
 [setHiddenHealth(hide)](#setHiddenHealth{hide})  
-[setLight(color, level)](#setLight{color, level})  
+[setLight(color, level)](#setLight{color,level})  
 [setMaster(master)](#setMaster{master})  
 [setMaxHealth(maxHealth)](#setMaxHealth{maxHealth})  
 [setOutfit(outfit)](#setOutfit{outfit})  
 [setSkull(skull)](#setSkull{skull}) 
 [setTarget(target)](#setTarget{target})  
-[teleportTo(position[, pushMovement = false])](#teleportTo{position[, pushMovement = false]})  
+[teleportTo(position, pushMovement = false)](#teleportTo)  
 [unregisterEvent(name)](#unregisterEvent{name})  
 
 
 ***
 
-<a name="addCondition{condition[, force = false]}"/>
-###### addCondition(condition[, force = false])
+<a name="addCondition"/>
+
+##### addCondition(condition[, force = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_condition_ - _No description_</li><li>_force_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -81,7 +82,8 @@ creature:addCondition(some_userdata, false)
 ***
 
 <a name="addHealth{healthChange}"/>
-###### addHealth(healthChange)
+
+##### addHealth(healthChange)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_healthChange_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -94,8 +96,9 @@ creature:addHealth(1)
 
 ***
 
-<a name="addMana{manaChange[, animationOnLoss = false]}"/>
-###### addMana(manaChange[, animationOnLoss = false])
+<a name="addMana"/>
+
+##### addMana(manaChange[, animationOnLoss = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_manaChange_ - _No description_</li><li>_animationOnLoss_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -109,7 +112,8 @@ creature:addMana(1, false)
 ***
 
 <a name="canSee{position}"/>
-###### canSee(position)
+
+##### canSee(position)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -123,7 +127,8 @@ creature:canSee(Position())
 ***
 
 <a name="canSeeCreature{creature}"/>
-###### canSeeCreature(creature)
+
+##### canSeeCreature(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -137,7 +142,8 @@ creature:canSeeCreature(some_userdata)
 ***
 
 <a name="changeSpeed{delta}"/>
-###### changeSpeed(delta)
+
+##### changeSpeed(delta)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_delta_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -151,7 +157,8 @@ creature:changeSpeed(unknown)
 ***
 
 <a name="getBaseSpeed{}"/>
-###### getBaseSpeed()
+
+##### getBaseSpeed()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -164,8 +171,9 @@ creature:getBaseSpeed()
 
 ***
 
-<a name="getCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]]}"/>
-###### getCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]])
+<a name="getCondition"/>
+
+##### getCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_conditionType_ - _No description_</li><li>_conditionId_ - _(optional, default: CONDITIONID_COMBAT)_</li><li>_subId_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
@@ -179,7 +187,8 @@ creature:getCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0)
 ***
 
 <a name="getDamageMap{}"/>
-###### getDamageMap()
+
+##### getDamageMap()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -193,7 +202,8 @@ creature:getDamageMap()
 ***
 
 <a name="getDescription{distance}"/>
-###### getDescription(distance)
+
+##### getDescription(distance)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_distance_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -207,7 +217,8 @@ creature:getDescription(1)
 ***
 
 <a name="getDirection{}"/>
-###### getDirection()
+
+##### getDirection()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -221,7 +232,8 @@ creature:getDirection()
 ***
 
 <a name="getEvents{}"/>
-###### getEvents()
+
+##### getEvents()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -235,7 +247,8 @@ creature:getEvents()
 ***
 
 <a name="getFollowCreature{}"/>
-###### getFollowCreature()
+
+##### getFollowCreature()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -249,7 +262,8 @@ creature:getFollowCreature()
 ***
 
 <a name="getHealth{}"/>
-###### getHealth()
+
+##### getHealth()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -263,7 +277,8 @@ creature:getHealth()
 ***
 
 <a name="getId{}"/>
-###### getId()
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -277,7 +292,8 @@ creature:getId()
 ***
 
 <a name="getLight{}"/>
-###### getLight()
+
+##### getLight()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -291,7 +307,8 @@ creature:getLight()
 ***
 
 <a name="getMana{}"/>
-###### getMana()
+
+##### getMana()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -305,7 +322,8 @@ creature:getMana()
 ***
 
 <a name="getMaster{}"/>
-###### getMaster()
+
+##### getMaster()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -319,7 +337,8 @@ creature:getMaster()
 ***
 
 <a name="getMaxHealth{}"/>
-###### getMaxHealth()
+
+##### getMaxHealth()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -333,7 +352,8 @@ creature:getMaxHealth()
 ***
 
 <a name="getMaxMana{}"/>
-###### getMaxMana()
+
+##### getMaxMana()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -347,7 +367,8 @@ creature:getMaxMana()
 ***
 
 <a name="getName{}"/>
-###### getName()
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -361,7 +382,8 @@ creature:getName()
 ***
 
 <a name="getOutfit{}"/>
-###### getOutfit()
+
+##### getOutfit()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -375,7 +397,8 @@ creature:getOutfit()
 ***
 
 <a name="getParent{}"/>
-###### getParent()
+
+##### getParent()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -388,8 +411,9 @@ creature:getParent()
 
 ***
 
-<a name="getPathTo{pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]]}"/>
-###### getPathTo(pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]])
+<a name="getPathTo"/>
+
+##### getPathTo(pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_pos_ - _No description_</li><li>_minTargetDist_ - _(optional, default: 0)_</li><li>_maxTargetDist_ - _(optional, default: 1)_</li><li>_fullPathSearch_ - _(optional, default: true)_</li><li>_clearSight_ - _(optional, default: true)_</li><li>_maxSearchDist_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
@@ -403,7 +427,8 @@ creature:getPathTo(Position(), 0, 1, true, true, 0)
 ***
 
 <a name="getPosition{}"/>
-###### getPosition()
+
+##### getPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -417,7 +442,8 @@ creature:getPosition()
 ***
 
 <a name="getSkull{}"/>
-###### getSkull()
+
+##### getSkull()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -431,7 +457,8 @@ creature:getSkull()
 ***
 
 <a name="getSpeed{}"/>
-###### getSpeed()
+
+##### getSpeed()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -445,7 +472,8 @@ creature:getSpeed()
 ***
 
 <a name="getSummons{}"/>
-###### getSummons()
+
+##### getSummons()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -459,7 +487,8 @@ creature:getSummons()
 ***
 
 <a name="getTarget{}"/>
-###### getTarget()
+
+##### getTarget()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -473,7 +502,8 @@ creature:getTarget()
 ***
 
 <a name="getTile{}"/>
-###### getTile()
+
+##### getTile()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -487,7 +517,8 @@ creature:getTile()
 ***
 
 <a name="isCreature{}"/>
-###### isCreature()
+
+##### isCreature()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -501,7 +532,8 @@ creature:isCreature()
 ***
 
 <a name="isHealthHidden{}"/>
-###### isHealthHidden()
+
+##### isHealthHidden()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -515,7 +547,8 @@ creature:isHealthHidden()
 ***
 
 <a name="isInGhostMode{}"/>
-###### isInGhostMode()
+
+##### isInGhostMode()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -529,7 +562,8 @@ creature:isInGhostMode()
 ***
 
 <a name="isItem{}"/>
-###### isItem()
+
+##### isItem()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -543,7 +577,8 @@ creature:isItem()
 ***
 
 <a name="isMonster{}"/>
-###### isMonster()
+
+##### isMonster()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -557,7 +592,8 @@ creature:isMonster()
 ***
 
 <a name="isNpc{}"/>
-###### isNpc()
+
+##### isNpc()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -571,7 +607,8 @@ creature:isNpc()
 ***
 
 <a name="isPlayer{}"/>
-###### isPlayer()
+
+##### isPlayer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -585,7 +622,8 @@ creature:isPlayer()
 ***
 
 <a name="isRemoved{}"/>
-###### isRemoved()
+
+##### isRemoved()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -599,7 +637,8 @@ creature:isRemoved()
 ***
 
 <a name="isTile{}"/>
-###### isTile()
+
+##### isTile()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** false  
@@ -613,7 +652,8 @@ creature:isTile()
 ***
 
 <a name="registerEvent{name}"/>
-###### registerEvent(name)
+
+##### registerEvent(name)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_name_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -627,7 +667,8 @@ creature:registerEvent(some_name)
 ***
 
 <a name="remove{}"/>
-###### remove()
+
+##### remove()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -640,8 +681,9 @@ creature:remove()
 
 ***
 
-<a name="removeCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]]}"/>
-###### removeCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]])
+<a name="removeCondition"/>
+
+##### removeCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_conditionType_ - _No description_</li><li>_conditionId_ - _(optional, default: CONDITIONID_COMBAT)_</li><li>_subId_ - _(optional, default: 0)_</li><li>_force_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -654,8 +696,9 @@ creature:removeCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0, false)
 
 ***
 
-<a name="say{text, type[, ghost = false[, target = nil[, position]]]}"/>
-###### say(text, type[, ghost = false[, target = nil[, position]]])
+<a name="say"/>
+
+##### say(text, type[, ghost = false[, target = nil[, position]]])
 > **Description:** Test description  
 > **Parameters:** <ul><li>_text_ - _Text shown to others._</li><li>_type_ - _Type of text that is shown._</li><li>_ghost_ - _(optional, default: false)_</li><li>_target_ - _(optional, default: nullptr)_</li><li>_position_ - _(optional)_</li></ul>
 > **Returns:** N/A  
@@ -669,7 +712,8 @@ creature:say(any_string, TALKTYPE_SAY, false, nil, nil)
 ***
 
 <a name="setDirection{direction}"/>
-###### setDirection(direction)
+
+##### setDirection(direction)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_direction_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -683,7 +727,8 @@ creature:setDirection(NORTH)
 ***
 
 <a name="setDropLoot{doDrop}"/>
-###### setDropLoot(doDrop)
+
+##### setDropLoot(doDrop)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_doDrop_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -697,7 +742,8 @@ creature:setDropLoot(unknown)
 ***
 
 <a name="setFollowCreature{followedCreature}"/>
-###### setFollowCreature(followedCreature)
+
+##### setFollowCreature(followedCreature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_followedCreature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -711,7 +757,8 @@ creature:setFollowCreature(some_userdata)
 ***
 
 <a name="setHiddenHealth{hide}"/>
-###### setHiddenHealth(hide)
+
+##### setHiddenHealth(hide)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_hide_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -724,8 +771,9 @@ creature:setHiddenHealth(unknown)
 
 ***
 
-<a name="setLight{color, level}"/>
-###### setLight(color, level)
+<a name="setLight{color,level}"/>
+
+##### setLight(color, level)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_color_ - _No description_</li><li>_level_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -739,7 +787,8 @@ creature:setLight(0xD7, LIGHT_LEVEL_DAY)
 ***
 
 <a name="setMaster{master}"/>
-###### setMaster(master)
+
+##### setMaster(master)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_master_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -753,7 +802,8 @@ creature:setMaster(some_userdata)
 ***
 
 <a name="setMaxHealth{maxHealth}"/>
-###### setMaxHealth(maxHealth)
+
+##### setMaxHealth(maxHealth)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_maxHealth_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -767,7 +817,8 @@ creature:setMaxHealth(185)
 ***
 
 <a name="setOutfit{outfit}"/>
-###### setOutfit(outfit)
+
+##### setOutfit(outfit)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_outfit_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -781,7 +832,8 @@ creature:setOutfit(unknown)
 ***
 
 <a name="setSkull{skull}"/>
-###### setSkull(skull)
+
+##### setSkull(skull)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_skull_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -795,7 +847,8 @@ creature:setSkull(SKULL_RED)
 ***
 
 <a name="setTarget{target}"/>
-###### setTarget(target)
+
+##### setTarget(target)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_target_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -808,8 +861,9 @@ creature:setTarget(some_userdata)
 
 ***
 
-<a name="teleportTo{position[, pushMovement = false]}"/>
-###### teleportTo(position[, pushMovement = false])
+<a name="teleportTo"/>
+
+##### teleportTo(position[, pushMovement = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position_ - _No description_</li><li>_pushMovement_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -823,7 +877,8 @@ creature:teleportTo(Position(), false)
 ***
 
 <a name="unregisterEvent{name}"/>
-###### unregisterEvent(name)
+
+##### unregisterEvent(name)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_name_ - _No description_</li></ul>
 > **Returns:** N/A  
