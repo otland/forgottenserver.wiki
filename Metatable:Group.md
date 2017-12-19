@@ -1,5 +1,5 @@
 No description available at the moment.
-###Available methods:
+### Available methods:
 [getAccess()](#getAccess{})  
 [getFlags()](#getFlags{})  
 [getId()](#getId{})  
@@ -11,7 +11,8 @@ No description available at the moment.
 ***
 
 <a name="getAccess{}"/>
-###### getAccess()
+
+##### getAccess()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -25,7 +26,8 @@ group:getAccess()
 ***
 
 <a name="getFlags{}"/>
-###### getFlags()
+
+##### getFlags()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -39,7 +41,8 @@ group:getFlags()
 ***
 
 <a name="getId{}"/>
-###### getId()
+
+##### getId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -53,7 +56,8 @@ group:getId()
 ***
 
 <a name="getMaxDepotItems{}"/>
-###### getMaxDepotItems()
+
+##### getMaxDepotItems()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -67,7 +71,8 @@ group:getMaxDepotItems()
 ***
 
 <a name="getMaxVipEntries{}"/>
-###### getMaxVipEntries()
+
+##### getMaxVipEntries()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -81,7 +86,8 @@ group:getMaxVipEntries()
 ***
 
 <a name="getName{}"/>
-###### getName()
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
