@@ -1,11 +1,11 @@
 No description available at the moment.
-###Available methods:
-[addItem(itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]])](#addItem{itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]]})  
-[addItemEx(item[, index = INDEX_WHEREEVER[, flags = 0]])](#addItemEx{item[, index = INDEX_WHEREEVER[, flags = 0]]})  
+### Available methods:
+[addItem(itemId, count/subType = 1, index = INDEX_WHEREEVER, flags = 0)](#addItem)  
+[addItemEx(item, index = INDEX_WHEREEVER, flags = 0)](#addItemEx)  
 [getCapacity()](#getCapacity{})  
-[getEmptySlots([recursive = false])](#getEmptySlots{[recursive = false]})  
+[getEmptySlots(recursive = false)](#getEmptySlots)  
 [getItem(index)](#getItem{index})  
-[getItemCountById(itemId[, subType = -1])](#getItemCountById{itemId[, subType = -1]})  
+[getItemCountById(itemId, subType = -1)](#getItemCountById)  
 [getItemHoldingCount()](#getItemHoldingCount{})  
 [getSize()](#getSize{})  
 [hasItem(item)](#hasItem{item})  
@@ -14,8 +14,9 @@ No description available at the moment.
 
 ***
 
-<a name="addItem{itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]]}"/>
-###### addItem(itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]])
+<a name="addItem"/>
+
+##### addItem(itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_count/subType_ - _(optional, default: 1)_</li><li>_index_ - _(optional, default: INDEX_WHEREEVER)_</li><li>_flags_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
@@ -28,8 +29,9 @@ container:addItem(2400, 1, INDEX_WHEREEVER, 0)
 
 ***
 
-<a name="addItemEx{item[, index = INDEX_WHEREEVER[, flags = 0]]}"/>
-###### addItemEx(item[, index = INDEX_WHEREEVER[, flags = 0]])
+<a name="addItemEx"/>
+
+##### addItemEx(item[, index = INDEX_WHEREEVER[, flags = 0]])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_item_ - _No description_</li><li>_index_ - _(optional, default: INDEX_WHEREEVER)_</li><li>_flags_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
@@ -43,7 +45,8 @@ container:addItemEx(some_userdata, INDEX_WHEREEVER, 0)
 ***
 
 <a name="getCapacity{}"/>
-###### getCapacity()
+
+##### getCapacity()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -56,8 +59,9 @@ container:getCapacity()
 
 ***
 
-<a name="getEmptySlots{[recursive = false]}"/>
-###### getEmptySlots([recursive = false])
+<a name="getEmptySlots"/>
+
+##### getEmptySlots([recursive = false])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_recursive_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
@@ -71,7 +75,8 @@ container:getEmptySlots(false)
 ***
 
 <a name="getItem{index}"/>
-###### getItem(index)
+
+##### getItem(index)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_index_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -84,8 +89,9 @@ container:getItem(some_id)
 
 ***
 
-<a name="getItemCountById{itemId[, subType = -1]}"/>
-###### getItemCountById(itemId[, subType = -1])
+<a name="getItemCountById"/>
+
+##### getItemCountById(itemId[, subType = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
@@ -99,7 +105,8 @@ container:getItemCountById(2400, -1)
 ***
 
 <a name="getItemHoldingCount{}"/>
-###### getItemHoldingCount()
+
+##### getItemHoldingCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -113,7 +120,8 @@ container:getItemHoldingCount()
 ***
 
 <a name="getSize{}"/>
-###### getSize()
+
+##### getSize()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -127,7 +135,8 @@ container:getSize()
 ***
 
 <a name="hasItem{item}"/>
-###### hasItem(item)
+
+##### hasItem(item)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_item_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -141,7 +150,8 @@ container:hasItem(some_userdata)
 ***
 
 <a name="isContainer{}"/>
-###### isContainer()
+
+##### isContainer()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
