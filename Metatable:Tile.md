@@ -45,7 +45,7 @@ No description available at the moment.
 local tile = Tile(...)
 tile:getBottomCreature()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -60,7 +60,7 @@ tile:getBottomCreature()
 local tile = Tile(...)
 tile:getBottomVisibleCreature(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -75,7 +75,7 @@ tile:getBottomVisibleCreature(some_userdata)
 local tile = Tile(...)
 tile:getCreatureCount()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -90,7 +90,7 @@ tile:getCreatureCount()
 local tile = Tile(...)
 tile:getCreatures()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -105,7 +105,7 @@ tile:getCreatures()
 local tile = Tile(...)
 tile:getDownItemCount()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -120,7 +120,7 @@ tile:getDownItemCount()
 local tile = Tile(...)
 tile:getFieldItem()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -135,7 +135,7 @@ tile:getFieldItem()
 local tile = Tile(...)
 tile:getGround()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -150,7 +150,7 @@ tile:getGround()
 local tile = Tile(...)
 tile:getHouse()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -165,7 +165,7 @@ tile:getHouse()
 local tile = Tile(...)
 tile:getItemById(2400, -1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -180,7 +180,7 @@ tile:getItemById(2400, -1)
 local tile = Tile(...)
 tile:getItemByTopOrder(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -195,7 +195,7 @@ tile:getItemByTopOrder(unknown)
 local tile = Tile(...)
 tile:getItemByType(ITEM_TYPE_TELEPORT)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -210,7 +210,7 @@ tile:getItemByType(ITEM_TYPE_TELEPORT)
 local tile = Tile(...)
 tile:getItemCount()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -225,7 +225,7 @@ tile:getItemCount()
 local tile = Tile(...)
 tile:getItemCountById(2400, -1)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -240,7 +240,7 @@ tile:getItemCountById(2400, -1)
 local tile = Tile(...)
 tile:getItems()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -255,7 +255,7 @@ tile:getItems()
 local tile = Tile(...)
 tile:getPosition()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -270,7 +270,7 @@ tile:getPosition()
 local tile = Tile(...)
 tile:getThing(some_id)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -285,7 +285,7 @@ tile:getThing(some_id)
 local tile = Tile(...)
 tile:getThingCount()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -300,7 +300,7 @@ tile:getThingCount()
 local tile = Tile(...)
 tile:getThingIndex(userdata_or_id)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -315,7 +315,7 @@ tile:getThingIndex(userdata_or_id)
 local tile = Tile(...)
 tile:getTopCreature()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -330,7 +330,7 @@ tile:getTopCreature()
 local tile = Tile(...)
 tile:getTopDownItem()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -345,7 +345,7 @@ tile:getTopDownItem()
 local tile = Tile(...)
 tile:getTopItemCount()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -360,7 +360,7 @@ tile:getTopItemCount()
 local tile = Tile(...)
 tile:getTopTopItem()
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -375,7 +375,7 @@ tile:getTopTopItem()
 local tile = Tile(...)
 tile:getTopVisibleCreature(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -390,7 +390,7 @@ tile:getTopVisibleCreature(some_userdata)
 local tile = Tile(...)
 tile:getTopVisibleThing(some_userdata)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -405,7 +405,7 @@ tile:getTopVisibleThing(some_userdata)
 local tile = Tile(...)
 tile:hasFlag(unknown)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -420,7 +420,7 @@ tile:hasFlag(unknown)
 local tile = Tile(...)
 tile:hasProperty(unknown, nil)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -435,7 +435,7 @@ tile:hasProperty(unknown, nil)
 local tile = Tile(...)
 tile:isCreature()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -450,7 +450,7 @@ tile:isCreature()
 local tile = Tile(...)
 tile:isItem()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -465,7 +465,7 @@ tile:isItem()
 local tile = Tile(...)
 tile:isTile()
 ```
-> **Added in version:** 1.1
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.1
 
 ***
 
@@ -480,4 +480,4 @@ tile:isTile()
 local tile = Tile(...)
 tile:queryAdd(userdata_or_id, nil)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
