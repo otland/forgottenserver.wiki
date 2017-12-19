@@ -1,29 +1,30 @@
 No description available at the moment.
-###Available methods:
-[addByte(number)](#addByte{number})  
-[addDouble(number)](#addDouble{number})  
-[addItem(item)](#addItem{item})  
-[addItemId(itemId)](#addItemId{itemId})  
-[addPosition(position)](#addPosition{position})  
-[addString(string)](#addString{string})  
-[addU16(number)](#addU16{number})  
-[addU32(number)](#addU32{number})  
-[addU64(number)](#addU64{number})  
-[getByte()](#getByte{})  
-[getPosition()](#getPosition{})  
-[getString()](#getString{})  
-[getU16()](#getU16{})  
-[getU32()](#getU32{})  
-[getU64()](#getU64{})  
-[reset()](#reset{})  
-[sendToPlayer(player)](#sendToPlayer{player})  
-[skipBytes(number)](#skipBytes{number})  
+### Available methods:
+[addByte(number)](#addByte)  
+[addDouble(number)](#addDouble)  
+[addItem(item)](#addItem)  
+[addItemId(itemId)](#addItemId)  
+[addPosition(position)](#addPosition)  
+[addString(string)](#addString)  
+[addU16(number)](#addU16)  
+[addU32(number)](#addU32)  
+[addU64(number)](#addU64)  
+[getByte()](#getByte)  
+[getPosition()](#getPosition)  
+[getString()](#getString)  
+[getU16()](#getU16)  
+[getU32()](#getU32)  
+[getU64()](#getU64)  
+[reset()](#reset)  
+[sendToPlayer(player)](#sendToPlayer)  
+[skipBytes(number)](#skipBytes)  
 
 
 ***
 
-<a name="addByte{number}"/>
-###### addByte(number)
+<a name="addByte"/>
+
+##### addByte(number)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -36,8 +37,9 @@ networkmessage:addByte(any_number)
 
 ***
 
-<a name="addDouble{number}"/>
-###### addDouble(number)
+<a name="addDouble"/>
+
+##### addDouble(number)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -50,8 +52,9 @@ networkmessage:addDouble(any_number)
 
 ***
 
-<a name="addItem{item}"/>
-###### addItem(item)
+<a name="addItem"/>
+
+##### addItem(item)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_item_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -64,8 +67,9 @@ networkmessage:addItem(some_userdata)
 
 ***
 
-<a name="addItemId{itemId}"/>
-###### addItemId(itemId)
+<a name="addItemId"/>
+
+##### addItemId(itemId)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -78,8 +82,9 @@ networkmessage:addItemId(2400)
 
 ***
 
-<a name="addPosition{position}"/>
-###### addPosition(position)
+<a name="addPosition"/>
+
+##### addPosition(position)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_position_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -92,8 +97,9 @@ networkmessage:addPosition(Position())
 
 ***
 
-<a name="addString{string}"/>
-###### addString(string)
+<a name="addString"/>
+
+##### addString(string)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_string_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -106,8 +112,9 @@ networkmessage:addString(any_string)
 
 ***
 
-<a name="addU16{number}"/>
-###### addU16(number)
+<a name="addU16"/>
+
+##### addU16(number)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -120,8 +127,9 @@ networkmessage:addU16(any_number)
 
 ***
 
-<a name="addU32{number}"/>
-###### addU32(number)
+<a name="addU32"/>
+
+##### addU32(number)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -134,8 +142,9 @@ networkmessage:addU32(any_number)
 
 ***
 
-<a name="addU64{number}"/>
-###### addU64(number)
+<a name="addU64"/>
+
+##### addU64(number)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -148,8 +157,9 @@ networkmessage:addU64(any_number)
 
 ***
 
-<a name="getByte{}"/>
-###### getByte()
+<a name="getByte"/>
+
+##### getByte()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -162,8 +172,9 @@ networkmessage:getByte()
 
 ***
 
-<a name="getPosition{}"/>
-###### getPosition()
+<a name="getPosition"/>
+
+##### getPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -176,8 +187,9 @@ networkmessage:getPosition()
 
 ***
 
-<a name="getString{}"/>
-###### getString()
+<a name="getString"/>
+
+##### getString()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -190,8 +202,9 @@ networkmessage:getString()
 
 ***
 
-<a name="getU16{}"/>
-###### getU16()
+<a name="getU16"/>
+
+##### getU16()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -204,8 +217,9 @@ networkmessage:getU16()
 
 ***
 
-<a name="getU32{}"/>
-###### getU32()
+<a name="getU32"/>
+
+##### getU32()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -218,8 +232,9 @@ networkmessage:getU32()
 
 ***
 
-<a name="getU64{}"/>
-###### getU64()
+<a name="getU64"/>
+
+##### getU64()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -232,8 +247,9 @@ networkmessage:getU64()
 
 ***
 
-<a name="reset{}"/>
-###### reset()
+<a name="reset"/>
+
+##### reset()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -246,8 +262,9 @@ networkmessage:reset()
 
 ***
 
-<a name="sendToPlayer{player}"/>
-###### sendToPlayer(player)
+<a name="sendToPlayer"/>
+
+##### sendToPlayer(player)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -260,8 +277,9 @@ networkmessage:sendToPlayer(some_userdata)
 
 ***
 
-<a name="skipBytes{number}"/>
-###### skipBytes(number)
+<a name="skipBytes"/>
+
+##### skipBytes(number)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
