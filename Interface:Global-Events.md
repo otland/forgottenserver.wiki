@@ -14,12 +14,15 @@ Global stuff... (TODO)
 <a name="onRecord"/>
 
 ##### onRecord()
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Accepted return values:** N/A  
+> **Description:** Execute Lua code when a new concurrent players online record occurs.
+> **Parameters:** current, old
+> **Accepted return values:** boolean (true/false)
 > **Example:** 
 ```Lua
-N/A  
+function onRecord(current, old)
+	addEvent(broadcastMessage, 150, "New record: " .. current .. " players are logged in.", MESSAGE_STATUS_DEFAULT)
+	return true
+end
 ```
 Added in version: 1.0
 
@@ -28,7 +31,7 @@ Added in version: 1.0
 <a name="onShutdown"/>
 
 ##### onShutdown()
-> **Description:** N/A  
+> **Description:** Execute Lua code just before the server shuts down. Note: May not execute if server crashes.
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
 > **Example:** 
@@ -47,7 +50,15 @@ Added in version: 1.0
 > **Accepted return values:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+function onStartup()
+	math.randomseed(os.mtime())
+	-- store towns in database
+	db.query("TRUNCATE TABLE `towns`")
+	for i, town in ipairs(Game.getTowns()) do
+		local position = town:getTemplePosition()
+		db.query("INSERT INTO `towns` (`id`, `name`, `posx`, `posy`, `posz`) VALUES (" .. town:getId() .. ", " .. db.escapeString(town:getName()) .. ", " .. position.x .. ", " .. position.y .. ", " .. position.z .. ")")
+	end
+end
 ```
 Added in version: 1.0
 
