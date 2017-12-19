@@ -2,14 +2,15 @@ Weapon stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onUseWeapon()](#onUseWeapon)  
 
 
 ***
 
 <a name="onUseWeapon"/>
-###### onUseWeapon()
+
+##### onUseWeapon()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
