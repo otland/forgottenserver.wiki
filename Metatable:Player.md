@@ -1,5 +1,5 @@
 The Player metatable contains all of the methods that handle/require players.  
-
+The player metatable is an extention of the [[Creature|Metatable:Creature]] metatable, and so can handle those methods as well.  
 Creating an instance of the Player metatable (2 options):
 ```Lua
 local player = Player(uid)
