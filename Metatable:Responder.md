@@ -1,27 +1,21 @@
 No description available at the moment.
-###Available methods:
+### Available methods:
 
 [responder:send()](#respondersend())
-
 [responder:getRequestBody()](#respondergetRequestBody())
-
 [responder:setResponseBody()](#respondersetResponseBody())
-
 [responder:getRequestField()](#respondergetRequestField())
-
 [responder:setResponseField()](#respondersetResponseField())
-
 [responder:getRequestMethod()](#respondergetRequestMethod())
-
 [responder:setResponseStatus()](#respondersetResponseStatus())
-
 [responder:getRequestURL()](#respondergetRequestURL())
 
 
 ***
 
 <a name="respondergetRequestBody()"/>
-###### responder:getRequestBody()
+
+##### responder:getRequestBody()
 > **Description:** Returns a string with the HTTP request body
 
 > **Parameters:** N/A
@@ -38,11 +32,10 @@ local request = json.decode(body)
 ***
 
 <a name="respondersend()"/>
-###### responder:send()
+
+##### responder:send()
 > **Description:** Attempts to send the currently set HTTP response to the remote peer.
-
 > **Parameters:** N/A
-
 > **Returns:** N/A
 > **Example:** 
 ```Lua
@@ -55,11 +48,10 @@ return true -- By default sends are implicit, returning true from the handler me
 ***
 
 <a name="respondersetResponseBody()"/>
-###### responder:setResponseBody(body)
+
+##### responder:setResponseBody(body)
 > **Description:** Sets the content of the HTTP response.
-
 > **Parameters:** body - string containing the response content.
-
 > **Returns:** string with the request body 
 > **Example:** 
 ```Lua
@@ -72,11 +64,10 @@ responder:setResponseBody(body)
 ***
 
 <a name="respondergetRequestField()"/>
-###### responder:getRequestField(fieldName)
+
+##### responder:getRequestField(fieldName)
 > **Description:** Retrieves the value of the HTTP header field fieldName
-
 > **Parameters:** fieldName - string containing the name of the HTTP header field.
-
 > **Returns:** string with the HTTP field value 
 > **Example:** 
 ```Lua
@@ -87,9 +78,9 @@ local contentType = responder:getRequestField('Content-Type')
 ***
 
 <a name="respondersetResponseField()"/>
-###### responder:setResponseField(fieldName, fieldValue)
-> **Description:** Sets the value of the HTTP header field fieldName with value fieldValue
 
+##### responder:setResponseField(fieldName, fieldValue)
+> **Description:** Sets the value of the HTTP header field fieldName with value fieldValue
 > **Parameters:**
 >
 > fieldName - string containing the name of the HTTP header field.
@@ -106,7 +97,8 @@ local contentType = responder:getRequestField('Content-Type')
 ***
 
 <a name="respondergetRequestMethod()"/>
-###### responder:getRequestMethod()
+
+##### responder:getRequestMethod()
 > **Description:** Retrieves the HTTP request method(e.g. GET, POST)
 >
 > **Parameters:** N/A
@@ -127,7 +119,8 @@ local contentType = responder:getRequestField('Content-Type')
 
 
 <a name="respondersetResponseStatus()"/>
-###### responder:setResponseStatus(status, reason)
+
+##### responder:setResponseStatus(status, reason)
 > **Description:** Sets the value of the HTTP header field fieldName with value fieldValue
 
 > **Parameters:**
@@ -135,7 +128,6 @@ local contentType = responder:getRequestField('Content-Type')
 > status - number containing a RFC 7230 defined HTTP response status code.
 >
 > fieldValue - string containing the reason for the provided status code.
-
 > **Returns:** N/A 
 > **Example:** 
 >```Lua
@@ -146,11 +138,10 @@ local contentType = responder:getRequestField('Content-Type')
 ***
 
 <a name="respondergetRequestURL()"/>
-###### responder:getRequestURL()
+
+##### responder:getRequestURL()
 > **Description:** Retrieves the HTTP request URL.
-
 > **Parameters:** N/A
-
 > **Returns:** string containing the HTTP request URL
 > **Example:** 
 >```Lua
