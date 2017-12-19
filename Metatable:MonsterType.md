@@ -1,50 +1,51 @@
 No description available at the moment.
-###Available methods:
-[canPushCreatures()](#canPushCreatures{})  
-[canPushItems()](#canPushItems{})  
-[getArmor()](#getArmor{})  
-[getAttackList()](#getAttackList{})  
-[getBaseSpeed()](#getBaseSpeed{})  
-[getChangeTargetChance()](#getChangeTargetChance{})  
-[getChangeTargetSpeed()](#getChangeTargetSpeed{})  
-[getCombatImmunities()](#getCombatImmunities{})  
-[getConditionImmunities()](#getConditionImmunities{})  
-[getCorpseId()](#getCorpseId{})  
-[getCreatureEvents()](#getCreatureEvents{})  
-[getDefense()](#getDefense{})  
-[getDefenseList()](#getDefenseList{})  
-[getElementList()](#getElementList{})  
-[getExperience()](#getExperience{})  
-[getHealth()](#getHealth{})  
-[getLight()](#getLight{})  
-[getLoot()](#getLoot{})  
-[getManaCost()](#getManaCost{})  
-[getMaxHealth()](#getMaxHealth{})  
-[getMaxSummons()](#getMaxSummons{})  
-[getName()](#getName{})  
-[getNameDescription()](#getNameDescription{})  
-[getOutfit()](#getOutfit{})  
-[getRace()](#getRace{})  
-[getRunHealth()](#getRunHealth{})  
-[getStaticAttackChance()](#getStaticAttackChance{})  
-[getSummonList()](#getSummonList{})  
-[getTargetDistance()](#getTargetDistance{})  
-[getVoices()](#getVoices{})  
-[getYellChance()](#getYellChance{})  
-[getYellSpeedTicks()](#getYellSpeedTicks{})  
-[isAttackable()](#isAttackable{})  
-[isConvinceable()](#isConvinceable{})  
-[isHealthShown()](#isHealthShown{})  
-[isHostile()](#isHostile{})  
-[isIllusionable()](#isIllusionable{})  
-[isPushable()](#isPushable{})  
-[isSummonable()](#isSummonable{})  
+### Available methods:
+[canPushCreatures()](#canPushCreatures)  
+[canPushItems()](#canPushItems)  
+[getArmor()](#getArmor)  
+[getAttackList()](#getAttackList)  
+[getBaseSpeed()](#getBaseSpeed)  
+[getChangeTargetChance()](#getChangeTargetChance)  
+[getChangeTargetSpeed()](#getChangeTargetSpeed)  
+[getCombatImmunities()](#getCombatImmunities)  
+[getConditionImmunities()](#getConditionImmunities)  
+[getCorpseId()](#getCorpseId)  
+[getCreatureEvents()](#getCreatureEvents)  
+[getDefense()](#getDefense)  
+[getDefenseList()](#getDefenseList)  
+[getElementList()](#getElementList)  
+[getExperience()](#getExperience)  
+[getHealth()](#getHealth)  
+[getLight()](#getLight)  
+[getLoot()](#getLoot)  
+[getManaCost()](#getManaCost)  
+[getMaxHealth()](#getMaxHealth)  
+[getMaxSummons()](#getMaxSummons)  
+[getName()](#getName)  
+[getNameDescription()](#getNameDescription)  
+[getOutfit()](#getOutfit)  
+[getRace()](#getRace)  
+[getRunHealth()](#getRunHealth)  
+[getStaticAttackChance()](#getStaticAttackChance)  
+[getSummonList()](#getSummonList)  
+[getTargetDistance()](#getTargetDistance)  
+[getVoices()](#getVoices)  
+[getYellChance()](#getYellChance)  
+[getYellSpeedTicks()](#getYellSpeedTicks)  
+[isAttackable()](#isAttackable)  
+[isConvinceable()](#isConvinceable)  
+[isHealthShown()](#isHealthShown)  
+[isHostile()](#isHostile)  
+[isIllusionable()](#isIllusionable)  
+[isPushable()](#isPushable)  
+[isSummonable()](#isSummonable)  
 
 
 ***
 
-<a name="canPushCreatures{}"/>
-###### canPushCreatures()
+<a name="canPushCreatures"/>
+
+##### canPushCreatures()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -57,8 +58,9 @@ monstertype:canPushCreatures()
 
 ***
 
-<a name="canPushItems{}"/>
-###### canPushItems()
+<a name="canPushItems"/>
+
+##### canPushItems()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -71,8 +73,9 @@ monstertype:canPushItems()
 
 ***
 
-<a name="getArmor{}"/>
-###### getArmor()
+<a name="getArmor"/>
+
+##### getArmor()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -85,8 +88,9 @@ monstertype:getArmor()
 
 ***
 
-<a name="getAttackList{}"/>
-###### getAttackList()
+<a name="getAttackList"/>
+
+##### getAttackList()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -99,8 +103,9 @@ monstertype:getAttackList()
 
 ***
 
-<a name="getBaseSpeed{}"/>
-###### getBaseSpeed()
+<a name="getBaseSpeed"/>
+
+##### getBaseSpeed()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -113,8 +118,9 @@ monstertype:getBaseSpeed()
 
 ***
 
-<a name="getChangeTargetChance{}"/>
-###### getChangeTargetChance()
+<a name="getChangeTargetChance"/>
+
+##### getChangeTargetChance()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -127,8 +133,9 @@ monstertype:getChangeTargetChance()
 
 ***
 
-<a name="getChangeTargetSpeed{}"/>
-###### getChangeTargetSpeed()
+<a name="getChangeTargetSpeed"/>
+
+##### getChangeTargetSpeed()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -141,8 +148,9 @@ monstertype:getChangeTargetSpeed()
 
 ***
 
-<a name="getCombatImmunities{}"/>
-###### getCombatImmunities()
+<a name="getCombatImmunities"/>
+
+##### getCombatImmunities()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -155,8 +163,9 @@ monstertype:getCombatImmunities()
 
 ***
 
-<a name="getConditionImmunities{}"/>
-###### getConditionImmunities()
+<a name="getConditionImmunities"/>
+
+##### getConditionImmunities()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -169,8 +178,9 @@ monstertype:getConditionImmunities()
 
 ***
 
-<a name="getCorpseId{}"/>
-###### getCorpseId()
+<a name="getCorpseId"/>
+
+##### getCorpseId()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -183,8 +193,9 @@ monstertype:getCorpseId()
 
 ***
 
-<a name="getCreatureEvents{}"/>
-###### getCreatureEvents()
+<a name="getCreatureEvents"/>
+
+##### getCreatureEvents()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -197,8 +208,9 @@ monstertype:getCreatureEvents()
 
 ***
 
-<a name="getDefense{}"/>
-###### getDefense()
+<a name="getDefense"/>
+
+##### getDefense()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -211,8 +223,9 @@ monstertype:getDefense()
 
 ***
 
-<a name="getDefenseList{}"/>
-###### getDefenseList()
+<a name="getDefenseList"/>
+
+##### getDefenseList()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -225,8 +238,9 @@ monstertype:getDefenseList()
 
 ***
 
-<a name="getElementList{}"/>
-###### getElementList()
+<a name="getElementList"/>
+
+##### getElementList()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -239,8 +253,9 @@ monstertype:getElementList()
 
 ***
 
-<a name="getExperience{}"/>
-###### getExperience()
+<a name="getExperience"/>
+
+##### getExperience()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -253,8 +268,9 @@ monstertype:getExperience()
 
 ***
 
-<a name="getHealth{}"/>
-###### getHealth()
+<a name="getHealth"/>
+
+##### getHealth()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -267,8 +283,9 @@ monstertype:getHealth()
 
 ***
 
-<a name="getLight{}"/>
-###### getLight()
+<a name="getLight"/>
+
+##### getLight()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -281,8 +298,9 @@ monstertype:getLight()
 
 ***
 
-<a name="getLoot{}"/>
-###### getLoot()
+<a name="getLoot"/>
+
+##### getLoot()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -295,8 +313,9 @@ monstertype:getLoot()
 
 ***
 
-<a name="getManaCost{}"/>
-###### getManaCost()
+<a name="getManaCost"/>
+
+##### getManaCost()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -309,8 +328,9 @@ monstertype:getManaCost()
 
 ***
 
-<a name="getMaxHealth{}"/>
-###### getMaxHealth()
+<a name="getMaxHealth"/>
+
+##### getMaxHealth()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -323,8 +343,9 @@ monstertype:getMaxHealth()
 
 ***
 
-<a name="getMaxSummons{}"/>
-###### getMaxSummons()
+<a name="getMaxSummons"/>
+
+##### getMaxSummons()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -337,8 +358,9 @@ monstertype:getMaxSummons()
 
 ***
 
-<a name="getName{}"/>
-###### getName()
+<a name="getName"/>
+
+##### getName()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -351,8 +373,9 @@ monstertype:getName()
 
 ***
 
-<a name="getNameDescription{}"/>
-###### getNameDescription()
+<a name="getNameDescription"/>
+
+##### getNameDescription()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -365,8 +388,9 @@ monstertype:getNameDescription()
 
 ***
 
-<a name="getOutfit{}"/>
-###### getOutfit()
+<a name="getOutfit"/>
+
+##### getOutfit()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -379,8 +403,9 @@ monstertype:getOutfit()
 
 ***
 
-<a name="getRace{}"/>
-###### getRace()
+<a name="getRace"/>
+
+##### getRace()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -393,8 +418,9 @@ monstertype:getRace()
 
 ***
 
-<a name="getRunHealth{}"/>
-###### getRunHealth()
+<a name="getRunHealth"/>
+
+##### getRunHealth()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -407,8 +433,9 @@ monstertype:getRunHealth()
 
 ***
 
-<a name="getStaticAttackChance{}"/>
-###### getStaticAttackChance()
+<a name="getStaticAttackChance"/>
+
+##### getStaticAttackChance()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -421,8 +448,9 @@ monstertype:getStaticAttackChance()
 
 ***
 
-<a name="getSummonList{}"/>
-###### getSummonList()
+<a name="getSummonList"/>
+
+##### getSummonList()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -435,8 +463,9 @@ monstertype:getSummonList()
 
 ***
 
-<a name="getTargetDistance{}"/>
-###### getTargetDistance()
+<a name="getTargetDistance"/>
+
+##### getTargetDistance()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -449,8 +478,9 @@ monstertype:getTargetDistance()
 
 ***
 
-<a name="getVoices{}"/>
-###### getVoices()
+<a name="getVoices"/>
+
+##### getVoices()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -463,8 +493,9 @@ monstertype:getVoices()
 
 ***
 
-<a name="getYellChance{}"/>
-###### getYellChance()
+<a name="getYellChance"/>
+
+##### getYellChance()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -477,8 +508,9 @@ monstertype:getYellChance()
 
 ***
 
-<a name="getYellSpeedTicks{}"/>
-###### getYellSpeedTicks()
+<a name="getYellSpeedTicks"/>
+
+##### getYellSpeedTicks()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -491,8 +523,9 @@ monstertype:getYellSpeedTicks()
 
 ***
 
-<a name="isAttackable{}"/>
-###### isAttackable()
+<a name="isAttackable"/>
+
+##### isAttackable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -505,8 +538,9 @@ monstertype:isAttackable()
 
 ***
 
-<a name="isConvinceable{}"/>
-###### isConvinceable()
+<a name="isConvinceable"/>
+
+##### isConvinceable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -519,8 +553,9 @@ monstertype:isConvinceable()
 
 ***
 
-<a name="isHealthShown{}"/>
-###### isHealthShown()
+<a name="isHealthShown"/>
+
+##### isHealthShown()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -533,8 +568,9 @@ monstertype:isHealthShown()
 
 ***
 
-<a name="isHostile{}"/>
-###### isHostile()
+<a name="isHostile"/>
+
+##### isHostile()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -547,8 +583,9 @@ monstertype:isHostile()
 
 ***
 
-<a name="isIllusionable{}"/>
-###### isIllusionable()
+<a name="isIllusionable"/>
+
+##### isIllusionable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -561,8 +598,9 @@ monstertype:isIllusionable()
 
 ***
 
-<a name="isPushable{}"/>
-###### isPushable()
+<a name="isPushable"/>
+
+##### isPushable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -575,8 +613,9 @@ monstertype:isPushable()
 
 ***
 
-<a name="isSummonable{}"/>
-###### isSummonable()
+<a name="isSummonable"/>
+
+##### isSummonable()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
