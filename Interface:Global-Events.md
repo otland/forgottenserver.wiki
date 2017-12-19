@@ -2,7 +2,7 @@ Global stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-###Available events:
+### Available events:
 [onRecord()](#onRecord)  
 [onShutdown()](#onShutdown)  
 [onStartup()](#onStartup)  
@@ -12,7 +12,8 @@ Global stuff... (TODO)
 ***
 
 <a name="onRecord"/>
-###### onRecord()
+
+##### onRecord()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -25,7 +26,8 @@ Added in version: 1.0
 ***
 
 <a name="onShutdown"/>
-###### onShutdown()
+
+##### onShutdown()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -38,7 +40,8 @@ Added in version: 1.0
 ***
 
 <a name="onStartup"/>
-###### onStartup()
+
+##### onStartup()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
@@ -51,7 +54,8 @@ Added in version: 1.0
 ***
 
 <a name="onTime"/>
-###### onTime()
+
+##### onTime()
 > **Description:** N/A  
 > **Parameters:** N/A  
 > **Accepted return values:** N/A  
