@@ -1,41 +1,42 @@
 No description available at the moment.
-###Available methods:
-[getBottomCreature()](#getBottomCreature{})  
-[getBottomVisibleCreature(creature)](#getBottomVisibleCreature{creature})  
-[getCreatureCount()](#getCreatureCount{})  
-[getCreatures()](#getCreatures{})  
-[getDownItemCount()](#getDownItemCount{})  
-[getFieldItem()](#getFieldItem{})  
-[getGround()](#getGround{})  
-[getHouse()](#getHouse{})  
-[getItemById(itemId[, subType = -1])](#getItemById{itemId[, subType = -1]})  
-[getItemByTopOrder(topOrder)](#getItemByTopOrder{topOrder})  
-[getItemByType(itemType)](#getItemByType{itemType})  
-[getItemCount()](#getItemCount{})  
-[getItemCountById(itemId[, subType = -1])](#getItemCountById{itemId[, subType = -1]})  
-[getItems()](#getItems{})  
-[getPosition()](#getPosition{})  
-[getThing(index)](#getThing{index})  
-[getThingCount()](#getThingCount{})  
-[getThingIndex(thing)](#getThingIndex{thing})  
-[getTopCreature()](#getTopCreature{})  
-[getTopDownItem()](#getTopDownItem{})  
-[getTopItemCount()](#getTopItemCount{})  
-[getTopTopItem()](#getTopTopItem{})  
-[getTopVisibleCreature(creature)](#getTopVisibleCreature{creature})  
-[getTopVisibleThing(creature)](#getTopVisibleThing{creature})  
-[hasFlag(flag)](#hasFlag{flag})  
-[hasProperty(property[, item])](#hasProperty{property[, item]})  
-[isCreature()](#isCreature{})  
-[isItem()](#isItem{})  
-[isTile()](#isTile{})  
-[queryAdd(thing[, flags])](#queryAdd{thing[, flags]})  
+### Available methods:
+[getBottomCreature()](#getBottomCreature)  
+[getBottomVisibleCreature(creature)](#getBottomVisibleCreature)  
+[getCreatureCount()](#getCreatureCount)  
+[getCreatures()](#getCreatures)  
+[getDownItemCount()](#getDownItemCount)  
+[getFieldItem()](#getFieldItem)  
+[getGround()](#getGround)  
+[getHouse()](#getHouse)  
+[getItemById(itemId, subType = -1)](#getItemById)  
+[getItemByTopOrder(topOrder)](#getItemByTopOrder)  
+[getItemByType(itemType)](#getItemByType)  
+[getItemCount()](#getItemCount)  
+[getItemCountById(itemId, subType = -1)](#getItemCountById)  
+[getItems()](#getItems)  
+[getPosition()](#getPosition)  
+[getThing(index)](#getThing)  
+[getThingCount()](#getThingCount)  
+[getThingIndex(thing)](#getThingIndex)  
+[getTopCreature()](#getTopCreature)  
+[getTopDownItem()](#getTopDownItem)  
+[getTopItemCount()](#getTopItemCount)  
+[getTopTopItem()](#getTopTopItem)  
+[getTopVisibleCreature(creature)](#getTopVisibleCreature)  
+[getTopVisibleThing(creature)](#getTopVisibleThing)  
+[hasFlag(flag)](#hasFlag)  
+[hasProperty(property, item)](#hasProperty)  
+[isCreature()](#isCreature)  
+[isItem()](#isItem)  
+[isTile()](#isTile)  
+[queryAdd(thing, flags)](#queryAdd)  
 
 
 ***
 
-<a name="getBottomCreature{}"/>
-###### getBottomCreature()
+<a name="getBottomCreature"/>
+
+##### getBottomCreature()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -48,8 +49,9 @@ tile:getBottomCreature()
 
 ***
 
-<a name="getBottomVisibleCreature{creature}"/>
-###### getBottomVisibleCreature(creature)
+<a name="getBottomVisibleCreature"/>
+
+##### getBottomVisibleCreature(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -62,8 +64,9 @@ tile:getBottomVisibleCreature(some_userdata)
 
 ***
 
-<a name="getCreatureCount{}"/>
-###### getCreatureCount()
+<a name="getCreatureCount"/>
+
+##### getCreatureCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -76,8 +79,9 @@ tile:getCreatureCount()
 
 ***
 
-<a name="getCreatures{}"/>
-###### getCreatures()
+<a name="getCreatures"/>
+
+##### getCreatures()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -90,8 +94,9 @@ tile:getCreatures()
 
 ***
 
-<a name="getDownItemCount{}"/>
-###### getDownItemCount()
+<a name="getDownItemCount"/>
+
+##### getDownItemCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -104,8 +109,9 @@ tile:getDownItemCount()
 
 ***
 
-<a name="getFieldItem{}"/>
-###### getFieldItem()
+<a name="getFieldItem"/>
+
+##### getFieldItem()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -118,8 +124,9 @@ tile:getFieldItem()
 
 ***
 
-<a name="getGround{}"/>
-###### getGround()
+<a name="getGround"/>
+
+##### getGround()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -132,8 +139,9 @@ tile:getGround()
 
 ***
 
-<a name="getHouse{}"/>
-###### getHouse()
+<a name="getHouse"/>
+
+##### getHouse()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -146,8 +154,9 @@ tile:getHouse()
 
 ***
 
-<a name="getItemById{itemId[, subType = -1]}"/>
-###### getItemById(itemId[, subType = -1])
+<a name="getItemById"/>
+
+##### getItemById(itemId[, subType = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
@@ -160,8 +169,9 @@ tile:getItemById(2400, -1)
 
 ***
 
-<a name="getItemByTopOrder{topOrder}"/>
-###### getItemByTopOrder(topOrder)
+<a name="getItemByTopOrder"/>
+
+##### getItemByTopOrder(topOrder)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_topOrder_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -174,8 +184,9 @@ tile:getItemByTopOrder(unknown)
 
 ***
 
-<a name="getItemByType{itemType}"/>
-###### getItemByType(itemType)
+<a name="getItemByType"/>
+
+##### getItemByType(itemType)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemType_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -188,8 +199,9 @@ tile:getItemByType(ITEM_TYPE_TELEPORT)
 
 ***
 
-<a name="getItemCount{}"/>
-###### getItemCount()
+<a name="getItemCount"/>
+
+##### getItemCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -202,8 +214,9 @@ tile:getItemCount()
 
 ***
 
-<a name="getItemCountById{itemId[, subType = -1]}"/>
-###### getItemCountById(itemId[, subType = -1])
+<a name="getItemCountById"/>
+
+##### getItemCountById(itemId[, subType = -1])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
 > **Returns:** N/A  
@@ -216,8 +229,9 @@ tile:getItemCountById(2400, -1)
 
 ***
 
-<a name="getItems{}"/>
-###### getItems()
+<a name="getItems"/>
+
+##### getItems()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -230,8 +244,9 @@ tile:getItems()
 
 ***
 
-<a name="getPosition{}"/>
-###### getPosition()
+<a name="getPosition"/>
+
+##### getPosition()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -244,8 +259,9 @@ tile:getPosition()
 
 ***
 
-<a name="getThing{index}"/>
-###### getThing(index)
+<a name="getThing"/>
+
+##### getThing(index)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_index_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -258,8 +274,9 @@ tile:getThing(some_id)
 
 ***
 
-<a name="getThingCount{}"/>
-###### getThingCount()
+<a name="getThingCount"/>
+
+##### getThingCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -272,8 +289,9 @@ tile:getThingCount()
 
 ***
 
-<a name="getThingIndex{thing}"/>
-###### getThingIndex(thing)
+<a name="getThingIndex"/>
+
+##### getThingIndex(thing)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_thing_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -286,8 +304,9 @@ tile:getThingIndex(userdata_or_id)
 
 ***
 
-<a name="getTopCreature{}"/>
-###### getTopCreature()
+<a name="getTopCreature"/>
+
+##### getTopCreature()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -300,8 +319,9 @@ tile:getTopCreature()
 
 ***
 
-<a name="getTopDownItem{}"/>
-###### getTopDownItem()
+<a name="getTopDownItem"/>
+
+##### getTopDownItem()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -314,8 +334,9 @@ tile:getTopDownItem()
 
 ***
 
-<a name="getTopItemCount{}"/>
-###### getTopItemCount()
+<a name="getTopItemCount"/>
+
+##### getTopItemCount()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -328,8 +349,9 @@ tile:getTopItemCount()
 
 ***
 
-<a name="getTopTopItem{}"/>
-###### getTopTopItem()
+<a name="getTopTopItem"/>
+
+##### getTopTopItem()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
@@ -342,8 +364,9 @@ tile:getTopTopItem()
 
 ***
 
-<a name="getTopVisibleCreature{creature}"/>
-###### getTopVisibleCreature(creature)
+<a name="getTopVisibleCreature"/>
+
+##### getTopVisibleCreature(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -356,8 +379,9 @@ tile:getTopVisibleCreature(some_userdata)
 
 ***
 
-<a name="getTopVisibleThing{creature}"/>
-###### getTopVisibleThing(creature)
+<a name="getTopVisibleThing"/>
+
+##### getTopVisibleThing(creature)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -370,8 +394,9 @@ tile:getTopVisibleThing(some_userdata)
 
 ***
 
-<a name="hasFlag{flag}"/>
-###### hasFlag(flag)
+<a name="hasFlag"/>
+
+##### hasFlag(flag)
 > **Description:** N/A  
 > **Parameters:** <ul><li>_flag_ - _No description_</li></ul>
 > **Returns:** N/A  
@@ -384,8 +409,9 @@ tile:hasFlag(unknown)
 
 ***
 
-<a name="hasProperty{property[, item]}"/>
-###### hasProperty(property[, item])
+<a name="hasProperty"/>
+
+##### hasProperty(property[, item])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_property_ - _No description_</li><li>_item_ - _(optional)_</li></ul>
 > **Returns:** N/A  
@@ -398,8 +424,9 @@ tile:hasProperty(unknown, nil)
 
 ***
 
-<a name="isCreature{}"/>
-###### isCreature()
+<a name="isCreature"/>
+
+##### isCreature()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** false  
@@ -412,8 +439,9 @@ tile:isCreature()
 
 ***
 
-<a name="isItem{}"/>
-###### isItem()
+<a name="isItem"/>
+
+##### isItem()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** false  
@@ -426,8 +454,9 @@ tile:isItem()
 
 ***
 
-<a name="isTile{}"/>
-###### isTile()
+<a name="isTile"/>
+
+##### isTile()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** true  
@@ -440,8 +469,9 @@ tile:isTile()
 
 ***
 
-<a name="queryAdd{thing[, flags]}"/>
-###### queryAdd(thing[, flags])
+<a name="queryAdd"/>
+
+##### queryAdd(thing[, flags])
 > **Description:** N/A  
 > **Parameters:** <ul><li>_thing_ - _No description_</li><li>_flags_ - _(optional)_</li></ul>
 > **Returns:** N/A  
