@@ -1,25 +1,25 @@
 No description available at the moment.
 ### Available methods:
-[getAccessList(listId)](#getAccessList{listId})  
-[getBedCount()](#getBedCount{})  
-[getBeds()](#getBeds{})  
-[getDoorCount()](#getDoorCount{})  
-[getDoors()](#getDoors{})  
-[getExitPosition()](#getExitPosition{})  
-[getId()](#getId{})  
-[getName()](#getName{})  
-[getOwnerGuid()](#getOwnerGuid{})  
-[getRent()](#getRent{})  
-[getTileCount()](#getTileCount{})  
-[getTiles()](#getTiles{})  
-[getTown()](#getTown{})  
-[setAccessList(listId, list)](#setAccessList{listId,list})  
+[getAccessList(listId)](#getAccessList)  
+[getBedCount()](#getBedCount)  
+[getBeds()](#getBeds)  
+[getDoorCount()](#getDoorCount)  
+[getDoors()](#getDoors)  
+[getExitPosition()](#getExitPosition)  
+[getId()](#getId)  
+[getName()](#getName)  
+[getOwnerGuid()](#getOwnerGuid)  
+[getRent()](#getRent)  
+[getTileCount()](#getTileCount)  
+[getTiles()](#getTiles)  
+[getTown()](#getTown)  
+[setAccessList(listId, list)](#setAccessList)  
 [setOwnerGuid(guid, updateDatabase = true)](#setOwnerGuid)  
 
 
 ***
 
-<a name="getAccessList{listId}"/>
+<a name="getAccessList"/>
 
 ##### getAccessList(listId)
 > **Description:** N/A  
@@ -34,7 +34,7 @@ house:getAccessList(GUEST_LIST)
 
 ***
 
-<a name="getBedCount{}"/>
+<a name="getBedCount"/>
 
 ##### getBedCount()
 > **Description:** N/A  
@@ -49,7 +49,7 @@ house:getBedCount()
 
 ***
 
-<a name="getBeds{}"/>
+<a name="getBeds"/>
 
 ##### getBeds()
 > **Description:** N/A  
@@ -64,7 +64,7 @@ house:getBeds()
 
 ***
 
-<a name="getDoorCount{}"/>
+<a name="getDoorCount"/>
 
 ##### getDoorCount()
 > **Description:** N/A  
@@ -79,7 +79,7 @@ house:getDoorCount()
 
 ***
 
-<a name="getDoors{}"/>
+<a name="getDoors"/>
 
 ##### getDoors()
 > **Description:** N/A  
@@ -94,7 +94,7 @@ house:getDoors()
 
 ***
 
-<a name="getExitPosition{}"/>
+<a name="getExitPosition"/>
 
 ##### getExitPosition()
 > **Description:** N/A  
@@ -109,7 +109,7 @@ house:getExitPosition()
 
 ***
 
-<a name="getId{}"/>
+<a name="getId"/>
 
 ##### getId()
 > **Description:** N/A  
@@ -124,7 +124,7 @@ house:getId()
 
 ***
 
-<a name="getName{}"/>
+<a name="getName"/>
 
 ##### getName()
 > **Description:** N/A  
@@ -139,7 +139,7 @@ house:getName()
 
 ***
 
-<a name="getOwnerGuid{}"/>
+<a name="getOwnerGuid"/>
 
 ##### getOwnerGuid()
 > **Description:** N/A  
@@ -154,7 +154,7 @@ house:getOwnerGuid()
 
 ***
 
-<a name="getRent{}"/>
+<a name="getRent"/>
 
 ##### getRent()
 > **Description:** N/A  
@@ -169,7 +169,7 @@ house:getRent()
 
 ***
 
-<a name="getTileCount{}"/>
+<a name="getTileCount"/>
 
 ##### getTileCount()
 > **Description:** N/A  
@@ -184,7 +184,7 @@ house:getTileCount()
 
 ***
 
-<a name="getTiles{}"/>
+<a name="getTiles"/>
 
 ##### getTiles()
 > **Description:** N/A  
@@ -199,7 +199,7 @@ house:getTiles()
 
 ***
 
-<a name="getTown{}"/>
+<a name="getTown"/>
 
 ##### getTown()
 > **Description:** N/A  
@@ -214,7 +214,7 @@ house:getTown()
 
 ***
 
-<a name="setAccessList{listId,list}"/>
+<a name="setAccessList"/>
 
 ##### setAccessList(listId, list)
 > **Description:** N/A  
@@ -240,4 +240,4 @@ house:setAccessList(GUEST_LIST, house_name_list)
 local house = House(...)
 house:setOwnerGuid(unknown, true)
 ```
-> **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
