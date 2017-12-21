@@ -1,5 +1,5 @@
 ### The Forgotten Server Wiki
-**[[Compiling]]**: Compile the source code into executable files to run the server  
+**[[Compiling]]**: Compile the source code into an executable file to run the server  
 * [[Arch Linux|Compiling-on-Arch-Linux]]  
 * [[CentOS|Compiling-on-CentOS]]  
 * [[Debian GNU/Linux|Compiling-on-Debian GNU-Linux]]  
