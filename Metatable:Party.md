@@ -1,4 +1,9 @@
-No description available at the moment.
+The Party metatable contains all of the methods that handle parties.  
+Creating an instance of the Party metatable (2 options):
+```Lua
+local party = Party(player name)
+local party = Party(player userdata)
+```
 ### Available methods:
 [addInvite(player)](#addInvite)  
 [addMember(player)](#addMember)  
