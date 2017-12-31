@@ -1,7 +1,7 @@
 #### 1. Download the required software
 
 To compile The Forgotten Server on Windows, you will need:
-* [Visual Studio 2015 Update 3](https://www.visualstudio.com/) (compiler)
+* [Visual Studio 2017 Community](https://www.visualstudio.com/) (compiler) or Visual Studio 2015 Update 3 for version <= 1.2 and master until 2017-12-31
 * [TFS SDK v3.2](https://static.otland.net/dl/tfs-sdk-3.2.zip) (libraries)
  * sha1sum: 3fb1b140e40e8e8bc90f82f92bd022a50569b185
  * sha256sum: 2ffb549f336ad11550da9b9c40716880e13b1cc0ee86e7599022dcacc972a3bf
