@@ -7,6 +7,7 @@ No description available at the moment.
 [getDoors()](#getDoors)  
 [getExitPosition()](#getExitPosition)  
 [getId()](#getId)  
+[getItems()](#getItems)  
 [getName()](#getName)  
 [getOwnerGuid()](#getOwnerGuid)  
 [getRent()](#getRent)  
@@ -121,6 +122,23 @@ local house = House(...)
 house:getId()
 ```
 > **Added in version:** 1.0
+
+***
+
+getItems
+
+<a name="getItems"/>
+
+##### getItems()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** a table with the items that are in that house
+> **Example:** 
+```Lua
+local house = House(...)
+house:getItems()
+```
+> **Added in version:** 1.3
 
 ***
 
