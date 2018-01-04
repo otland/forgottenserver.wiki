@@ -37,6 +37,7 @@ local creature = Creature(name)
 [getSummons()](#getSummons)  
 [getTarget()](#getTarget)  
 [getTile()](#getTile)  
+[getZone()](#getZone) 
 [isCreature()](#isCreature)  
 [isHealthHidden()](#isHealthHidden)  
 [isInGhostMode()](#isInGhostMode)  
@@ -514,6 +515,21 @@ local creature = Creature(...)
 creature:getTile()
 ```
 > [[To the top]](#wiki-wrapper) **Added in version:** 1.0
+
+***
+
+<a name="getZone"/>
+
+##### getZone()
+> **Description:** Returns the zone (ZoneType_t) of a tile
+> **Parameters:** None  
+> **Returns:** (enum) ZoneType_t  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+creature:getZone()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
 
 ***
 
