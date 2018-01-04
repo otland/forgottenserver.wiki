@@ -53,6 +53,7 @@ local creature = Creature(name)
 [setDirection(direction)](#setDirection)  
 [setDropLoot(doDrop)](#setDropLoot)  
 [setFollowCreature(followedCreature)](#setFollowCreature)  
+[setHealth(health)](#setHealth)  
 [setHiddenHealth(hide)](#setHiddenHealth)  
 [setLight(color, level)](#setLight)  
 [setMaster(master)](#setMaster)  
@@ -753,6 +754,21 @@ local creature = Creature(...)
 creature:setFollowCreature(some_userdata)
 ```
 > [[To the top]](#wiki-wrapper) **Added in version:** 1.0
+
+***
+
+<a name="setHealth"/>
+
+##### setHealth(health)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_health_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+creature:setHealth(185)
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
 
 ***
 
