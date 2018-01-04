@@ -521,7 +521,7 @@ creature:getTile()
 <a name="getZone"/>
 
 ##### getZone()
-> **Description:** Returns the zone (ZoneType_t) of a tile
+> **Description:** Returns the zone (ZoneType_t) of a tile  
 > **Parameters:** None  
 > **Returns:** (enum) ZoneType_t  
 > **Example:** 
