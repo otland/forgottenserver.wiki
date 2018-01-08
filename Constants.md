@@ -112,7 +112,7 @@ enum MagicEffectClasses : uint8_t {
 	CONST_ME_PLUNGING_FISH = 175,
 };
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -184,7 +184,7 @@ enum ShootType_t : uint8_t {
 };
 
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -215,7 +215,7 @@ enum SpeakClasses : uint8_t {
 };
 
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -254,7 +254,7 @@ enum MessageClasses : uint8_t {
 };
 
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -283,7 +283,7 @@ enum TextColor_t : uint8_t {
 };
 
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -304,7 +304,7 @@ enum Skulls_t : uint8_t {
 };
 
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
 ***
 
@@ -369,4 +369,4 @@ enum item_t : uint16_t {
 };
 
 ```
-> **Added in version:** 1.0
+>[[To the top]](#wiki-wrapper) **Added in version:** 1.0
