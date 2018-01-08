@@ -339,7 +339,7 @@ player:canLearnSpell(unknown)
 
 ##### channelSay(speaker, type, text, channelId)
 > **Description:** N/A  
-> **Parameters:** <ul><li>_speaker_ - _No description_</li><li>_type_ - _No description_</li><li>_text_ - _No description_</li><li>_channelId_ - _No description_</li></ul>
+> **Parameters:** <ul><li>_speaker_ - _No description_</li><li>_type_ - _No description_</li><li>_text_ - _The sentence you want the recipient to read_</li><li>_channelId_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
@@ -1299,7 +1299,7 @@ player:save()
 
 ##### sendChannelMessage(author, text, type, channelId)
 > **Description:** N/A  
-> **Parameters:** <ul><li>_author_ - _No description_</li><li>_text_ - _No description_</li><li>_type_ - _No description_</li><li>_channelId_ - _No description_</li></ul>
+> **Parameters:** <ul><li>_author_ - _No description_</li><li>_text_ - _The sentence you want the recipient to read_</li><li>_type_ - _No description_</li><li>_channelId_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
@@ -1329,7 +1329,7 @@ player:sendOutfitWindow()
 
 ##### sendPrivateMessage(speaker, text[, type])
 > **Description:** N/A  
-> **Parameters:** <ul><li>_speaker_ - _No description_</li><li>_text_ - _No description_</li><li>_type_ - _(optional)_</li></ul>
+> **Parameters:** <ul><li>_speaker_ - _No description_</li><li>_text_ - _The sentence you want the recipient to read_</li><li>_[[TalkType|Constants#TalkType]]_ - _(optional)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
@@ -1341,9 +1341,10 @@ player:sendPrivateMessage(some_userdata, any_string, nil)
 ***
 
 <a name="sendTextMessage"/>
-###### sendTextMessage(type, text[, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE[, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE]])
+
+##### sendTextMessage(type, text[, position, primaryValue = 0, primaryColor = TEXTCOLOR_NONE[, secondaryValue = 0, secondaryColor = TEXTCOLOR_NONE]])
 > **Description:** N/A  
-> **Parameters:** <ul><li>_type_ - _No description_</li><li>_text_ - _No description_</li><li>_position_ - _(optional)_</li><li>_primaryValue_ - _(optional, default: 0)_</li><li>_primaryColor_ - _(optional, default: TEXTCOLOR_NONE)_</li><li>_secondaryValue_ - _(optional, default: 0)_</li><li>_secondaryColor_ - _(optional, default: TEXTCOLOR_NONE)_</li></ul>
+> **Parameters:** <ul><li>_[[Message type|Constants#Message]]_ - _No description_</li><li>_text_ - _The sentence you want the recipient to read_</li><li>_[[position|Metatable:Position]]_ - _(optional)_</li><li>_primaryValue_ - _(optional, default: 0)_</li><li>_primaryColor_ - _(optional, default: TEXTCOLOR_NONE)_</li><li>_secondaryValue_ - _(optional, default: 0)_</li><li>_secondaryColor_ - _(optional, default: TEXTCOLOR_NONE)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
