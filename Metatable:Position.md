@@ -72,7 +72,7 @@ end
 
 ##### sendDistanceEffect(positionEx, distanceEffect[, player = nil])
 > **Description:** N/A  
-> **Parameters:** <ul><li>_[[Constants#ShootType]]_</li><li>_distanceEffect_ - _No description_</li><li>_player_ - _(optional, default: nil)_</li></ul>
+> **Parameters:** <ul><li>_positionEx_ - _Other Position object or table_</li><li>_[[Constants#ShootType]]_</li><li>_player_ - _(optional, default: nil)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
