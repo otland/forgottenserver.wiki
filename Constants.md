@@ -16,7 +16,7 @@ This information is pulled from [const.h](https://github.com/otland/forgottenser
 <a name="MagicEffect"/>
 
 ##### MagicEffect
-> **Description:** Used when sending [[magic effects|Metatable:Position#sendMagicEffect]].   
+> **Description:** Sample usage: Sending [[magic effects|Metatable:Position#sendMagicEffect]].   
 > **List:** 
 ```cpp
 enum MagicEffectClasses : uint8_t {
@@ -119,7 +119,7 @@ enum MagicEffectClasses : uint8_t {
 <a name="ShootType"/>
 
 ##### ShootType
-> **Description:** Used when sending [[distance effects|Metatable:Position#sendDistanceEffect]].   
+> **Description:** Sample usage: Sending [[distance effects|Metatable:Position#sendDistanceEffect]].   
 > **List:** 
 ```cpp
 enum ShootType_t : uint8_t {
@@ -191,7 +191,7 @@ enum ShootType_t : uint8_t {
 <a name="TalkType"/>
 
 ##### TalkType
-> **Description:** N/A   
+> **Description:** Sample usage: Sending [[Private Message|Metatable:Player#sendPrivateMessage]].   
 > **List:** 
 ```cpp
 enum SpeakClasses : uint8_t {
@@ -222,7 +222,7 @@ enum SpeakClasses : uint8_t {
 <a name="Message"/>
 
 ##### Message
-> **Description:** N/A   
+> **Description:** Sample usage: Sending [[Text Message|Metatable:Player#sendTextMessage]].   
 > **List:** 
 ```cpp
 enum MessageClasses : uint8_t {
