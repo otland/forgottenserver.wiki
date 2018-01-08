@@ -41,7 +41,7 @@ position:isSightClear(Position(), true)
 
 <a name="isInRange"/>
 
-##### isInRange(positionEx[, sameFloor = true])
+##### isInRange(from, to)
 > **Description:** Checks if current position is inside the specified range from and to.  
 > **Parameters:** <ul><li>_from_ - _Position object or table_</li><li>_to_ - _Position object or table_</li></ul>
 > **Returns:** Boolean: true/false  
