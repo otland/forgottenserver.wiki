@@ -72,7 +72,7 @@ end
 
 ##### sendDistanceEffect(positionEx, distanceEffect[, player = nil])
 > **Description:** N/A  
-> **Parameters:** <ul><li>_positionEx_ - _Other Position object or table_</li><li>_[[Constants#ShootType]]_</li><li>_player_ - _(optional, default: nil)_</li></ul>
+> **Parameters:** <ul><li>_positionEx_ - _Other Position object or table_</li><li>_[[distanceEffect|Constants#ShootType]]_</li><li>_player_ - _(optional, default: nil)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
@@ -87,7 +87,7 @@ position:sendDistanceEffect(Position(), CONST_ANI_ARROW, nil)
 
 ##### sendMagicEffect(magicEffect[, player = nil])
 > **Description:** N/A  
-> **Parameters:** <ul><li>_[[Constants#MagicEffect]]_</li><li>_player_ - _(optional, default: nil)_</li></ul>
+> **Parameters:** <ul><li>_[[MagicEffect|Constants#MagicEffect]]_</li><li>_player_ - _(optional, default: nil)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
