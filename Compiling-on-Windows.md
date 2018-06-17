@@ -1,10 +1,14 @@
+> Note: since 2018-06-17 the `theforgottenserver.sln` MSVS project file is no longer configured for use with TFS SDK. Please follow [[Compiling on Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]] instead. The following tutorial applies to all versions until and including TFS 1.2 and master branch until commit bcb86ea.
+
+***
+
 #### 1. Download the required software
 
 To compile The Forgotten Server on Windows, you will need:
 * [Visual Studio 2017 Community](https://www.visualstudio.com/) (compiler)
 * [TFS SDK v3.2](https://static.otland.net/dl/tfs-sdk-3.2.zip) (libraries)
- * sha1sum: 3fb1b140e40e8e8bc90f82f92bd022a50569b185
- * sha256sum: 2ffb549f336ad11550da9b9c40716880e13b1cc0ee86e7599022dcacc972a3bf
+  * sha1sum: 3fb1b140e40e8e8bc90f82f92bd022a50569b185
+  * sha256sum: 2ffb549f336ad11550da9b9c40716880e13b1cc0ee86e7599022dcacc972a3bf
 * Boost C++ libraries for MSVC 14.1 ([32-bit download](https://sourceforge.net/projects/boost/files/boost-binaries/1.66.0/boost_1_66_0-msvc-14.1-32.exe/download), [64-bit download](https://sourceforge.net/projects/boost/files/boost-binaries/1.66.0/boost_1_66_0-msvc-14.1-64.exe/download))
 
 Note: Up until TFS 1.2 OR in master branch until 2017-12-31 you need the following instead:
