@@ -1,14 +1,15 @@
 ### The Forgotten Server Wiki
-**[[Compiling]]**: Compile the source code into an executable file to run the server  
-* [[Arch Linux|Compiling-on-Arch-Linux]]  
-* [[CentOS|Compiling-on-CentOS]]  
-* [[Debian GNU/Linux|Compiling-on-Debian GNU-Linux]]  
-* [[Fedora|Compiling-on-Fedora]]  
-* [[FreeBSD|Compiling-on-FreeBSD]]  
-* [[Gentoo|Compiling-on-Gentoo]]  
-* [[Mac OS X|Compiling-on-Mac-OS-X]]  
-* [[Ubuntu|Compiling-on-Ubuntu]]  
-* [[Windows|Compiling-on-Windows]]  
+**[[Compiling]]**: Compile the source code into an executable file to run the server
+* [[Arch Linux|Compiling-on-Arch-Linux]]
+* [[CentOS|Compiling-on-CentOS]]
+* [[Debian GNU/Linux|Compiling-on-Debian GNU-Linux]]
+* [[Fedora|Compiling-on-Fedora]]
+* [[FreeBSD|Compiling-on-FreeBSD]]
+* [[Gentoo|Compiling-on-Gentoo]]
+* [[Mac OS X|Compiling-on-Mac-OS-X]]
+* [[Ubuntu|Compiling-on-Ubuntu]]
+* [[Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]]
+* [[Windows (with TFS SDK - until 2018-06-16 / 335e373)|Compiling-on-Windows]]
 
 **[Scripting](wiki/Script-Interface)**: The scripting interface in TFS is supported by the Lua language where you can customize the server with scripts.
 * [[actions|Interface:Actions]]  
