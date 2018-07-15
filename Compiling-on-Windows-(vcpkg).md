@@ -33,8 +33,8 @@ Choose one set of libraries, depending on the target platform.
 
 #### 5. Build
 
-**Open `vc14/theforgottenserver.vcxproj`**. This should launch Visual Studio, and you should be good to go.
+1. **Open `vc14/theforgottenserver.vcxproj`**. This should launch Visual Studio, and you should be good to go.
 
-To configure the build, navigate to Build -> Configuration Manager in the menu. A dialog should pop up where you can choose between Release or Debug build, and 32-bit (Win32) or 64-bit (x64) build.
+1. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 
-To start compiling **press F7**.
+1. To start compiling **press F7**.
