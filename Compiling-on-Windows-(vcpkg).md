@@ -1,6 +1,6 @@
 #### 1. Download/install the required software
 
-To compile The Forgotten Server on Windows, you will need to download and install:
+To compile on Windows, you will need to download and install:
 * [Git](https://git-scm.com/download/win)
 * [Visual Studio 2017 Community](https://www.visualstudio.com/vs/) (compiler)
 * [vcpkg](https://github.com/Microsoft/vcpkg) (package manager)
@@ -33,8 +33,8 @@ Choose one set of libraries, depending on the target platform.
 
 #### 5. Build
 
-Find the directory vc14 in the copy of The Forgotten Server that you downloaded, and **open `theforgottenserver.sln`**. This should launch Visual Studio, and you should be good to go.
+**Open `vc14/theforgottenserver.vcxproj`**. This should launch Visual Studio, and you should be good to go.
 
 To configure the build, navigate to Build -> Configuration Manager in the menu. A dialog should pop up where you can choose between Release or Debug build, and 32-bit (Win32) or 64-bit (x64) build.
 
-To start compiling, open the Build menu again and **click on Build Solution**.
+To start compiling **press F7**.
