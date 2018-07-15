@@ -21,7 +21,7 @@ cd vcpkg
 
 #### 4. Install libraries
 
-Choose one set of libraries, depending on the target platform.
+Choose one set of libraries, depending on the target platform and execute the following in _Git Bash_ or _Powershell_:
 
 * For 64-bit (x64) build:
 
@@ -33,7 +33,7 @@ Choose one set of libraries, depending on the target platform.
 
 #### 5. Build
 
-1. **Open `vc14/theforgottenserver.vcxproj`**. This should launch Visual Studio, and you should be good to go.
+1. **Open `vc14/theforgottenserver.vcxproj`**. This should launch Visual Studio.
 
 1. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 
