@@ -274,7 +274,8 @@ player:say(Game.getReturnMessage(RETURNVALUE_YOUARENOTTHEOWNER), TALKTYPE_SAY)
 > **Example:** 
 ```Lua
 -- This finds all players in a 5x5 area around (100, 100, 7)
-local spectators = Game.getSpectators(Position(100, 100, 7), false, true, 5, 5, 5, 5)
+-- (98-102, 98-102, 7)
+local spectators = Game.getSpectators(Position(100, 100, 7), false, true, 2, 2, 2, 2)
 for i = 1, #spectators do
 	local spectator = spectators[i]
 	spectator:say(spectator:getName(), TALKTYPE_SAY)
