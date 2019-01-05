@@ -268,13 +268,13 @@ player:say(Game.getReturnMessage(RETURNVALUE_YOUARENOTTHEOWNER), TALKTYPE_SAY)
 <a name="Game.getSpectators"/>
 
 ##### Game.getSpectators(position[, multifloor = false[, onlyPlayer = false[, minRangeX = 0[, maxRangeX = 0[, minRangeY = 0[, maxRangeY = 0]]]]]])
-> **Description:** Get all creatures in the area.  
-> **Parameters:** <ul><li>_position_ - _Center position_</li><li>_multifloor_ - _Search multiple floors? (optional, default: false)_</li><li>_onlyPlayer_ - _Find only players? (optional, default: false)_</li><li>_minRangeX_ - _Minimum range on the x axis (optional, default: 0)_</li><li>_maxRangeX_ - _Maximum range on the x axis (optional, default: 0)_</li><li>_minRangeY_ - _Minimum range on the y axis (optional, default: 0)_</li><li>_maxRangeY_ - _Maximum range on the y axis (optional, default: 0)_</li></ul>
+> **Description:** Get all creatures in the area around center position.  
+> **Parameters:** <ul><li>_position_ - _Center position_</li><li>_multifloor_ - _Search multiple floors? (optional, default: false)_</li><li>_onlyPlayer_ - _Find only players? (optional, default: false)_</li><li>_minRangeX_ - _Maximum range to the west in x axis (optional, default: 0)_</li><li>_maxRangeX_ - _Maximum range to the east in x axis (optional, default: 0)_</li><li>_minRangeY_ - _Maximum range to the north on the y axis (optional, default: 0)_</li><li>_maxRangeY_ - _Maximum range to the south on the y axis (optional, default: 0)_</li></ul>
 > **Returns:** A table containing creatures found (userdata).  
 > **Example:** 
 ```Lua
 -- This finds all players in a 5x5 area around (100, 100, 7)
-local spectators = Game.getSpectators(Position(100, 100, 7), false, true, 0, 2, 0, 2)
+local spectators = Game.getSpectators(Position(100, 100, 7), false, true, 5, 5, 5, 5)
 for i = 1, #spectators do
 	local spectator = spectators[i]
 	spectator:say(spectator:getName(), TALKTYPE_SAY)
