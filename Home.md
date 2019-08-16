@@ -22,6 +22,7 @@
 * [[raids|Interface:Raids]]  
 * [[talk actions|Interface:Talkactions]]  
 * [[weapons|Interface:Weapons]]  
+The scripting system is also supercharged with our [[Revscriptsys|Revscriptsys]] system. Which is like a mod file where you can use the above interfaces without registering the files through XML. You can also bundle multiple interfaces together into one file. 
 
 **Changelogs**: 
 * [[1.3|Changelog-1.3]]  
