@@ -126,7 +126,7 @@ action:allowFarUse(false)
 <a name="actionblockwalls"/>
 
 ##### Action():blockWalls(bool)  
-> **Description:** <ul><li>This is used to check if an action can be performed even if there is a wall between the Player and the action.</li><li>default = false</li></ul>  
+> **Description:** <ul><li>This is used to check if an action can be performed even if there is a wall between the Player and the action.</li><li>default = true</li></ul>  
 > **Parameters:** <ul><li>boolean value true/false</li></ul>  
 > **Returns:** N/A  
 > **Example:**  
@@ -145,7 +145,7 @@ action:blockWalls(false)
 <a name="actioncheckfloor"/>
 
 ##### Action():checkFloor(bool)  
-> **Description:** <ul><li>This is used to check if an action can be performed even if it's executed on different floor than the Player itself.</li><li>default = false</li></ul>  
+> **Description:** <ul><li>This is used to check if an action can be performed even if it's executed on different floor than the Player itself.</li><li>default = true</li></ul>  
 > **Parameters:** <ul><li>boolean value true/false</li></ul>  
 > **Returns:** N/A  
 > **Example:**  
@@ -163,7 +163,7 @@ action:checkFloor(false)
 
 <a name="creatureevent"/>
 
-##### CreatureEvent()
+##### CreatureEvent("name")
 > **Interface:** <ul><li>[onLogin(player)](#creatureevent)</li><li>[onLogout(player)](#creatureeventonLogout)</li><li>[onThink()](#creatureeventonthink)</li><li>[onPrepareDeath(...)](#creatureeventonpreparedeath)</li><li>[onDeath(...)](#creatureeventondeath)</li><li>[onKill(...)](#creatureeventonkill)</li><li>[onAdvance(...)](#creatureeventonadvance)</li><li>[onModalWindow(...)](#creatureeventonmodalwindow)</li><li>[onTextEdit(...)](#creatureeventontextedit)</li><li>[onHealthChange(...)](#creatureeventonhealthchange)</li><li>[onManaChange(...)](#creatureeventonmanachange)</li><li>[onExtendedOpCode()](#creatureeventonextendedopcode)</li></ul> 
 > **Sub Functions:** <ul><li>none</li></ul>   
 > **Example:** 
@@ -395,6 +395,109 @@ function creatureevent.onExtendedOpCode(...)
 end
 
 creatureevent:register()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
+
+***
+
+***
+
+<a name="globalevent"/>
+
+##### GlobalEvent("name")
+> **Interface:** <ul><li>[onThink(...)](#globalevent)</li><li>[onTime(...)](#globaleventontime)</li><li>[onStartup()](#globaleventonstartup)</li><li>[onShutdown(...)](#globaleventonshutdown)</li><li>[onRecord(...)](#globaleventonrecord)</li></ul> 
+> **Sub Functions:** <ul><li>[time(time)](#globaleventontime)</li><li>[interval(ms)](#globalevent)</li></ul>   
+> **Example:** 
+```Lua
+local globalevent = GlobalEvent("example")
+
+function globalevent.onThink(...)
+	return true
+end
+
+globalevent:interval(1000) -- will be executed every 1000ms
+globalevent:register()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
+
+***
+
+***
+
+<a name="globaleventontime"/>
+
+##### GlobalEvent().onTime(...)
+> **Interface:** <ul><li>onTime(...)</li></ul>   
+> **Example:** 
+```Lua
+local globalevent = GlobalEvent("example")
+
+function globalevent.onTime(...)
+	return true
+end
+
+globalevent:time("08:00") -- will be executed each day on 8am
+globalevent:register()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
+
+***
+
+***
+
+<a name="globaleventonstartup"/>
+
+##### GlobalEvent().onStartup(...)
+> **Interface:** <ul><li>onStartup(...)</li></ul>   
+> **Example:** 
+```Lua
+local globalevent = GlobalEvent("example")
+
+function globalevent.onStartup(...)
+	return true
+end
+
+globalevent:register()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
+
+***
+
+***
+
+<a name="globaleventonshutdown"/>
+
+##### GlobalEvent().onShutdown(...)
+> **Interface:** <ul><li>onShutdown(...)</li></ul>   
+> **Example:** 
+```Lua
+local globalevent = GlobalEvent("example")
+
+function globalevent.onShutdown(...)
+	return true
+end
+
+globalevent:register()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
+
+***
+
+***
+
+<a name="globaleventonrecord"/>
+
+##### GlobalEvent().onRecord(...)
+> **Interface:** <ul><li>onRecord(...)</li></ul>   
+> **Example:** 
+```Lua
+local globalevent = GlobalEvent("example")
+
+function globalevent.onRecord(...)
+	return true
+end
+
+globalevent:register()
 ```
 > [[To the top]](#wiki-wrapper) **Added in version:** 1.3
 
