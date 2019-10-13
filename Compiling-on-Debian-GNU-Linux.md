@@ -1,4 +1,4 @@
-The Forgotten Server requires at least gcc 4.8, which is available in Debian 8 (jessie).  
+The Forgotten Server requires at least gcc 5.0, which is available in Debian 9.  
 
 #### 1. Install the required software
 
@@ -6,9 +6,9 @@ The following command will install Git, CMake, a compiler and the libraries used
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	# apt-get install git cmake build-essential liblua5.2-dev libgmp3-dev libmysqlclient-dev libboost-system-dev libboost-iostreams-dev libpugixml-dev libcrypto++-dev
+	# apt-get install git cmake build-essential liblua5.2-dev libgmp3-dev libmariadbclient-dev libboost-filesystem-dev libboost-system-dev libboost-iostreams-dev libpugixml-dev libcrypto++-dev
 
-Replace `libmysqlclient-dev` with `libmariadbclient-dev` on Debian 9 and above.
+Replace `libmariadbclient-dev` with `libmysqlclient-dev` on Debian 8 and below.
 
 #### 2. Download the source code
 
