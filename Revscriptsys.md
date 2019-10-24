@@ -38,13 +38,20 @@ testAction:register() -- this is our footer, it has to be the last function exec
 
 #### Action()
 > **Interfaces:** <ul><li>onUse</li></ul>
-> **Methods:** <ul><li>[id(ids)](#actionid)</li><li>[aid(aids)](#actionaid)</li><li>[uid(uids)](#actionuid)</li><li>[allowFarUse(bool)](#actionallowfaruse)</li><li>[blockWalls(bool)](#actionblockwalls)</li><li>[checkFloor(bool)](#actioncheckfloor)</li></ul>
+> **Methods:** <ul><li>[id(ids)](#actionid)</li><li>[aid(ids)](#actionaid)</li><li>[uid(ids)](#actionuid)</li><li>[allowFarUse(bool)](#actionallowfaruse)</li><li>[blockWalls(bool)](#actionblockwalls)</li><li>[checkFloor(bool)](#actioncheckfloor)</li></ul>
+
 > **Example:**
 ```lua
 local action = Action()
 
 function action.onUse(player, item, fromPosition, target, toPosition, isHotkey)
-	return true
+	if target.itemid == 2739 then
+		target:transform(2737)
+		target:decay()
+		Game.createItem(2694, 1, toPosition)
+		return true
+	end
+	return destroyItem(player, target, toPosition)
 end
 
 action:id(2550)
@@ -60,16 +67,19 @@ action:register()
 
 <a name="actionid"/>
 
-##### Action:id(id)
+##### Action:id(ids)
 > **Description:** <ul><li>Registers the Action by chosen itemid(s)</li></ul>
 > **Parameters:** <ul><li>id(s)</li></ul>
 > **Returns:** N/A
+
 > **Example:**
 ```lua
 local action = Action()
 
 action:id(1000) -- only registering one itemid
 action:id(1000,1001,1002,...) -- registering several itemids
+
+action:register()
 ```
 > **Added in version:** 1.3
 >
@@ -81,16 +91,19 @@ action:id(1000,1001,1002,...) -- registering several itemids
 
 <a name="actionaid"/>
 
-##### Action:aid(aid)
+##### Action:aid(ids)
 > **Description:** <ul><li>Registers the Action by chosen actionid(s)</li></ul>
 > **Parameters:** <ul><li>aid(s)</li></ul>
 > **Returns:** N/A
+
 > **Example:**
 ```lua
 local action = Action()
 
 action:aid(1000) -- only registering one actionid
 action:aid(1000,1001,1002,...) -- registering several actionids
+
+action:register()
 ```
 > **Added in version:** 1.3
 >
@@ -102,16 +115,19 @@ action:aid(1000,1001,1002,...) -- registering several actionids
 
 <a name="actionuid"/>
 
-##### Action:uid(uid)
+##### Action:uid(ids)
 > **Description:** <ul><li>Registers the Action by chosen uniqueid(s)</li></ul>
 > **Parameters:** <ul><li>uid(s)</li></ul>
 > **Returns:** N/A
+
 > **Example:**
 ```lua
 local action = Action()
 
 action:uid(1000) -- only registering one uniqueid
 action:uid(1000,1001,1002,...) -- registering several uniqueids
+
+action:register()
 ```
 > **Added in version:** 1.3
 >
@@ -127,11 +143,14 @@ action:uid(1000,1001,1002,...) -- registering several uniqueids
 > **Description:** <ul><li>Determines whether the item can be used on a target from a distance or not.</li><li>default: false</li></ul>
 > **Parameters:** <ul><li>boolean value (true or false)</li></ul>
 > **Returns:** N/A
+
 > **Example:**
 ```lua
 local action = Action()
 
 action:allowFarUse(true)
+
+action:register()
 ```
 > **Added in version:** 1.3
 >
@@ -147,11 +166,14 @@ action:allowFarUse(true)
 > **Description:** <ul><li>Determines whether the item can be used on a target even if there is a wall between the Player and the target.</li><li>default: true</li></ul>
 > **Parameters:** <ul><li>boolean value (true or false)</li></ul>
 > **Returns:** N/A
+
 > **Example:**
 ```lua
 local action = Action()
 
 action:blockWalls(false)
+
+action:register()
 ```
 > **Added in version:** 1.3
 >
@@ -167,11 +189,14 @@ action:blockWalls(false)
 > **Description:** <ul><li>Determines whether the item must be used on a target which is on the same floor level as the Player's.</li><li>default: true</li></ul>
 > **Parameters:** <ul><li>boolean value true/false</li></ul>
 > **Returns:** N/A
+
 > **Example:**
 ```lua
 local action = Action()
 
 action:checkFloor(false)
+
+action:register()
 ```
 > **Added in version:** 1.3
 >
@@ -186,11 +211,13 @@ action:checkFloor(false)
 #### CreatureEvent("name")
 > **Interfaces:** <ul><li>[onLogin(player)](#creatureevent)</li><li>[onLogout(player)](#creatureeventonLogout)</li><li>[onThink(creature, interval)](#creatureeventonthink)</li><li>[onPrepareDeath(creature, killer)](#creatureeventonpreparedeath)</li><li>[onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)](#creatureeventondeath)</li><li>[onKill(creature, target)](#creatureeventonkill)</li><li>[onAdvance(player, skill, oldLevel, newLevel)](#creatureeventonadvance)</li><li>[onModalWindow(player, modalWindowId, buttonId, choiceId)](#creatureeventonmodalwindow)</li><li>[onTextEdit(player, item, text)](#creatureeventontextedit)</li><li>[onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)](#creatureeventonhealthchange)</li><li>[onManaChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)](#creatureeventonmanachange)</li><li>[onExtendedOpCode(player, opcode, buffer)](#creatureeventonextendedopcode)</li></ul>
 > **Methods:** <ul><li>none</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
 
 function creatureevent.onLogin(player)
+	player:sendTextMessage(MESSAGE_STATUS_DEFAULT, "Welcome!")
 	return true
 end
 
@@ -208,11 +235,13 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onLogout(player)
 > **Interface:** <ul><li>onLogout(player)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
 
 function creatureevent.onLogout(player)
+	player:getPosition():sendMagicEffect(CONST_ME_POFF)
 	return true
 end
 
@@ -230,6 +259,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onThink(creature, interval)
 > **Interface:** <ul><li>onThink(creature, interval)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -252,6 +282,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onPrepareDeath(creature, killer)
 > **Interface:** <ul><li>onPrepareDeath(creature, killer)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -274,6 +305,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)
 > **Interface:** <ul><li>onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -296,6 +328,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onKill(creature, target)
 > **Interface:** <ul><li>onKill(creature, target)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -318,6 +351,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onAdvance(player, skill, oldLevel, newLevel)
 > **Interface:** <ul><li>onAdvance(player, skill, oldLevel, newLevel)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -339,6 +373,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onModalWindow(player, modalWindowId, buttonId, choiceId)
 > **Interface:** <ul><li>onModalWindow(player, modalWindowId, buttonId, choiceId)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -361,6 +396,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onTextEdit(player, item, text)
 > **Interface:** <ul><li>onTextEdit(player, item, text)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -383,6 +419,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)
 > **Interface:** <ul><li>onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -405,6 +442,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onManaChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)
 > **Interface:** <ul><li>onManaChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -427,6 +465,7 @@ creatureevent:register()
 
 ##### CreatureEvent("name").onExtendedOpCode(player, opcode, buffer)
 > **Interface:** <ul><li>onExtendedOpCode(player, opcode, buffer)</li></ul>
+
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
@@ -450,6 +489,7 @@ creatureevent:register()
 #### GlobalEvent("name")
 > **Interfaces:** <ul><li>[onThink(interval)](#globalevent)</li><li>[onTime(interval)](#globaleventontime)</li><li>[onStartup()](#globaleventonstartup)</li><li>[onShutdown()](#globaleventonshutdown)</li><li>[onRecord(current, old)](#globaleventonrecord)</li></ul>
 > **Methods:** <ul><li>[time(time)](#globaleventontime)</li><li>[interval(ms)](#globalevent)</li></ul>
+
 > **Example:**
 ```lua
 local globalevent = GlobalEvent("example")
@@ -473,11 +513,13 @@ globalevent:register()
 
 ##### GlobalEvent("name").onTime(interval)
 > **Interface:** <ul><li>onTime(interval)</li></ul>
+
 > **Example:**
 ```lua
 local globalevent = GlobalEvent("example")
 
 function globalevent.onTime(interval)
+	broadcastMessage("Good morning!", MESSAGE_STATUS_DEFAULT)
 	return true
 end
 
@@ -496,11 +538,13 @@ globalevent:register()
 
 ##### GlobalEvent("name").onStartup()
 > **Interface:** <ul><li>onStartup()</li></ul>
+
 > **Example:**
 ```lua
 local globalevent = GlobalEvent("example")
 
 function globalevent.onStartup()
+	broadcastMessage("Server started!", MESSAGE_STATUS_DEFAULT)
 	return true
 end
 
@@ -518,11 +562,13 @@ globalevent:register()
 
 ##### GlobalEvent("name").onShutdown()
 > **Interface:** <ul><li>onShutdown()</li></ul>
+
 > **Example:**
 ```lua
 local globalevent = GlobalEvent("example")
 
 function globalevent.onShutdown()
+	broadcastMessage("Shutting down, see you soon!", MESSAGE_STATUS_DEFAULT)
 	return true
 end
 
@@ -540,6 +586,7 @@ globalevent:register()
 
 ##### GlobalEvent("name").onRecord(current, old)
 > **Interface:** <ul><li>onRecord(current, old)</li></ul>
+
 > **Example:**
 ```lua
 local globalevent = GlobalEvent("example")
@@ -558,65 +605,65 @@ globalevent:register()
 
 ***
 
-<a name="MonsterType"/>
+<a name="monstertype"/>
 
 #### MonsterType("name")
 > **Description:** <ul><li>We have created a table masking system, in order to make MonsterTypes easier to maintain/create [example](#monstertypetablemaskingexample)</li></ul>
 > **Interfaces:** <ul><li>[onThink(...)](#monstertypeonthink)</li><li>[onAppear(...)](#monstertypeonappear)</li><li>[onDisappear()](#monstertypeondisappear)</li><li>[onMove(...)](#monstertypeonmove)</li><li>[onSay(...)](#monstertypeonsay)</li></ul>
 > **Methods:** <ul>
 	Create a new MonsterType:
-	<li>[Game.createMonsterType(name)](#monstertypeluafunctionexample)</li>
+	<li>[Game.createMonsterType(name)](#monstertypetablemaskingexample)</li>
 	Boolean functions:
-	<li>[isAttackable(bool)](#monstertypeluafunctionexample)</li>
-	<li>[isConvinceable(bool)](#monstertypeluafunctionexample)</li>
-	<li>[isSummonable(bool)](#monstertypeluafunctionexample)</li>
-	<li>[isIllusionable(bool)](#monstertypeluafunctionexample)</li>
-	<li>[isHostile(bool)](#monstertypeluafunctionexample)</li>
-	<li>[isPushable(bool)](#monstertypeluafunctionexample)</li>
-	<li>[isHealthHidden(bool)](#monstertypeluafunctionexample)</li>
-	<li>[canPushItems(bool)](#monstertypeluafunctionexample)</li>
-	<li>[canPushCreatures(bool)](#monstertypeluafunctionexample)</li>
-	<li>[canPushCreatures(bool)](#monstertypeluafunctionexample)</li>
+	<li>[isAttackable(bool)](#monstertypetablemaskingexample)</li>
+	<li>[isConvinceable(bool)](#monstertypetablemaskingexample)</li>
+	<li>[isSummonable(bool)](#monstertypetablemaskingexample)</li>
+	<li>[isIllusionable(bool)](#monstertypetablemaskingexample)</li>
+	<li>[isHostile(bool)](#monstertypetablemaskingexample)</li>
+	<li>[isPushable(bool)](#monstertypetablemaskingexample)</li>
+	<li>[isHealthHidden(bool)](#monstertypetablemaskingexample)</li>
+	<li>[canPushItems(bool)](#monstertypetablemaskingexample)</li>
+	<li>[canPushCreatures(bool)](#monstertypetablemaskingexample)</li>
+	<li>[canPushCreatures(bool)](#monstertypetablemaskingexample)</li>
 	Integer Functions:
-	<li>[health(health)](#monstertypeluafunctionexample)</li>
-	<li>[maxHealth(maxHealth)](#monstertypeluafunctionexample)</li>
-	<li>[experience(exp)](#monstertypeluafunctionexample)</li>
-	<li>[addElement(type, percent)](#monstertypeluafunctionexample)</li>
-	<li>[maxSummons(ammount)](#monstertypeluafunctionexample)</li>
-	<li>[armor(armor)](#monstertypeluafunctionexample)</li>
-	<li>[defense(defense)](#monstertypeluafunctionexample)</li>
-	<li>[corpseId(id)](#monstertypeluafunctionexample)</li>
-	<li>[manaCost(mana)](#monstertypeluafunctionexample)</li>
-	<li>[baseSpeed(speed)](#monstertypeluafunctionexample)</li>
-	<li>[light(color, level)](#monstertypeluafunctionexample)</li>
-	<li>[staticAttackChance(chance)](#monstertypeluafunctionexample)</li>
-	<li>[targetDistance(distance)](#monstertypeluafunctionexample)</li>
-	<li>[yellChance(chance)](#monstertypeluafunctionexample)</li>
-	<li>[yellSpeedTicks(ticks)](#monstertypeluafunctionexample)</li>
-	<li>[changeTargetChance(chance)](#monstertypeluafunctionexample)</li>
-	<li>[changeTargetSpeed(interval)](#monstertypeluafunctionexample)</li>
+	<li>[health(health)](#monstertypetablemaskingexample)</li>
+	<li>[maxHealth(maxHealth)](#monstertypetablemaskingexample)</li>
+	<li>[experience(exp)](#monstertypetablemaskingexample)</li>
+	<li>[addElement(type, percent)](#monstertypetablemaskingexample)</li>
+	<li>[maxSummons(ammount)](#monstertypetablemaskingexample)</li>
+	<li>[armor(armor)](#monstertypetablemaskingexample)</li>
+	<li>[defense(defense)](#monstertypetablemaskingexample)</li>
+	<li>[corpseId(id)](#monstertypetablemaskingexample)</li>
+	<li>[manaCost(mana)](#monstertypetablemaskingexample)</li>
+	<li>[baseSpeed(speed)](#monstertypetablemaskingexample)</li>
+	<li>[light(color, level)](#monstertypetablemaskingexample)</li>
+	<li>[staticAttackChance(chance)](#monstertypetablemaskingexample)</li>
+	<li>[targetDistance(distance)](#monstertypetablemaskingexample)</li>
+	<li>[yellChance(chance)](#monstertypetablemaskingexample)</li>
+	<li>[yellSpeedTicks(ticks)](#monstertypetablemaskingexample)</li>
+	<li>[changeTargetChance(chance)](#monstertypetablemaskingexample)</li>
+	<li>[changeTargetSpeed(interval)](#monstertypetablemaskingexample)</li>
 	String Functions:
-	<li>[name(name)](#monstertypeluafunctionexample)</li>
-	<li>[nameDescription(description)](#monstertypeluafunctionexample)</li>
-	<li>[combatImmunity(immunity)](#monstertypeluafunctionexample)</li>
-	<li>[conditionImmunity(immunity)](#monstertypeluafunctionexample)</li>
-	<li>[addVoice(sentence, interval, chance, yell)](#monstertypeluafunctionexample)</li>
-	<li>[registerEvent(name)](#monstertypeluafunctionexample)</li>
-	<li>[addSummonname, interval, chance)](#monstertypeluafunctionexample)</li>
-	<li>[race(race)](#monstertypeluafunctionexample)</li>
+	<li>[name(name)](#monstertypetablemaskingexample)</li>
+	<li>[nameDescription(description)](#monstertypetablemaskingexample)</li>
+	<li>[combatImmunity(immunity)](#monstertypetablemaskingexample)</li>
+	<li>[conditionImmunity(immunity)](#monstertypetablemaskingexample)</li>
+	<li>[addVoice(sentence, interval, chance, yell)](#monstertypetablemaskingexample)</li>
+	<li>[registerEvent(name)](#monstertypetablemaskingexample)</li>
+	<li>[addSummonname, interval, chance)](#monstertypetablemaskingexample)</li>
+	<li>[race(race)](#monstertypetablemaskingexample)</li>
 	Get Functions:
-	<li>[getAttackList()](#monstertypeluafunctionexample)</li>
-	<li>[getDefenseList()](#monstertypeluafunctionexample)</li>
-	<li>[getElementList()](#monstertypeluafunctionexample)</li>
-	<li>[getVoices()](#monstertypeluafunctionexample)</li>
-	<li>[getLoot()](#monstertypeluafunctionexample)</li>
-	<li>[getCreatureEvents()](#monstertypeluafunctionexample)</li>
-	<li>[getSummonList()](#monstertypeluafunctionexample)</li>
+	<li>[getAttackList()](#monstertypetablemaskingexample)</li>
+	<li>[getDefenseList()](#monstertypetablemaskingexample)</li>
+	<li>[getElementList()](#monstertypetablemaskingexample)</li>
+	<li>[getVoices()](#monstertypetablemaskingexample)</li>
+	<li>[getLoot()](#monstertypetablemaskingexample)</li>
+	<li>[getCreatureEvents()](#monstertypetablemaskingexample)</li>
+	<li>[getSummonList()](#monstertypetablemaskingexample)</li>
 	Userdata Functions:
-	<li>[addAttack(monsterspell)](#monstertypeluafunctionexample)</li>
-	<li>[addDefense(monsterspell)](#monstertypeluafunctionexample)</li>
-	<li>[addLoot(loot)](#monstertypeluafunctionexample)</li>
-	<li>[outfit(outfit)](#monstertypeluafunctionexample)</li>
+	<li>[addAttack(monsterspell)](#monstertypetablemaskingexample)</li>
+	<li>[addDefense(monsterspell)](#monstertypetablemaskingexample)</li>
+	<li>[addLoot(loot)](#monstertypetablemaskingexample)</li>
+	<li>[outfit(outfit)](#monstertypetablemaskingexample)</li>
 	</ul>
 > **Added in version:** 1.3
 >
@@ -749,5 +796,676 @@ mType:register(monster)
 > **Added in version:** 1.3
 >
 > [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveevent"/>
+
+#### MoveEvent()
+> **Interfaces:** <ul><li>[onEquip(player, item, slot, isCheck)](#moveeventonEquip)</li><li>[onDeEquip(player, item, slot, isCheck)](#moveeventonDeEquip)</li><li>[onStepIn(creature, item, pos, fromPosition)](#moveeventonStepIn)</li><li>[onStepOut(creature, item, pos, fromPosition)](#moveeventonStepOut)</li><li>[onAddItem(moveitem, tileitem, pos)](#moveeventonAddItem)</li><li>[onRemoveItem(moveitem, tileitem, pos)](#moveeventonRemoveItem)</li></ul>
+> **Methods:** <ul><li>[level(lvl)](#moveeventlevel)</li><li>[magiclevel(lvl)](#moveeventmagiclevel)</li><li>[slot(slot)](#moveeventslot)</li><li>[id(ids)](#moveeventid)</li><li>[aid(ids)](#moveeventaid)</li><li>[uid(ids)](#moveeventuid)</li><li>[position(positions)](#moveeventposition)</li><li>[premium(bool)](#moveeventpremium)</li><li>[vocation(vocName[, showInDescription = false, lastVoc = false])](#moveeventvocation)</li></ul>
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onEquip(player, item, slot, isCheck)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventonEquip"/>
+
+##### MoveEvent().onEquip(player, item, slot, isCheck)
+> **Interface:** <ul><li>onEquip(player, item, slot, isCheck)</li></ul>
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onEquip(player, item, slot, isCheck)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventonDeEquip"/>
+
+##### MoveEvent().onDeEquip(player, item, slot, isCheck)
+> **Interface:** <ul><li>onDeEquip(player, item, slot, isCheck)</li></ul>
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onDeEquip(player, item, slot, isCheck)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventonStepIn"/>
+
+##### MoveEvent().onStepIn(creature, item, pos, fromPosition)
+> **Interface:** <ul><li>onStepIn(creature, item, pos, fromPosition)></ul>
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onStepIn(creature, item, pos, fromPosition)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventonStepOut"/>
+
+##### MoveEvent().onStepOut(creature, item, pos, fromPosition)
+> **Interface:** <ul><li>onStepOut(creature, item, pos, fromPosition)></ul>
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onStepOut(creature, item, pos, fromPosition)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventonAddItem"/>
+
+##### MoveEvent().onAddItem(moveitem, tileitem, pos)
+> **Interface:** <ul><li>onAddItem(moveitem, tileitem, pos)></ul>
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onAddItem(moveitem, tileitem, pos)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventonRemoveItem"/>
+
+##### MoveEvent().onRemoveItem(moveitem, tileitem, pos)
+> **Interface:** <ul><li>onAddItem(moveitem, tileitem, pos)></ul> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+function moveevent.onRemoveItem(moveitem, tileitem, pos)
+	return true
+end
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventlevel"/>
+
+##### MoveEvent:level(lvl)
+> **Description:** <ul><li>Registers the MoveEvent by chosen level</li></ul>
+> **Parameters:** <ul><li>id(s)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:level(50)
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+<a name="moveeventmagiclevel"/>
+
+##### MoveEvent:magiclevel(lvl)
+> **Description:** <ul><li>Registers the MoveEvent by chosen magic level</li></ul>
+> **Parameters:** <ul><li>id(s)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:magiclevel(25)
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+<a name="moveeventid"/>
+
+##### MoveEvent:id(ids)
+> **Description:** <ul><li>Registers the MoveEvent by chosen itemid(s)</li></ul>
+> **Parameters:** <ul><li>id(s)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:id(1000) -- only registering one itemid
+moveevent:id(1000,1001,1002,...) -- registering several itemids
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventaid"/>
+
+##### MoveEvent:aid(ids)
+> **Description:** <ul><li>Registers the MoveEvent by chosen actionid(s)</li></ul>
+> **Parameters:** <ul><li>aid(s)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:aid(1000) -- only registering one actionid
+moveevent:aid(1000,1001,1002,...) -- registering several actionids
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventuid"/>
+
+##### MoveEvent:uid(ids)
+> **Description:** <ul><li>Registers the MoveEvent by chosen uniqueid(s)</li></ul>
+> **Parameters:** <ul><li>uid(s)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:uid(1000) -- only registering one uniqueid
+moveevent:uid(1000,1001,1002,...) -- registering several uniqueids
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventposition"/>
+
+##### MoveEvent:position(positions)
+> **Description:** <ul><li>Registers the MoveEvent by chosen position(s)</li></ul>
+> **Parameters:** <ul><li>position(s)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:position({x = 0, y = 0, z = 0}) -- only registering one position
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventpremium"/>
+
+##### MoveEvent:premium(bool)
+> **Description:** <ul><li>Determines whether the MoveEvent will be triggered by premium players or not</li><li>default: false</li></ul>
+> **Parameters:** <ul><li>boolean value (true or false)</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:premium(true)
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="moveeventvocation"/>
+
+##### MoveEvent:vocation(vocName[, showInDescription = false, lastVoc = false])
+> **Description:** <ul><li>Determines whether the MoveEvent will be triggered by a specific vocation. Optional parameters will determine if the vocation specified will be shown in the description and if it is the last vocation shown in description.<li></ul>
+> **Parameters:** <ul><li>vocName (string), showInDescription (boolean), lastVoc</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local moveevent = MoveEvent()
+
+moveevent:vocation("Sorcerer", true, true) -- 
+
+moveevent:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="spell"/>
+
+#### Spell(words, name or id)
+> **Interfaces:** <ul><li>[onCastSpell(creature, var, isHotkey)](#spelloncastspell)</li></ul>
+> **Methods:** <ul><li>[getManaCost(player)](#spellgetmanacost)</li><li>[getSoulCost()](#spellgetsoulcost)</li><li>[isPremium()](#spellispremium)</li><li>[isLearnable()](#spellislearnable)</li></ul>
+
+> **Example:**
+```lua
+local spell = Spell("Hell's Core")
+
+function spell.onCastSpell(creature, var, isHotkey)
+	return true
+end
+
+spell:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="spelloncastspell"/>
+
+##### Spell(words, name or id).onCastSpell(creature, var, isHotkey)
+> **Interface:** <ul><li>onCastSpell(creature, var, isHotkey)</li></ul> **Returns:** N/A
+
+> **Example:**
+```lua
+local spell = Spell("Hell's Core")
+
+function spell.onCastSpell(creature, var, isHotkey)
+	return true
+end
+
+spell:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="spellgetmanacost"/>
+
+##### Spell:getManaCost(player)
+> **Description:** <ul><li>Returns the mana that the player will spend when casting the spell</li></ul>
+> **Parameters:** <ul><li>player</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local spell = Spell("Hell's Core")
+
+function spell.onCastSpell(creature, var, isHotkey)
+	if spell:getManaCost(creature) >= 500 then
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You spent 500 mana or more while casting this spell!")
+	else
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You spent less than 500 mana right now.")
+	end
+	return true
+end
+
+spell:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="spellgetsoulcost"/>
+
+##### Spell:getSoulCost()
+> **Description:** <ul><li>Returns the soul that the player will spend when casting the spell</li></ul>
+> **Parameters:** <ul><li>none</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local spell = Spell("Hell's Core")
+
+function spell.onCastSpell(creature, var, isHotkey)
+	if spell:getSoulCost() >= 50 then
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You just lost half your soul (at least)!")
+	else
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You didn't spend too much soul when casting this spell.")
+	end
+	return true
+end
+
+spell:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="spellispremium"/>
+
+##### Spell:isPremium()
+> **Description:** <ul><li>Returns whether the player that cast the spell is premium or not</li></ul>
+> **Parameters:** <ul><li>none</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local spell = Spell("Hell's Core")
+
+function spell.onCastSpell(creature, var, isHotkey)
+	if spell:isPremium() then
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You are premium.")
+	else
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You are not premium.")
+	end
+	return true
+end
+
+spell:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="spellislearnable"/>
+
+##### Spell:isLearnable()
+> **Description:** <ul><li>Returns whether the player that cast the spell is able to learn the spell or not</li></ul>
+> **Parameters:** <ul><li>none</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local spell = Spell("Hell's Core")
+
+function spell.onCastSpell(creature, var, isHotkey)
+	if spell:isLearnable() then
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "You may learn this spell when you become more powerful!")
+	else
+		creature:sendTextMessage(MESSAGE_STATUS_DEFAULT, "This spell is not suitable for you...")
+	end
+	return true
+end
+
+spell:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="talkaction"/>
+
+#### TalkAction(words)
+> **Interfaces:** <ul><li>[onSay(callback)](#talkactiononsay)</li></ul>
+> **Methods:** <ul><li>[separator(sep)](#talkactionseparator)</li></ul>
+
+> **Example:**
+```lua
+local talkaction = TalkAction("!hello")
+
+function talkaction.onSay(player)
+	player:say("Hello!", TALKTYPE_YELL)
+	return true
+end
+
+talkaction:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="talkactiononsay"/>
+
+##### TalkAction(words).onSay(callback)
+> **Interface:** <ul><li>onSay(callback)</li></ul> **Returns:** N/A
+
+> **Example:**
+```lua
+local talkaction = TalkAction("!bye")
+
+function talkaction.onSay(player)
+	player:say("Bye...", TALKTYPE_WHISPER)
+	return true
+end
+
+talkaction:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="talkactionseparator"/>
+
+##### TalkAction:separator(sep)
+> **Description:** <ul><li>Determines talkaction separator</li></ul>
+> **Parameters:** <ul><li>sep</li></ul>
+> **Returns:** N/A
+
+> **Example:**
+```lua
+local talkaction = TalkAction("!bye")
+
+talkaction:separator("-")
+
+talkaction:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="weapon"/>
+
+#### Weapon(WEAPON_TYPE)
+> **Interfaces:** <ul><li>[onUseWeapon(player, var)](#weapononuseweapon)</li></ul>
+> **Methods:** <ul><li>[separator(sep)](#talkactionseparator)</li></ul>
+
+> **Example:**
+```lua
+local weapon = Weapon(WEAPON_AMMO)
+
+local area = createCombatArea({
+	{1, 1, 1},
+	{1, 3, 1},
+	{1, 1, 1}
+})
+
+local combat = Combat()
+combat:setParameter(COMBAT_PARAM_TYPE, COMBAT_PHYSICALDAMAGE)
+combat:setParameter(COMBAT_PARAM_EFFECT, CONST_ME_EXPLOSIONAREA)
+combat:setParameter(COMBAT_PARAM_DISTANCEEFFECT, CONST_ANI_BURSTARROW)
+combat:setParameter(COMBAT_PARAM_BLOCKARMOR, true)
+combat:setFormula(COMBAT_FORMULA_SKILL, 0, 0, 1, 0)
+combat:setArea(area)
+
+function weapon.onUseWeapon(player, variant)
+	if player:getSkull() == SKULL_BLACK then
+		return false
+	end
+
+	return combat:execute(player, variant)
+end
+
+weapon:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
+
+***
+
+<a name="weapononuseweapon"/>
+
+##### Weapon(WEAPON_TYPE).onUseWeapon(player, variant)
+> **Interface:** <ul><li>onUseWeapon(player, variant)</li></ul> **Returns:** N/A
+
+> **Example:**
+```lua
+local weapon = Weapon(WEAPON_AMMO)
+
+local area = createCombatArea({
+	{1, 1, 1},
+	{1, 3, 1},
+	{1, 1, 1}
+})
+
+local combat = Combat()
+combat:setParameter(COMBAT_PARAM_TYPE, COMBAT_PHYSICALDAMAGE)
+combat:setParameter(COMBAT_PARAM_EFFECT, CONST_ME_EXPLOSIONAREA)
+combat:setParameter(COMBAT_PARAM_DISTANCEEFFECT, CONST_ANI_BURSTARROW)
+combat:setParameter(COMBAT_PARAM_BLOCKARMOR, true)
+combat:setFormula(COMBAT_FORMULA_SKILL, 0, 0, 1, 0)
+combat:setArea(area)
+
+function weapon.onUseWeapon(player, variant)
+	if player:getSkull() == SKULL_BLACK then
+		return false
+	end
+
+	return combat:execute(player, variant)
+end
+
+weapon:register()
+```
+> **Added in version:** 1.3
+>
+> [[To the top]](#wiki-wrapper)
+
+***
 
 ***
