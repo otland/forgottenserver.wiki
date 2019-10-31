@@ -1,12 +1,13 @@
 The Forgotten Server can be compiled on a variety of operating systems. We currently provide build instructions for the following systems:
-* [[Compiling on Arch Linux]]
-* [[Compiling on Debian GNU/Linux]]
-* [[Compiling on Fedora]]
-* [[Compiling on FreeBSD]]
-* [[Compiling on Gentoo]]
-* [[Compiling on Mac OS X]]
-* [[Compiling on Ubuntu]]
-* [[Compiling on Windows]]
+* [[Arch Linux|Compiling on Arch Linux]]
+* [[Debian GNU/Linux|Compiling on Debian GNU/Linux]]
+* [[Fedora|Compiling on Fedora]]
+* [[FreeBSD|Compiling on FreeBSD]]
+* [[Gentoo|Compiling on Gentoo]]
+* [[macOS|Compiling on Mac OS X]]
+* [[Ubuntu|Compiling on Ubuntu]]
+* [[Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]]
+* [[Windows (with TFS SDK - until 2018-06-16 / 335e373)|Compiling-on-Windows]]
 
 No worries if your system is not listed above, chances are that it can be compiled on your system anyway, but you will have to download and install the required software and libraries on your own. If your system has a package manager, you could save a couple of hours by installing them from the package manager instead of manually downloading and compiling the packages from their respective websites.
 
