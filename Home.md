@@ -10,6 +10,7 @@
 * [[Ubuntu|Compiling-on-Ubuntu]]
 * [[Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]]
 * [[Windows (with TFS SDK - until 2018-06-16 / 335e373)|Compiling-on-Windows]]
+If your server crashes, you might want to [[compile debug binaries|Compiling-debug-binaries-in-cmake]] to retain symbols and figure out what happens behind a segmentation fault. 
 
 **[Scripting](wiki/Script-Interface)**: The scripting interface in TFS is supported by the Lua language where you can customize the server with scripts.
 * [[actions|Interface:Actions]]  
