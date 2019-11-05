@@ -1,6 +1,6 @@
 Compiling debug binaries for your server allows you to inspect the stacktrace with symbols when the server crashes, etc if a segmentation fault occurs. 
 
-When compiling with cmake in the other compiling tutorials, instead of:
+When compiling with cmake in the other [[compiling tutorials|Compiling]], instead of:
 
 	$ cmake ..
 
