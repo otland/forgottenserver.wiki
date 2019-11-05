@@ -16,3 +16,15 @@ Note that compiling with relwithdeboinfo comes at the risk of loosing debug info
 
 Run the server in `gdb`
 When it crashes, do `bt full` to reveal stacktrace. 
+
+Start gdb:
+`gdb`
+
+Load in the tfs binary into gdb (after  you have compiled it with symbols)
+`file tfs`
+
+Run the file through gdb:
+`run`
+
+When the server crashes, reveal the full stacktrace:
+`bt full`
