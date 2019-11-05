@@ -12,7 +12,7 @@ This does impact your server performance. If you wish to enable symbols debuggin
 
 	$ cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
 
-Note that compiling with relwithdeboinfo comes at the risk of loosing debug information. It is still much better than compiling without any build type (if you need to inspect a crash). 
+Note that compiling with RelWithDebInfo comes at the risk of loosing debug information. It is still much better than compiling without any build type (if you need to inspect a crash). 
 
 Run the server in `gdb`
 When it crashes, do `bt full` to reveal stacktrace. 
