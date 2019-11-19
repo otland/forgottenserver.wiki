@@ -8,7 +8,7 @@ Git will be used to download the source code, and CMake will be used to generate
 
 	# apt-get install git cmake build-essential liblua5.2-dev libgmp3-dev libmariadb-dev-compat libboost-filesystem-dev libboost-system-dev libboost-iostreams-dev libpugixml-dev libcrypto++-dev
 
-Replace `libmariadbclient-dev` with `libmysqlclient-dev` on Debian 8 and below.
+Replace `libmariadb-dev-compat` with `libmysqlclient-dev` on Debian 8 and below.
 
 #### 2. Download the source code
 
