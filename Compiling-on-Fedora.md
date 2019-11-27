@@ -4,7 +4,7 @@ The following command will install Git, CMake, a compiler and the libraries used
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	$ sudo dnf install git cmake gcc-c++ boost-devel gmp-devel community-mysql-devel lua-devel pugixml-devel
+	$ sudo dnf install git cmake gcc-c++ boost-devel gmp-devel community-mysql-devel lua-devel pugixml-devel cryptopp-devel
 
 #### 2. Download the source code
 
