@@ -10,7 +10,7 @@ By default it:
 
 ##### Preparation:
 
-1. Update your `configu.lua.dist` with these values, so that server properly connects to the database:
+1. Update your `configu.lua` with these values, so that server properly connects to the database:
 
 ```lua
 -- MySQL
@@ -58,4 +58,4 @@ docker-compose up -d --build
 This is why the server will restart a couple of times before it successfully establishes the connection.
 
 2. If you are using Docker Toolbox for Windows and it uses VirtualBox,
- then the server and database explorer address host name will be `192.168.99.100` insead of `localhost`.
+ then the server and database explorer address host name will be `192.168.99.100` instead of `localhost`.
