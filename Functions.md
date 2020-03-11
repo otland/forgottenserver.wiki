@@ -10,6 +10,7 @@
 [getGameState()](#Game.getGameState)  
 [getHouses()](#Game.getHouses)  
 [getMonsterCount()](#Game.getMonsterCount)  
+[getMonsterTypes()](#Game.getMonsterTypes)  
 [getNpcCount()](#Game.getNpcCount)  
 [getPlayerCount()](#Game.getPlayerCount)  
 [getPlayers()](#Game.getPlayers)  
@@ -198,6 +199,25 @@ end
 > **Example:** 
 ```Lua
 print(Game.getMonsterCount())
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
+
+***
+
+<a name="Game.getMonsterTypes"/>
+
+##### Game.getMonsterTypes()
+> **Description:** List all loaded monster types on the server.
+> **Parameters:** None  
+> **Returns:** List of monster types in the server.  
+> **Example:** 
+```Lua
+for name, monstertype in pairs(Game.getMonsterTypes()) do
+	print(" - Name: " .. name 
+		.. " - Health: " .. monstertype:getMaxHealth()
+		.. " - Armor: " .. monstertype:getArmor()
+	)
+end
 ```
 > [[To the top]](#wiki-wrapper) **Added in version:** 1.0
 
