@@ -207,7 +207,7 @@ print(Game.getMonsterCount())
 <a name="Game.getMonsterTypes"/>
 
 ##### Game.getMonsterTypes()
-> **Description:** List all loaded monster types on the server.
+> **Description:** List all loaded monster types on the server..  
 > **Parameters:** None  
 > **Returns:** List of monster types in the server.  
 > **Example:** 
