@@ -219,7 +219,7 @@ for name, monstertype in pairs(Game.getMonsterTypes()) do
 	)
 end
 ```
-> [[To the top]](#wiki-wrapper) **Added in version:** 1.0
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3
 
 ***
 
