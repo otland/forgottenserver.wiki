@@ -38,11 +38,11 @@ local spell = Spell("spell name")
 [isBlockingWalls](#isBlockingWalls)  
 
 #### only for RuneSpells:
-[runeId](#runeId)
-[charges](#charges)
-[allowFarUse](#allowFarUse)
-[blockWalls](#blockWalls)
-[checkFloor](#checkFloor)
+[runeId](#runeId)  
+[charges](#charges)  
+[allowFarUse](#allowFarUse)  
+[blockWalls](#blockWalls)  
+[checkFloor](#checkFloor)  
 
 
 ***
