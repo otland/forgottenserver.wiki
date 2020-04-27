@@ -5,7 +5,8 @@
     sudo sed -i 's/enabled=0/enabled=1/g' /etc/yum.repos.d/CentOS-Devel.repo
 
 #### Install this package to get pugixml-devel
-    sudo yum install epel-release yum install git cmake gcc-c++ boost-devel gmp-devel mariadb-devel make lua-devel pugixml-devel cryptopp-devel
+    sudo yum install epel-release
+    sudo yum install git cmake gcc-c++ boost-devel gmp-devel mariadb-devel make lua-devel pugixml-devel cryptopp-devel
 
 Follow steps 2, 3 & 4 below.
 
