@@ -1,14 +1,26 @@
 ## CentOS 8
 
 #### Enable PowerTools to install lua-devel
-    sudo sed -i 's/enabled=0/enabled=1/g' /etc/yum.repos.d/CentOS-PowerTools.repo
-    sudo sed -i 's/enabled=0/enabled=1/g' /etc/yum.repos.d/CentOS-Devel.repo
+    $ sudo sed -i 's/enabled=0/enabled=1/g' /etc/yum.repos.d/CentOS-PowerTools.repo
 
 #### Install this package to get pugixml-devel
-    sudo yum install epel-release
-    sudo yum install git cmake gcc-c++ boost-devel gmp-devel mariadb-devel make lua-devel pugixml-devel cryptopp-devel
+    $ sudo dnf install epel-release  # for pugixml-devel cryptopp-devel
+    $ sudo dnf install git cmake gcc-c++ boost-devel gmp-devel mariadb-devel make lua-devel pugixml-devel cryptopp-devel
 
-Follow steps 2, 3 & 4 below.
+#### 2. Download the source code
+
+    $ git clone https://github.com/otland/forgottenserver.git
+
+#### 3. Generate the build files
+
+    $ cd forgottenserver
+    $ mkdir build && cd build
+    $ cmake ..
+
+#### 4. Build
+
+    $ make
+
 
 ## CentOS 7
 
@@ -18,18 +30,19 @@ The following command will install Git, CMake, a compiler and the libraries used
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	$ sudo yum install git cmake gcc-c++ boost-devel gmp-devel mariadb-devel lua-devel pugixml-devel
+    $ sudo yum install epel-release  # for cmake3 pugixml-devel cryptopp-devel
+    $ sudo yum install git cmake3 gcc-c++ boost-devel gmp-devel mariadb-devel lua-devel pugixml-devel cryptopp-devel
 
 #### 2. Download the source code
 
-	$ git clone https://github.com/otland/forgottenserver.git
+    $ git clone https://github.com/otland/forgottenserver.git
 
 #### 3. Generate the build files
 
-	$ cd forgottenserver
-	$ mkdir build && cd build
-	$ cmake ..
+    $ cd forgottenserver
+    $ mkdir build && cd build
+    $ cmake3 ..
 
 #### 4. Build
 
-	$ make
+    $ make
