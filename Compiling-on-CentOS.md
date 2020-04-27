@@ -21,6 +21,9 @@
 
     $ make
 
+Note: If you're getting an error with text "had text segment at different address", try running the following command and repeat steps 3 & 4 again:
+  > sed -i "s/-Werror//g" ../CMakeLists.txt
+
 
 ## CentOS 7
 
