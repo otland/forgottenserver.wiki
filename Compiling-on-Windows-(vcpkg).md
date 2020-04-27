@@ -7,7 +7,15 @@ To compile on Windows, you will need to download and install:
 
 #### 2. Set up vcpkg
 
-Make sure to follow full installation of `vcpkg`, per [Official Quickstart](https://github.com/Microsoft/vcpkg#quick-start) execute the following in _Git Bash_ or _Powershell_:
+Make sure to follow full installation of vcpkg, per [Official Quickstart](https://github.com/Microsoft/vcpkg#quick-start) execute the following in _cmd_ or _Powershell_:
+
+To open Powershell navigate to your desired directory and choose `Open PowerShell window here` (shift + right click).
+
+If you prefer `cmd` (command prompt) click on your `Start` windows button or just use the windows key on your keyboard and search for `cmd` then navigate to your desired directory using `cd` e.g. you want to have your vcpkg folder on root of your C drive:
+```
+cd C:\
+```
+then you can safely proceed with configuring vcpkg
 ```
 git clone https://github.com/Microsoft/vcpkg
 cd vcpkg
