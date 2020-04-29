@@ -34,3 +34,4 @@
 * Updated potions script
 * Updated monsters
 * Moved illusion and summon creature spells to Lua
+* Monsters: `minspeedchange`, `maxspeedchange` #2826
