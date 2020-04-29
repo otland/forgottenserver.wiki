@@ -29,6 +29,7 @@
 * Added `Creature.setHealth()`
 * Added `Tile:addItem` and `Tile:addItemEx`
 * Added `Position:isInRange()`
+* Added `Player:onTradeCompleted()` event (#2970)
 
 #### Data pack
 * Updated potions script
