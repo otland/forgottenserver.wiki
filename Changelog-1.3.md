@@ -31,6 +31,7 @@
 * Added `Tile:addItem` and `Tile:addItemEx`
 * Added `Position:isInRange()`
 * Added `Player:onTradeCompleted()` event (#2970)
+* Added Achievements system #2847
 
 #### Data pack
 * Updated potions script
