@@ -2,7 +2,7 @@
 
 To compile on Windows, you will need to download and install:
 * [Git](https://git-scm.com/download/win)
-* [Visual Studio 2017 Community](https://www.visualstudio.com/vs/) (compiler)
+* [Visual Studio 2019 Community](https://www.visualstudio.com/vs/) (compiler)
 * [vcpkg](https://github.com/Microsoft/vcpkg) (package manager)
 
 #### 2. Set up vcpkg
@@ -33,11 +33,11 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
 * For 64-bit (x64) build:
 
-      vcpkg install boost-iostreams:x64-windows boost-asio:x64-windows boost-system:x64-windows boost-filesystem:x64-windows boost-variant:x64-windows boost-lockfree:x64-windows luajit:x64-windows libmariadb:x64-windows pugixml:x64-windows mpir:x64-windows cryptopp:x64-windows
+      vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp
 
 * For 32-bit (Win32) build:
 
-      vcpkg install boost-iostreams:x86-windows boost-asio:x86-windows boost-system:x86-windows boost-filesystem:x86-windows boost-variant:x86-windows boost-lockfree:x86-windows luajit:x86-windows libmariadb:x86-windows pugixml:x86-windows mpir:x86-windows cryptopp:x86-windows
+      vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp
 
 #### 5. Build
 
