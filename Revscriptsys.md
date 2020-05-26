@@ -804,7 +804,7 @@ mType:register(monster)
 <a name="moveevent"/>
 
 #### MoveEvent()
-> **Interfaces:** <ul><li>[onEquip(player, item, slot, isCheck)](#moveeventonEquip)</li><li>[onDeEquip(player, item, slot, isCheck)](#moveeventonDeEquip)</li><li>[onStepIn(creature, item, pos, fromPosition)](#moveeventonStepIn)</li><li>[onStepOut(creature, item, pos, fromPosition)](#moveeventonStepOut)</li><li>[onAddItem(moveitem, tileitem, pos)](#moveeventonAddItem)</li><li>[onRemoveItem(moveitem, tileitem, pos)](#moveeventonRemoveItem)</li></ul>
+> **Interfaces:** <ul><li>[onEquip(player, item, slot, isCheck)](#moveeventonEquip)</li><li>[onDeEquip(player, item, slot, isCheck)](#moveeventonDeEquip)</li><li>[onStepIn(creature, item, position, fromPosition)](#moveeventonStepIn)</li><li>[onStepOut(creature, item, position, fromPosition)](#moveeventonStepOut)</li><li>[onAddItem(moveitem, tileitem, position)](#moveeventonAddItem)</li><li>[onRemoveItem(moveitem, tileitem, position)](#moveeventonRemoveItem)</li></ul>
 > **Methods:** <ul><li>[level(lvl)](#moveeventlevel)</li><li>[magiclevel(lvl)](#moveeventmagiclevel)</li><li>[slot(slot)](#moveeventslot)</li><li>[id(ids)](#moveeventid)</li><li>[aid(ids)](#moveeventaid)</li><li>[uid(ids)](#moveeventuid)</li><li>[position(positions)](#moveeventposition)</li><li>[premium(bool)](#moveeventpremium)</li><li>[vocation(vocName[, showInDescription = false, lastVoc = false])](#moveeventvocation)</li></ul>
 
 > **Example:**
@@ -873,14 +873,14 @@ moveevent:register()
 
 <a name="moveeventonStepIn"/>
 
-##### MoveEvent().onStepIn(creature, item, pos, fromPosition)
-> **Interface:** <ul><li>onStepIn(creature, item, pos, fromPosition)></ul>
+##### MoveEvent().onStepIn(creature, item, position, fromPosition)
+> **Interface:** <ul><li>onStepIn(creature, item, position, fromPosition)></ul>
 
 > **Example:**
 ```lua
 local moveevent = MoveEvent()
 
-function moveevent.onStepIn(creature, item, pos, fromPosition)
+function moveevent.onStepIn(creature, item, position, fromPosition)
 	return true
 end
 
@@ -896,14 +896,14 @@ moveevent:register()
 
 <a name="moveeventonStepOut"/>
 
-##### MoveEvent().onStepOut(creature, item, pos, fromPosition)
-> **Interface:** <ul><li>onStepOut(creature, item, pos, fromPosition)></ul>
+##### MoveEvent().onStepOut(creature, item, position, fromPosition)
+> **Interface:** <ul><li>onStepOut(creature, item, position, fromPosition)></ul>
 
 > **Example:**
 ```lua
 local moveevent = MoveEvent()
 
-function moveevent.onStepOut(creature, item, pos, fromPosition)
+function moveevent.onStepOut(creature, item, position, fromPosition)
 	return true
 end
 
@@ -919,14 +919,14 @@ moveevent:register()
 
 <a name="moveeventonAddItem"/>
 
-##### MoveEvent().onAddItem(moveitem, tileitem, pos)
-> **Interface:** <ul><li>onAddItem(moveitem, tileitem, pos)></ul>
+##### MoveEvent().onAddItem(moveitem, tileitem, position)
+> **Interface:** <ul><li>onAddItem(moveitem, tileitem, position)></ul>
 
 > **Example:**
 ```lua
 local moveevent = MoveEvent()
 
-function moveevent.onAddItem(moveitem, tileitem, pos)
+function moveevent.onAddItem(moveitem, tileitem, position)
 	return true
 end
 
@@ -942,14 +942,14 @@ moveevent:register()
 
 <a name="moveeventonRemoveItem"/>
 
-##### MoveEvent().onRemoveItem(moveitem, tileitem, pos)
-> **Interface:** <ul><li>onAddItem(moveitem, tileitem, pos)></ul> **Returns:** N/A
+##### MoveEvent().onRemoveItem(moveitem, tileitem, position)
+> **Interface:** <ul><li>onAddItem(moveitem, tileitem, position)></ul> **Returns:** N/A
 
 > **Example:**
 ```lua
 local moveevent = MoveEvent()
 
-function moveevent.onRemoveItem(moveitem, tileitem, pos)
+function moveevent.onRemoveItem(moveitem, tileitem, position)
 	return true
 end
 
