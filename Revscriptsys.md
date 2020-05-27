@@ -209,7 +209,7 @@ action:register()
 <a name="creatureevent"/>
 
 #### CreatureEvent("name")
-> **Interfaces:** <ul><li>[onLogin(player)](#creatureevent)</li><li>[onLogout(player)](#creatureeventonLogout)</li><li>[onThink(creature, interval)](#creatureeventonthink)</li><li>[onPrepareDeath(creature, killer)](#creatureeventonpreparedeath)</li><li>[onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)](#creatureeventondeath)</li><li>[onKill(creature, target)](#creatureeventonkill)</li><li>[onAdvance(player, skill, oldLevel, newLevel)](#creatureeventonadvance)</li><li>[onModalWindow(player, modalWindowId, buttonId, choiceId)](#creatureeventonmodalwindow)</li><li>[onTextEdit(player, item, text)](#creatureeventontextedit)</li><li>[onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)](#creatureeventonhealthchange)</li><li>[onManaChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)](#creatureeventonmanachange)</li><li>[onExtendedOpCode(player, opcode, buffer)](#creatureeventonextendedopcode)</li></ul>
+> **Interfaces:** <ul><li>[onLogin(player)](#creatureevent)</li><li>[onLogout(player)](#creatureeventonLogout)</li><li>[onThink(creature, interval)](#creatureeventonthink)</li><li>[onPrepareDeath(creature, killer)](#creatureeventonpreparedeath)</li><li>[onDeath(creature, corpse, killer, mostDamageKiller, lastHitUnjustified, mostDamageUnjustified)](#creatureeventondeath)</li><li>[onKill(creature, target)](#creatureeventonkill)</li><li>[onAdvance(player, skill, oldLevel, newLevel)](#creatureeventonadvance)</li><li>[onModalWindow(player, modalWindowId, buttonId, choiceId)](#creatureeventonmodalwindow)</li><li>[onTextEdit(player, item, text)](#creatureeventontextedit)</li><li>[onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)](#creatureeventonhealthchange)</li><li>[onManaChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)](#creatureeventonmanachange)</li><li>[onExtendedOpCode(player, opcode, buffer)](#creatureeventonextendedopcode)</li></ul>
 > **Methods:** <ul><li>none</li></ul>
 
 > **Example:**
@@ -303,14 +303,14 @@ creatureevent:register()
 
 <a name="creatureeventondeath"/>
 
-##### CreatureEvent("name").onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)
-> **Interface:** <ul><li>onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)</li></ul>
+##### CreatureEvent("name").onDeath(creature, corpse, killer, mostDamageKiller, lastHitUnjustified, mostDamageUnjustified)
+> **Interface:** <ul><li>onDeath(creature, corpse, killer, mostDamageKiller, lastHitUnjustified, mostDamageUnjustified)</li></ul>
 
 > **Example:**
 ```lua
 local creatureevent = CreatureEvent("example")
 
-function creatureevent.onDeath(creature, corpse, lasthitkiller, mostdamagekiller, lasthitunjustified, mostdamageunjustified)
+function creatureevent.onDeath(creature, corpse, killer, mostDamageKiller, lastHitUnjustified, mostDamageUnjustified)
 	return true
 end
 
