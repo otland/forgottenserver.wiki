@@ -7,7 +7,9 @@
 * Party cannot be initiated with self
 * Fixed a crash when >7 players were on one tile
 * Databases is now UTF-8 encoded
-* config options `houseOwnedByAccount = false` (#2935)
+* new config option `houseOwnedByAccount = false` (#2935)
+* new config option `cleanProtectionZones` (#2647)
+* Refactored cleaning function to be faster (#2647)
 
 #### Features
 * Added POSIX + Windows console close signal handling
