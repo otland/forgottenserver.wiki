@@ -5,7 +5,7 @@
 
 #### Install this package to get pugixml-devel
     $ sudo dnf install epel-release  # for luajit pugixml-devel cryptopp-devel
-    $ sudo dnf install git boost-devel cmake3 cryptopp-devel gcc-c++ gmp-devel lua-devel luajit mariadb-devel pugixml-devel
+    $ sudo dnf install git boost-devel make cmake3 cryptopp-devel gcc-c++ gmp-devel lua-devel luajit mariadb-devel pugixml-devel
 
 #### 2. Download the source code
 
