@@ -14,6 +14,7 @@ No description available at the moment.
 [getTileCount()](#getTileCount)  
 [getTiles()](#getTiles)  
 [getTown()](#getTown)  
+[getType()](#getType)  
 [setAccessList(listId, list)](#setAccessList)  
 [setOwnerGuid(guid, updateDatabase = true)](#setOwnerGuid)  
 
@@ -229,6 +230,23 @@ local house = House(...)
 house:getTown()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getType"/>
+
+##### getType()
+> **Description:** Retrieve house type.  
+> **Parameters:** None   
+> **Returns:** Enum HouseType (HOUSE_TYPE_NORMAL, HOUSE_TYPE_GUILDHALL)   
+> **Example:** 
+```Lua
+local house = House(...)
+if house:getType() == HOUSE_TYPE_GUILDHALL then
+    -- ...
+end
+```
+> **Added in version:** 1.4 [#2214](https://github.com/otland/forgottenserver/pull/2214)
 
 ***
 
