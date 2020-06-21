@@ -168,7 +168,7 @@ guild:setMotd(any_string)
 
 <a name="getBankBalance"/>
 
-##### getType()
+##### getBankBalance()
 > **Description:** Get bank balance (gold coins stored up in the guild).  
 > **Parameters:** None   
 > **Returns:** int - balance   
