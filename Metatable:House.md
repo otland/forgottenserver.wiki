@@ -10,6 +10,7 @@ No description available at the moment.
 [getItems()](#getItems)  
 [getName()](#getName)  
 [getOwnerGuid()](#getOwnerGuid)  
+[getOwnerGuild()](#getOwnerGuild)  
 [getRent()](#getRent)  
 [getTileCount()](#getTileCount)  
 [getTiles()](#getTiles)  
@@ -170,6 +171,23 @@ local house = House(...)
 house:getOwnerGuid()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getOwnerGuild"/>
+
+##### getOwnerGuild()
+> **Description:** Return the guild_id of the house if it is a guildhall  
+> **Parameters:** None  
+> **Returns:** guild_id  
+> **Example:** 
+```Lua
+local house = House(...)
+if house:getType() == HOUSE_TYPE_GUILDHALL then
+    house:getOwnerGuild()
+end
+```
+> **Added in version:** 1.4 [#2214](https://github.com/otland/forgottenserver/pull/2214)
 
 ***
 
