@@ -1,20 +1,22 @@
 No description available at the moment.
 ### Available methods:
-[addMember(player)](#addMember{player})  
-[addRank(id, name, level)](#addRank{id,name,level})  
-[getId()](#getId{})  
-[getMembersOnline()](#getMembersOnline{})  
-[getMotd()](#getMotd{})  
-[getName()](#getName{})  
-[getRankById(id)](#getRankById{id})  
-[getRankByLevel(level)](#getRankByLevel{level})  
-[removeMember(player)](#removeMember{player})  
-[setMotd(motd)](#setMotd{motd})  
-
+[addMember(player)](#addMember)  
+[addRank(id, name, level)](#addRank)  
+[getId()](#getId)  
+[getMembersOnline()](#getMembersOnline)  
+[getMotd()](#getMotd)  
+[getName()](#getName)  
+[getRankById(id)](#getRankById)  
+[getRankByLevel(level)](#getRankByLevel)  
+[removeMember(player)](#removeMember)  
+[setMotd(motd)](#setMotd)  
+[getBankBalance()](#getBankBalance)  
+[setBankBalance()](#setBankBalance)  
+[getOwnerGUID()](#getOwnerGUID)  
 
 ***
 
-<a name="addMember{player}"/>
+<a name="addMember"/>
 
 ##### addMember(player)
 > **Description:** N/A  
@@ -29,7 +31,7 @@ guild:addMember(some_userdata)
 
 ***
 
-<a name="addRank{id,name,level}"/>
+<a name="addRank"/>
 
 ##### addRank(id, name, level)
 > **Description:** N/A  
@@ -44,7 +46,7 @@ guild:addRank(some_id, some_name, 1)
 
 ***
 
-<a name="getId{}"/>
+<a name="getId"/>
 
 ##### getId()
 > **Description:** N/A  
@@ -59,7 +61,7 @@ guild:getId()
 
 ***
 
-<a name="getMembersOnline{}"/>
+<a name="getMembersOnline"/>
 
 ##### getMembersOnline()
 > **Description:** N/A  
@@ -74,7 +76,7 @@ guild:getMembersOnline()
 
 ***
 
-<a name="getMotd{}"/>
+<a name="getMotd"/>
 
 ##### getMotd()
 > **Description:** N/A  
@@ -89,7 +91,7 @@ guild:getMotd()
 
 ***
 
-<a name="getName{}"/>
+<a name="getName"/>
 
 ##### getName()
 > **Description:** N/A  
@@ -104,7 +106,7 @@ guild:getName()
 
 ***
 
-<a name="getRankById{id}"/>
+<a name="getRankById"/>
 
 ##### getRankById(id)
 > **Description:** N/A  
@@ -119,7 +121,7 @@ guild:getRankById(some_id)
 
 ***
 
-<a name="getRankByLevel{level}"/>
+<a name="getRankByLevel"/>
 
 ##### getRankByLevel(level)
 > **Description:** N/A  
@@ -134,7 +136,7 @@ guild:getRankByLevel(1)
 
 ***
 
-<a name="removeMember{player}"/>
+<a name="removeMember"/>
 
 ##### removeMember(player)
 > **Description:** N/A  
@@ -149,7 +151,7 @@ guild:removeMember(some_userdata)
 
 ***
 
-<a name="setMotd{motd}"/>
+<a name="setMotd"/>
 
 ##### setMotd(motd)
 > **Description:** N/A  
@@ -161,3 +163,18 @@ local guild = Guild(...)
 guild:setMotd(any_string)
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getBankBalance"/>
+
+##### getType()
+> **Description:** Get bank balance (gold coins stored up in the guild).  
+> **Parameters:** None   
+> **Returns:** int - balance   
+> **Example:** 
+```Lua
+local guild = Guild(...)
+guild:getBankBalance()
+```
+> **Added in version:** 1.4 [#2214](https://github.com/otland/forgottenserver/pull/2214)
