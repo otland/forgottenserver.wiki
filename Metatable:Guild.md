@@ -178,3 +178,37 @@ local guild = Guild(...)
 guild:getBankBalance()
 ```
 > **Added in version:** 1.4 [#2214](https://github.com/otland/forgottenserver/pull/2214)
+
+***
+
+<a name="setBankBalance"/>
+
+##### setBankBalance(newBalance)
+> **Description:** Set bank balance.
+> **Parameters:** (Number) new bank balance   
+> **Returns:** bool true or nil   
+> **Example:** 
+```Lua
+local guild = Guild(...)
+local rent = 2000
+guild:setBankBalance(guild:getBankBalance() - rent)
+```
+> **Added in version:** 1.4 [#2214](https://github.com/otland/forgottenserver/pull/2214)
+
+***
+
+<a name="getOwnerGUID"/>
+
+##### getOwnerGUID()
+> **Description:** Get the player GUID number that is the guild leader of this guild.  
+> **Parameters:** None   
+> **Returns:** int - player:guid   
+> **Example:** 
+```Lua
+local player = Player(...)
+local guild = player:getGuild()
+if player:getGUID() == guild:getOwnerGUID() then
+    print("Player: " .. player:getName() .. " is the Guild Leader of: " .. guild:getName())
+end
+```
+> **Added in version:** 1.4 [#2214](https://github.com/otland/forgottenserver/pull/2214)
