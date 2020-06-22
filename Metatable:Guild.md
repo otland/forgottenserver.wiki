@@ -184,7 +184,7 @@ guild:getBankBalance()
 <a name="setBankBalance"/>
 
 ##### setBankBalance(newBalance)
-> **Description:** Set bank balance.
+> **Description:** Set bank balance.  
 > **Parameters:** (Number) new bank balance   
 > **Returns:** bool true or nil   
 > **Example:** 
