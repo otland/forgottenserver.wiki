@@ -207,7 +207,7 @@ guild:setBankBalance(guild:getBankBalance() - rent)
 ```Lua
 local player = Player(...)
 local guild = player:getGuild()
-if player:getGUID() == guild:getOwnerGUID() then
+if guild and player:getGUID() == guild:getOwnerGUID() then
     print("Player: " .. player:getName() .. " is the Guild Leader of: " .. guild:getName())
 end
 ```
