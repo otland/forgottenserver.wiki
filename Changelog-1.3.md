@@ -34,6 +34,7 @@
 * Added `Position:isInRange()`
 * Added `Player:onTradeCompleted()` event (#2970)
 * Added Achievements system #2847
+* Added Event Callbacks ([#2867](https://github.com/otland/forgottenserver/pull/2867))
 
 #### Data pack
 * Updated potions script
