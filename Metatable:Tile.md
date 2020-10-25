@@ -1,4 +1,10 @@
-No description available at the moment.
+A tile is a map square in the server. It holds information such as tile type, house association, ground type, items and creatures. 
+
+A [Position](https://github.com/otland/forgottenserver/wiki/Metatable:Position) object can be used to grab a specific tile in the server.
+```lua
+local tile = Tile(player:getPosition())
+```
+
 ### Available methods:
 [getBottomCreature()](#getBottomCreature)  
 [getBottomVisibleCreature(creature)](#getBottomVisibleCreature)  
@@ -30,6 +36,7 @@ No description available at the moment.
 [isItem()](#isItem)  
 [isTile()](#isTile)  
 [queryAdd(thing, flags)](#queryAdd)  
+[remove()](#remove)  
 
 
 ***
@@ -481,3 +488,18 @@ local tile = Tile(...)
 tile:queryAdd(userdata_or_id, nil)
 ```
 > [[To the top]](#wiki-wrapper) **Added in version:** 1.0
+
+***
+
+<a name="remove"/>
+
+##### remove()
+> **Description:** Remove a tile, ground, items and creatures in that tile. (Except players, which are being teleported to temple position)  
+> **Parameters:** None  
+> **Returns:** nil if tile doesn't exist, otherwise true.   
+> **Example:** 
+```Lua
+local tile = Tile(...)
+tile:remove()
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.4 #2952
