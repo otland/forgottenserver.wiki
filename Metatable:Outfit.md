@@ -5,8 +5,8 @@ https://github.com/otland/forgottenserver/pull/3027
 No description available at the moment.
 
 ```lua
-local outfit = Outfit(looktype)
--- returns: outfit = {name=value, lookType=value, premium=value, unlocked=value}
+local outfit = Outfit(140)
+-- returns: outfit = {name='Noblewoman', lookType=140, premium=1, unlocked=1}
 ```
 
 ```lua
