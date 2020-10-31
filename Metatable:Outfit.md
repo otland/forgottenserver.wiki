@@ -6,7 +6,7 @@ No description available at the moment.
 
 ```lua
 local outfit = Outfit(looktype)
---return Outfit(name, lookType, premium, unlocked)
+-- returns: outfit = {name=value, lookType=value, premium=value, unlocked=value}
 ```
 
 ```lua
