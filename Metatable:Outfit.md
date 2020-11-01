@@ -10,9 +10,6 @@ local outfit = Outfit(140)
 ```
 
 ```lua
-local outfit = outfit(130)
-
-if player:getOutfit() ~= outfit then
-    player:setOutfit(outfit)
-end
+local outfit = Outfit(player:getOutfit().lookType)
+player:sendTextMessage(MESSAGE_INFO_DESCR, 'You are currently wearing the ' .. outfit.name .. ' outfit.')
 ```
