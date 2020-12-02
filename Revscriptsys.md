@@ -1,4 +1,4 @@
-Revscriptsys is a new alternative way to register scripts so that you don't need to do it via XML. You just need to place your lua scripts inside `data/scripts/`, or any subfolder of it if you want. Monster scripts are, however, placed in a different path: `data/monsters/lua/` (or any subfolder of it, like before).
+Revscriptsys is a new alternative way to register scripts so that you don't need to do it via XML. You just need to place your lua scripts inside `data/scripts/`, or any subfolder of it if you want. Monster scripts are, however, placed in a different path: `data/monster/` (or any subfolder of it, like before).
 This system supports the usage of different metatables in the same script (Actions, MoveEvents, GlobalEvents...). This comes in hand if you do prolonged quests (for example), which otherwise would need separate files for each metatable.
 The script must contain a `header` and `footer`, as shown in the following example.
 
