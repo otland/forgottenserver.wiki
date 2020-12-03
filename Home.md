@@ -1,4 +1,10 @@
 ### The Forgotten Server Wiki
+
+**[Tutorial](https://docs.otland.net/ots-guide/)**: Guide to setting up and maintaining an Open Tibia server
+* [Running your first OT Server (Windows)](https://docs.otland.net/ots-guide/running-your-first-ot-server)
+* [Running your first ubuntu linux OT](https://docs.otland.net/ots-guide/running-your-first-linux-web-and-otserver)
+* [General purpose guide for the Lua scripting language](https://stigmax.gitbook.io/lua-guide/)
+
 **[[Compiling]]**: Compile the source code into an executable file to run the server
 * [[Arch Linux|Compiling-on-Arch-Linux]]
 * [[CentOS|Compiling-on-CentOS]]
