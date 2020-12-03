@@ -43,6 +43,7 @@ local creature = Creature(name)
 [isInGhostMode()](#isInGhostMode)  
 [isItem()](#isItem)  
 [isMonster()](#isMonster)  
+[isMovementBlocked()](#isMovementBlocked)  
 [isNpc()](#isNpc)  
 [isPlayer()](#isPlayer)  
 [isRemoved()](#isRemoved)  
@@ -59,6 +60,7 @@ local creature = Creature(name)
 [setLight(color, level)](#setLight)  
 [setMaster(master)](#setMaster)  
 [setMaxHealth(maxHealth)](#setMaxHealth)  
+[setMovementBlocked(bool)](#setMovementBlocked)  
 [setOutfit(outfit)](#setOutfit)  
 [setSkull(skull)](#setSkull}) 
 [setTarget(target)](#setTarget)  
@@ -608,6 +610,24 @@ creature:isMonster()
 
 ***
 
+<a name="isMovementBlocked"/>
+
+##### isMovementBlocked()
+> **Description:** Check if this creature can move or if it is blocked.  
+> **Parameters:** None  
+> **Returns:** bool (true/false)  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+if not creature:isMovementBlocked() then
+    creature::setMovementBlocked(true)
+    print("Blocking " .. creature:getName() .. " from being able to move.")
+end
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3 [#2553](https://github.com/otland/forgottenserver/pull/2553)
+
+***
+
 <a name="isNpc"/>
 
 ##### isNpc()
@@ -845,6 +865,24 @@ local creature = Creature(...)
 creature:setMaxHealth(185)
 ```
 > [[To the top]](#wiki-wrapper) **Added in version:** 1.0
+
+***
+
+<a name="setMovementBlocked"/>
+
+##### setMovementBlocked(bool)
+> **Description:** Block or unblock a creature from being able to move  
+> **Parameters:** <ul><li>_bool_ - _true/false - Block or unblock player_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+if creature:isMovementBlocked() then
+    creature::setMovementBlocked(false)
+    print("Allowing " .. creature:getName() .. " to move again.")
+end
+```
+> [[To the top]](#wiki-wrapper) **Added in version:** 1.3 [#2553](https://github.com/otland/forgottenserver/pull/2553)
 
 ***
 
