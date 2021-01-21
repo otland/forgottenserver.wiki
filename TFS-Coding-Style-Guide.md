@@ -209,7 +209,7 @@ Always use const for parameters that don't change inside function.
 ## Write Short Functions
 Prefer small and focused functions.
 
-## Dont write comments for obvious things
+## Don't write comments for obvious things
 * Do not be unnecessarily verbose or state the completely obvious. Notice below that it is not necessary to say "returns false otherwise" because this is implied.
 ```
 // Returns true if the table cannot hold any more entries.
@@ -289,7 +289,7 @@ baz1 = "jklm";
 
 Bad:
 ```
-a = array([[1,0, 0], // Forgotten spaces, needs padding [ 1, 0, 0] e.t.c.
+a = array([[1,0, 0], // Forgotten spaces, needs padding [ 1, 0, 0] etc
            [0,32,0],
            [0,0, 1]])
 a = array([[1,0, 0],[0,32,0],[0,0, 1]])
@@ -333,7 +333,7 @@ SafeRelease should be called for com objects (like directx objects) and "under t
 ```
 inline template< class T > void SafeDelete( T*& p )
 {
-    if(p != nullptr) {
+    if (p != nullptr) {
         delete p;
         p = nullptr;
     }
@@ -341,7 +341,7 @@ inline template< class T > void SafeDelete( T*& p )
 
 inline template< class T > void SafeDeleteArray( T*& p )
 {
-    if(p != nullptr) {
+    if (p != nullptr) {
         delete[] p;
         p = nullptr;
     }
@@ -349,7 +349,7 @@ inline template< class T > void SafeDeleteArray( T*& p )
 
 inline template< class T > void SafeRelease( T*& p )
 {
-    if(p) {
+    if (p) {
         p->Release();
         p = nullptr;
     }
@@ -362,8 +362,8 @@ Prefer inline functions, enums, and const variables to macros.
 
 Instead of
 ```
-#define SAFE_RELEASE(p) { if ( (p) ) { (p)->Release(); (p) = nullptr; } }
-#define SAFE_DELETE(a) { if( (a) != nullptr ) delete (a); (a) = nullptr; }
+#define SAFE_RELEASE(p) { if ((p)) { (p)->Release(); (p) = nullptr; } }
+#define SAFE_DELETE(a) { if ((a) != nullptr ) delete (a); (a) = nullptr; }
 ```
 use inline templates.
 
@@ -413,10 +413,10 @@ auto d = double{1.23};  // Good -- d is a double, not a std::initializer_list.
 ## Exceptions
 We do not use C++ exceptions.
 Exceptions can be hard to maintain. For existing code, the introduction of exceptions has implications on all dependent code.
-Emscripten dont allow them.
+Emscripten don't allow them.
 
 ## Threads
-Emscripten dont like them, use
+Emscripten don't like them, use
 ```
 #ifdef __EMSCRIPTEN__
 // thread code with browser support
@@ -552,7 +552,7 @@ void restart() override;
 
 ## 64-bit Portability
 Code should be 64-bit and 32-bit friendly.
-Dont use printf() where possible.
+Don't use printf() where possible.
 
 ## Aliases
 Prefer "using" over "typedef". The using syntax has an advantage when used within templates.
@@ -770,7 +770,7 @@ Use the override specifier on all derived from a base class overriding functions
 
 You may use final keyword when overriding the virtual method and requiring that no further subclasses can override it.
 
-Dont annotate a method with more than one of the virtual, override, or final keywords.
+Don't annotate a method with more than one of the virtual, override, or final keywords.
 
 ## Namespace Names
 Namespace names are all lowerCamelCase. Prefer lowercase namespaces by creating inner namespaces instead of longLowerCamelCaseNamespace.
@@ -799,7 +799,7 @@ enum AlternateUrlTableErrors {
 ```
 Prefix is allowed, but prefer enum without prefix:
 ```
-// Good, use as Color::RED e.t.c.
+// Good, use as Color::RED etc
 enum Color {
   RED,
   GREEN,
@@ -850,12 +850,11 @@ to
 const DecimalNumber product = CalculateProduct(values, 7, false, nullptr); // Bad: What are these arguments?
 ````
 
-## Tabulation
-Use 4 spaces for tabulation.
-Set editor settings to use 4 spaces. Instructions for VS2015 [Options, Text Editor, All Languages, Tabs](https://msdn.microsoft.com/en-us/library/7sffa753.aspx).
+## Indentation
+Use tab for Indentation.
 No whitespace at the end of a line.
 
-In all cases, prefer spaces to tabs in source files. People have different preferred indentation levels, and different styles of indentation that they like; this is fine. What isn’t fine is that different editors/viewers expand tabs out to different tab stops. This can cause your code to look completely unreadable, and it is not worth dealing with.
+In all cases, prefer tabs to spaces in source files. People have different preferred indentation levels, and different styles of indentation that they like; this is fine. What isn’t fine is that different editors/viewers expand tabs out to different tab stops. This can cause your code to look completely unreadable, and it is not worth dealing with.
 
 ## Line Length
 Each line of text in your code should be at most 100 characters long.
@@ -888,26 +887,25 @@ engine.initialize();
 ```
 
 ## Conditionals
-* Any spaces inside parentheses
+* Do not use any spaces inside parentheses
 * If and else keywords belong on separate lines
-* Proper space after if and before.
 * Always prefer braces
 
 ```
-if ( condition ) {  // Good - proper space after IF and before {.
-} else {          // Spaces around else.
+if (condition) {  // Good - proper space after IF and before {
+} else {          // Spaces around else
 }
 ```
 * Pad parenthesized expressions with spaces
 ```
 // Good:
-if ( x ) {
-}
-x = ( y * 0.5f + (y * 0.5f) ); // Note padding for inner parentheses
-// Bad:
 if (x) {
 }
 x = (y * 0.5f + (y * 0.5f));
+// Bad:
+if ( x ) {
+}
+x = ( y * 0.5f + (y * 0.5f )); // Note padding for inner parentheses
 ```
 *
 ## Loops and Switch Statements
@@ -1156,10 +1154,10 @@ x = -5;
 // Other binary operators usually have spaces around them
 v = w * x + y / z;
 // Inner parentheses should have no internal padding.
-v = ( w * (x + z) ); // Good
-v = (w * (x + z)); // Bad
-v = (w * ( x + z )); // Bad
-g = ( v + ((x + (x + z)) + z) ); // Good
+v = ( w * (x + z) ); // Bad
+v = (w * (x + z)); // Good
+v = (w * ( x + z )); // Good
+g = ( v + ((x + (x + z)) + z) ); // Bad
 ```
 
 ## Templates
@@ -1214,7 +1212,7 @@ Use "b" prefix for boolean variables.
         /**  Is timer running **/
         bool mb_Running;
 
-        bool bError; // Dont use isError/isNotError
+        bool bError; // Don't use isError/isNotError
 ```
 
 ## Abbreviations
@@ -1273,7 +1271,7 @@ for (int i = 0; i < nTables); i++) {
             return  mb_Paused;
         }
 ```
-If "is" not appropriate use has/an/should e.t.c.
+If "is" not appropriate use has/an/should etc
 ```
   bool hasLicense();
   bool canEvaluate();
@@ -1297,7 +1295,7 @@ If "is" not appropriate use has/an/should e.t.c.
 * open/close
 * show/hide
 * suspend/resume
-* e.t.c.
+* etc
 
 ## Prefer full names
 ```
@@ -1311,10 +1309,10 @@ init   <->    initialize
 max    <->    maximum
 cnt    <->    current
 
-Don't use that rule for abbreviations (html, cpu)
+Don't use that rule for abbreviations (html, CPU)
 
-## Dont use "p" or "ptr" prefix for pointers/parameters
-Line* line; // Dont use Line* pLine; or Line* linePtr;
+## Don't use "p" or "ptr" prefix for pointers/parameters
+Line* line; // Don't use Line* pLine; or Line* linePtr;
 
 ## Initialize variables
 * Prefer "char buffer[32] = {};" to "char buffer[32] = { 0 };"
@@ -1331,7 +1329,7 @@ Use English language in source code. All code is ascii only (7-bit characters on
 * Prefer if (bSomething) to if (bSomething == true) for boolean values.
 * Prefer if (something) to if (something != 0) for int values.
 * Prefer if (myPtr) to myPtr != nullptr.
-* Prefer "bool result = condition ? true : false;" to "bool result = condition != false;" for variable declaration (same for int, double e.t.c.).
+* Prefer "bool result = condition ? true : false;" to "bool result = condition != false;" for variable declaration (same for int, double etc).
 * Prefer (foo == 0) to (0 == foo).
 * Prefer comparison using epsilon for floating point types like:
 ```
@@ -1339,14 +1337,14 @@ template<class T>
 typename std::enable_if<!std::numeric_limits<T>::is_integer, bool>::type
 almostEquals(T a, T b)
 {
-    if(!std::isfinite(a) || !std::isfinite(b)) return false;
-    T maximum = std::max( { T{1.0}, std::fabs(a) , std::fabs(b) } );
+    if (!std::isfinite(a) || !std::isfinite(b)) return false;
+    T maximum = std::max({ T{1.0}, std::fabs(a) , std::fabs(b) });
     return std::fabs(a - b) < std::numeric_limits<T>::epsilon() * maximum;
 }
 ```
 [Usage example](https://gist.github.com/derofim/b03cb371688bccbb37cead77b5f8f053#file-source-cpp)
 
-## Avoid "using namespace std;" e.t.c.
+## Avoid "using namespace std;" etc
 Use "using" only where its necessary.
 
 # Include Units in Names
@@ -1619,11 +1617,11 @@ enum class Enum2 : __int64 {Val1, Val2, val3}; // Avoid
     * If it is a unary operator, implement it as a member function.
     * If a binary operator treats both operands equally (it leaves them unchanged), implement this operator as a non-member function.
     * If a binary operator does not treat both of its operands equally (usually it will change its left operand), it might be useful to make it a member function of its left operand’s type, if it has to access the operand's private parts.
-Also dont forget about ["self assignment"](http://yosefk.com/c++fqa/assign.html):
+Also don't forget about ["self assignment"](http://yosefk.com/c++fqa/assign.html):
 ```
 MyClass& MyClass::operator=(const MyClass& other)  // copy assignment operator
 {
-    if(this != &other) // <-- self assignment check
+    if (this != &other) // <-- self assignment check
     {
         // copy some stuff
     }
@@ -1730,16 +1728,16 @@ std::shared_ptr (can be copied): Has memory overhead for reference counter, thou
 * Info on binary compatibility: [https://community.kde.org/Policies/Binary_Compatibility_Issues_With_C++](https://community.kde.org/Policies/Binary_Compatibility_Issues_With_C%2B%2B)
 
 ## ToDo
-Argument naming
-const bool mcb_Running or const bool  m_cbRunning
-Project types  like UINT32, INT8 e.t.c.
-parentheses padding
-forward declarations
-include guard path
-inlining member functions
-align variable labels
-extern C
-remove c_ for const
-place boolean "b" before name m_bVar
-precompiled headers
-VS directory or filters
+* Argument naming
+* const bool mcb_Running or const bool  m_cbRunning
+* Project types like UINT32, INT8 etc
+* parentheses padding
+* forward declarations
+* include guard path
+* inlining member functions
+* align variable labels
+* extern C
+* remove c_ for const
+* place boolean "b" before name m_bVar
+* precompiled headers
+* VS directory or filters
