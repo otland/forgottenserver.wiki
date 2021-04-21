@@ -1349,7 +1349,7 @@ spell:register()
 ```lua
 local talkaction = TalkAction("!hello")
 
-function talkaction.onSay(player)
+function talkaction.onSay(player, words, param, type)
 	player:say("Hello!", TALKTYPE_YELL)
 	return true
 end
@@ -1373,7 +1373,7 @@ talkaction:register()
 ```lua
 local talkaction = TalkAction("!bye")
 
-function talkaction.onSay(player)
+function talkaction.onSay(player, words, param, type)
 	player:say("Bye...", TALKTYPE_WHISPER)
 	return true
 end
