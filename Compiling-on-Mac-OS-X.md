@@ -14,7 +14,16 @@ The following command will install Git, CMake and the libraries used by The Forg
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	$ brew install git cmake gmp mysql-connector-c luajit boost pugixml pkg-config cryptopp fmt
+	$ brew install git cmake gmp mysql-connector-c luajit boost pugixml pkg-config fmt
+
+Install [cryptopp](https://github.com/weidai11/cryptopp) manually (it is no longer available via brew). Make sure to use latest version, in case it is 8.5.0, you can try this:
+
+```
+wget https://github.com/weidai11/cryptopp/archive/refs/tags/CRYPTOPP_8_5_0.zip
+unzip CRYPTOPP_8_5_0.zip && cd cryptopp-CRYPTOPP_8_5_0
+make shared all
+make install
+```
 
 #### 2. Download the source code
 
