@@ -425,7 +425,7 @@ creatureevent:register()
 local creatureevent = CreatureEvent("example")
 
 function creatureevent.onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)
-	return true
+	return primaryDamage, primaryType, secondaryDamage, secondaryType
 end
 
 creatureevent:register()
@@ -448,7 +448,7 @@ creatureevent:register()
 local creatureevent = CreatureEvent("example")
 
 function creatureevent.onManaChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)
-	return true
+	return primaryDamage, primaryType, secondaryDamage, secondaryType
 end
 
 creatureevent:register()
