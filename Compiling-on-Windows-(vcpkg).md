@@ -17,10 +17,7 @@ cd C:\
 ```
 then you can safely proceed with configuring vcpkg (may require administrator elevation)
 ```
-git clone https://github.com/Microsoft/vcpkg
-cd vcpkg
-.\bootstrap-vcpkg.bat
-.\vcpkg integrate install
+git clone https://github.com/Microsoft/vcpkg && cd vcpkg && .\bootstrap-vcpkg.bat && .\vcpkg integrate install
 ```
 
 #### 3. Download the source code
