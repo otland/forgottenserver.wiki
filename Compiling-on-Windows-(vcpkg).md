@@ -38,7 +38,7 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
 #### 5. Build
 
-1. **Open `vc14/theforgottenserver.vcxproj`**. This should launch Visual Studio.
+1. **Open `vc17/theforgottenserver.vcxproj`**. This should launch Visual Studio.
 
 1. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 
