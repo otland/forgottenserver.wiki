@@ -28,7 +28,7 @@ git clone https://github.com/Microsoft/vcpkg && cd vcpkg && .\bootstrap-vcpkg.ba
 
 Choose one set of libraries, depending on the target platform and execute the following in _Git Bash_ or _Powershell_:
 
-Note: **boost-filesystem** is not needed from [4b800b20558f24344c5024fb3cb9a4974ebad90e](https://github.com/otland/forgottenserver/commit/4b800b20558f24344c5024fb3cb9a4974ebad90e) onwards
+Note: **boost-filesystem** is not needed from [4b800b2](https://github.com/otland/forgottenserver/commit/4b800b20558f24344c5024fb3cb9a4974ebad90e) onwards
 
 * For 64-bit (x64) build:
 
