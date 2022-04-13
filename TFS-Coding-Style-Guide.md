@@ -1,7 +1,12 @@
-
-
-## WORK IN PROGRESS (When in doubt, check existing code style)
 Every developer has their own code style conventions and opinions, but in a collaborative project it's a good idea if every contributor follows the same principles and guidelines.
+
+We follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html), with some notable exceptions:
+
+- Use tabs instead of spaces for indentation
+- Column limit is raised to 120 instead of 80
+- Brace wrapping according to the [Mozilla C++ Coding style](https://firefox-source-docs.mozilla.org/code-quality/coding-style/coding_style_cpp.html)
+
+When in doubt, you can run `make format` to format source files according to our coding style (requires `clang-format` to be installed)
 
 # Naming schemes
 
@@ -12,114 +17,42 @@ The following shortcuts are used in this section to denote naming schemes:
 * under_scored: The name uses only lower-case letters, with words separated by underscores. (yes, I realize that under_scored should be underscored, because it's just one word).
 * ALL_CAPITALS: All capital letters, with words separated by underscores.
 
-## Bracket Style
-"One True Brace Style" uses Linux brackets and adds brackets to unbracketed one line conditional statements. Opening brackets are broken from namespaces, classes, and function definitions. Brackets are attached to everything else including statements within a function, arrays, structs, and enums.
-```
-int Foo(bool isBar)
-{
-    if (isFoo) {
-        bar();
-        return 1;
-    } else {
-        return 0;
-    }
-}
-```
-
-Use attached braces: The opening brace goes on the same line as the start of the statement. If the closing brace is followed by another keyword, it goes into the same line as well.
-
-Note: function implementations and class declarations always have the left brace on the start of a line.
-
 ## Files
 Every source file should have an associated header file.
 Prefer .h and .cpp extensions for C++ files.
 
-## Header files
-A header should have header guards and include all other headers it needs.
-Use "#pragma once" instead of "#ifdef" guard.
-
-## Forward declarations
-Avoid using forward declarations where possible.
-A "forward declaration" is a declaration of a class, function, or template without an associated definition.
-
-## Inline Functions
-Define functions inline only when they are small, say, 10 lines or fewer.
-A member function defined in a class definition is implicitly inline, but prefer force inline functions where appropriate (useful for testing program with different optimization flags).
-
-##Order of Includes
+## Order of Includes
 All of a project's header files should be listed as descendants of the project's source directory without use of UNIX directory shortcuts . (the current directory) or .. (the parent directory). Within each section the includes should be ordered alphabetically. Separate the categories with empty lines.
 
-Order of Includes (Within each section the includes should be ordered alphabetically):
-* Precompiled header file or project headers necessary for containing compile unit. For example, for file "fooserver.cpp" it may be "fooserver.h".
-* C system files.
-* C++ system files.
-* Other libraries' .h files.
-* Your project's .h files.
+Write includes in the following order:
+* Precompiled header file (`otpch.h`) - *only import PCH in .cpp files*
+* The header file associated with the current compilation unit file - *only in .cpp files*
+* Project header files, using quotation marks
+* System headers, using angle brackets
 
 Example:
 ```
-#include "PrecompiledHeader.h" // Precompiled header files
+#include "otpch.h" // precompiled header
 
-#include "MainProjectClass.h" // Project headers necessary for containing compile unit MainProjectClass.cpp
+#include "signals.h" // header for the current compilation unit
 
-#include <math.h> // C system files
-#include <stdarg.h>
+#include "actions.h" // other project headers
+#include "configmanager.h"
+#include "databasetasks.h"
 
-#include <chrono> // C++ system files
-#include <fstream>
-#include <iomanip>
-
-#include <lib/AlphaHeader> // lib`s libraries' .h files.
-#include <lib/BettaHeader>
-
-#include <qt/qbutton.h> // qt`s libraries' .h files.
-#include <qt/qtextfield.h>
-
-#include "ProjectHeaderUseful.h" // Project's .h files.
-#include "ProjectHeaderUtils.h"
+#include <csignal> // system headers
 ```
 
-The first header included should be the header related to this source file, thus in position 1. This way you make sure that it includes anything it needs and that there is no "hidden" dependency: if there is, it'll be exposed right away and prevent compilation.
-
-The order you list your includes shouldn't matter from a technical point of view. If you designed it right, you should be able to put them in any order you want and it will still work.
-
-## Namespaces
-With few exceptions, place code in a namespace.
-Never use "using namespace" in Header Files.
-Always use "std::", never use "using nmespace std;".
-Do not use using-directives (e.g. using namespace foo). Do not use inline namespaces.
-Namespaces should have unique names based on the project name, and possibly its path.
-Unnamed namespaces are allowed.
-Do not use indentations for namespaces.
-Place "{" right after namespace name.
-Prefer :: prefix (refers to the global namespace).
-
-```
-#pragma once
-
-#include "Era.h"
-
-namespace exa {
-namespace era {
-
-	using namespace ::exa::era;
-
-	// ...
-
-} //namespace exa::era
-} //namespace exa
-
-```
+The header related to this source file should be included before other project headers to make sure that it includes anything it needs, and that there are no "hidden" dependencues: if there is, it'll be exposed right away and prevent compilation.
 
 ## Nonmember, Static Member, and Global Functions
-Prefer placing nonmember functions in a namespace; use completely global functions rarely.
+Prefer placing non-member functions in a namespace; avoid global functions and variables.
 
 ## Global variables
 Global variables should almost never be used (see below for more on this). When they are used, global variables are with a leading g_ added.
 
 ```
 int g_Shutdown; // Good: Really need this global variable
-const bool gcb_Loaded;
 ```
 
 ## Local Variables
@@ -129,24 +62,10 @@ Initialize variables in the declaration.
 void f(){
 	int i;
 	i = f();      // Bad
+
 	int j = g();  // Good
+
 	vector<int> v = {1, 2};  // Good
-}
-```
-
-Put variable declaration before loop.
-
-```
-// Inefficient implementation:
-for (int i = 0; i < 1000000; ++i) {
-  Foo f;  // My ctor and dtor get called 1000000 times each.
-  f.DoSomething(i);
-}
-
-// It may be more efficient to declare such a variable used in a loop outside that loop:
-Foo f;  // My ctor and dtor get called once each.
-for (int i = 0; i < 1000000; ++i) {
-  f.DoSomething(i);
 }
 ```
 
@@ -183,29 +102,6 @@ Use a struct only for passive objects that carry data; everything else is a clas
 ## Class const methods
 Always make class methods ‘const’ when they do not modify any class variables.
 
-## Declaration Order
-Use the specified order of declarations within a class: "public:" before private:, methods before data members (variables), etc.
-place constructors and assignment operators before other methods.
-
-* Using-declarations
-* list of friend classes
-* Typedefs and Enums
-* public class methods
-* protected class methods
-* private class methods
-* public class variables
-* protected class variables
-* private class variables
-
-## Parameter Ordering
-When defining a function, parameter order is:
-* inputs
-* parameters that are both input and output
-* outputs
-
-Do not use function arguments as both input and output. Prefer separate variable for function output and separate variable for function input.
-Always use const for parameters that don't change inside function.
-
 ## Write Short Functions
 Prefer small and focused functions.
 
@@ -220,99 +116,6 @@ bool IsTableFull();
 * Do not duplicate comments in both the .h and the .cc. Duplicated comments diverge.
 * Tricky or complicated code blocks should have comments before them.
 
-## Use newline for logical separation
-Note: You can use tools like clang-format for automatic formatting.
-
-Prefer code with newline between logical blocks:
-Good:
-```
-    GLuint vertexShader;
-    GLuint fragmentShader;
-    GLint linked = GL_FALSE; // Ok, variables separated from functions that use them
-
-    vertexShader = LoadShader(GL_VERTEX_SHADER, vShaderStr);
-    fragmentShader = LoadShader(GL_FRAGMENT_SHADER, fShaderStr);
-```
-Appropriate:
-```
-    GLuint vertexShader;
-    GLuint fragmentShader;
-    GLint linked = GL_FALSE; // Still ok, but may be better
-    vertexShader = LoadShader(GL_VERTEX_SHADER, vShaderStr);
-    fragmentShader = LoadShader(GL_FRAGMENT_SHADER, fShaderStr);
-```
-Bad, total chaos:
-```
-    GLuint vertexShader;
-
-    GLuint fragmentShader;
-
-    GLint linked = GL_FALSE;
-    vertexShader = LoadShader(GL_VERTEX_SHADER, vShaderStr);
-
-    fragmentShader = LoadShader(GL_FRAGMENT_SHADER, fShaderStr);
-```
-## Make nice columns
-Indent the names of class variables and class methods to make nice columns. The variable type or method return type is in the first column and the variable name or method name is in the second column.
-```
-class ExampleClass {
-  public:
-    float		getLength( void ) const;
-    const float *	toFloatPtr( void ) const;
-
-  public: // Good: Padding inside struct/class
-    float		x;
-    float		y;
-    float		z;
-}
-```
-The * of the pointer is in the first column because it improves readability when considered part of the type.
-
-Align assignment to make nice columns where possible.
-
-Nice:
-```
-foo  = "abc";
-bar1 = "defDEF";
-baz  = "ghi";
-baz1 = "jklm";
-
-yourveryverylongvariablenamemaybehere = "bdam"; // Notice newline separation
-```
-Ok, but above ↑ is better:
-```
-foo = "abc";
-bar1 = "defDEF";
-baz = "ghi";
-baz1 = "jklm";
-```
-
-Bad:
-```
-a = array([[1,0, 0], // Forgotten spaces, needs padding [ 1, 0, 0] etc
-           [0,32,0],
-           [0,0, 1]])
-a = array([[1,0, 0],[0,32,0],[0,0, 1]])
-```
-Good:
-```
-a = array([ [ 1, 0,     0 ], // Notice padding
-            [ 0, 31232, 0 ],
-            [ 0, 0,     1 ] ]);
-```
-
-But don't align operators or arguments:
-```
-abcd = hello(34, 12) +   fgh( 2,  3); // Bad
-foo  =  boop( 1,  5) + thing(12, 19); // Bad
-fun(123456, 7,  89,    0) // Bad
-fun(    12, 3, 456, 7890) // Bad
-matrix( 1, 0,
-        0, 1 ); // Bad, pass array/container for matrix as argument
-matrix([ 1, 0,
-         0, 1 ]); // Good
-```
-
 ## Reference Arguments
 All parameters passed by reference must be labeled const.
 
@@ -325,57 +128,11 @@ An out argument of a function should be passed by reference except rare cases wh
 void MyClass::getSomeValue(OutArgumentType& outArgument) const // Good, bad is: doSomething(OutArgumentType* outArgument)
 ```
 
-## DELETE and RELEASE (macro or functions)
-Prefer the following:
-SafeDelete should be used for memory allocated with new
-SafeRelease should be called for com objects (like directx objects) and "under the hood" is doing something like this
-
-```
-inline template< class T > void SafeDelete( T*& p )
-{
-    if (p != nullptr) {
-        delete p;
-        p = nullptr;
-    }
-}
-
-inline template< class T > void SafeDeleteArray( T*& p )
-{
-    if (p != nullptr) {
-        delete[] p;
-        p = nullptr;
-    }
-}
-
-inline template< class T > void SafeRelease( T*& p )
-{
-    if (p) {
-        p->Release();
-        p = nullptr;
-    }
-}
-```
-They compile down to EXACTLY the same code in the end as macro.
-
-Macro are also allowed, but be very cautious with macros.
-Prefer inline functions, enums, and const variables to macros.
-
-Instead of
-```
-#define SAFE_RELEASE(p) { if ((p)) { (p)->Release(); (p) = nullptr; } }
-#define SAFE_DELETE(a) { if ((a) != nullptr ) delete (a); (a) = nullptr; }
-```
-use inline templates.
-
-Also remember that ISO C++ specifies, that delete on a NULL pointer just doesn't do anything.
-
-# Macro
-Instead of using a macro to store a constant, use a const variable.
-Instead of using a macro to "abbreviate" a long variable name, use a reference.
+# Usage of macros
+Instead of using a macro to store a constant, use a constexpr value.
 
 ## 0 and nullptr or NULL
-Use 0 for integers, 0.0 for reals, nullptr for pointers, and '\0' for chars.
-Avoid using NULL.
+Use 0 for integers, 0.0 for floats, nullptr for pointers, and '\0' for chars. Never use NULL.
 
 Also remember about expressions and floating point types:
 ```
@@ -399,67 +156,34 @@ double k = 0.;
 Prefer sizeof(varname) to sizeof(type).
 
 ## auto
-"auto" is permitted, for local variables only, when it increases readability, particularly as described below. Do not use auto for file-scope or namespace-scope variables, or for class members.
-Never initialize an auto-typed variable with a braced initializer list.
+Use of `auto` is encouraged when it increases readability, particularly as described below. Do not use auto for file-scope or namespace-scope variables, or for class members.
 Programmers have to understand the difference between auto and const auto& or they'll get copies when they didn't mean to.
 
-## Braced Initializer List
+### Braced Initializer List
 Never assign a braced-init-list to an auto local variable. In the single element case, what this means can be confusing.
 ```
 auto d = {1.23};        // d is a std::initializer_list<double>
 auto d = double{1.23};  // Good -- d is a double, not a std::initializer_list.
 ```
 
-## Exceptions
-We do not use C++ exceptions.
-Exceptions can be hard to maintain. For existing code, the introduction of exceptions has implications on all dependent code.
-Emscripten don't allow them.
-
-## Threads
-Emscripten don't like them, use
-```
-#ifdef __EMSCRIPTEN__
-// thread code with browser support
-#else
-// thread code
-#endif
-```
-to create threads.
-
 ## Smart pointers
-Smart pointers are allowed.
+Usage of smart pointers (`std::unique_ptr`, `std::shared_ptr` and `std::weak_ptr`) is encouraged. Avoid using `new` and `delete`.
 
 ## RTTI
 Avoid using Run Time Type Information (RTTI): dynamic_cast, typeid.
 
-## Tests
-Use CppUnit, Google Test or any other  [testing frameworks](https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks).
-Unit tests and performance tests should be placed in the same directory as the functionality they're testing.
-Use compile autotests to see whether a C++ feature is supported by all compilers in the test farm.
-Don't forget to write regression tests.
-
-## Continuos integration
-Use jenkins, AppVeyor, Travis or any other [CI tools](https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software).
-
-## Code analysis
-Use [cppcheck](http://cppcheck.sourceforge.net/) or any other tool you want.
-
 ## Casting
-Use C++-style casts like static_cast<float>(double_value) or brace initialization for conversion of arithmetic types like int64 y = int64{1} << 42. Do not use cast formats like int y = (int)x or int y = int(x) (but the latter is okay when invoking a constructor of a class type).
+Use C++-style casts like static_cast<float>(double_value) or brace initialization for conversion of arithmetic types like int64 y = int64{1} << 42. Do not use C-style cast like `int y = (int)x` or `int y = int(x)`.
 
 ```
 	float x = 2.2;
-	double y = double{ x }; // Ok
-	float z = float{ y }; // Ok, but error: conversion from 'type_1' to 'type_2' requires a narrowing conversion
+	double y = double{x}; // Ok
+	float z = float{y}; // Ok, but error: conversion from 'type_1' to 'type_2' requires a narrowing conversion
 	int g = static_cast<int>(y); // Ok
 ```
 
-The problem with C casts is the ambiguity of the operation. Do not use cast formats like int y = (int)x or int y = int(x).
-
 * Use brace initialization to convert arithmetic types (e.g. int64{x}). This is the safest approach because code will not compile if conversion can result in information loss. The syntax is also concise.
 * Use static_cast as the equivalent of a C-style cast that does value conversion, when you need to explicitly up-cast a pointer from a class to its superclass, or when you need to explicitly cast a pointer from a superclass to a subclass. In this last case, you must be sure your object is actually an instance of the subclass.
-* Use "const_cast" to remove the const qualifier (see const) only if its really necessary. Avoid use of "const_cast". When object is needed to be modified, but only const versions are accessible, create a function that clearly gives an editable version of the object.
-* Use reinterpret_cast to do unsafe conversions of pointer types to and from integer and other pointer types. Use this only if you know what you are doing and you understand the aliasing issues.
 * Prefer the brace initialization to in initialize objects and values of unknown type in generic code;
 ```
 template <typename T>
@@ -491,122 +215,36 @@ const int* const p;	// const pointer to const int
 int const *p;           // Perfer "const int *p;"
 ```
 
-## Integer Types
-If your variable represents a value that could ever be greater than or equal to 2^31 (2GiB), use a 64-bit type such as int64.
-Don't use an unsigned type where possible (especially don't use unsigned type in loop).
-
 # Documentation
 Every source and header file must contain a license and copyright statement at the beginning of the file.
 
-Prefer Doxygen and use [Doxygen Special Commands](https://www.stack.nl/~dimitri/doxygen/manual/commands.html).
-You can [automate doxygen documentation generation in Visual Studio](http://www.mantidproject.org/Visual_Studio_Doxygen_Setup)
-
-File documentation style example:
-```
-/**
-* @file
-*
-* @copyright Copyright (c) 2021 Exarion Team, Inc. All Rights Reserved.
-*
-* @license This file is distributed under the MIT License. See LICENSE.TXT for details.
-*
-* @brief This header file defines the ChronoTimer class.
-*
-* @author derofim@yandex.ru (Denis Trofimov).
-*
-* @project Exarion engine
-*
-**/
-```
-
-Class documentation style example:
-```
-	/**
-	* @brief Class based on std::chrono functionality to measure elapsed time.\n
-	*
-	* ChronoTimer allows to create pausable timer based on std::chrono.
-	* Example usage:
-	* -# Create timer\n
-	*    exa::ChronoTimer myTimer;
-	* -# Start timer\n
-	*    myTimer.start();
-	* -# Get timer value in seconds\n
-	*    myTimer.get();
-	* -# Get timer value in nanoseconds\n
-	*    myTimer.get<std::chrono::nanoseconds>();
-	* -# Pause timer\n
-	*    myTimer.pause();
-	* -# Unpause timer\n
-	*    myTimer.unpause();
-	* -# Stop timer (calls reset()) and get timer value\n
-	*    auto timerResult = myTimer.stop();
-	* -# Reuse timer for new measurements\n
-	*    myTimer.start();
-	**/
-```
-Function documentation style example:
-```
-/** Restart timer execution.  Equals stop() and start() **/
-void restart() override;
-```
-
-## 64-bit Portability
-Code should be 64-bit and 32-bit friendly.
-Don't use printf() where possible.
-
 ## Aliases
-Prefer "using" over "typedef". The using syntax has an advantage when used within templates.
+Prefer `using` over `typedef`. The using syntax has an advantage when used within templates.
 When defining a public alias, document the intent of the new name, including whether it is guaranteed to always be the same as the type it's currently aliased to, or whether a more limited compatibility is intended.
 ```
 template <typename T> using my_type = whatever<T>;
 ```
-Local convenience aliases are allowed in function definitions, private sections of classes, explicitly marked internal namespaces, and in .cc files.
+Local convenience aliases are allowed in function definitions, private sections of classes, explicitly marked internal namespaces, and in .cpp files.
 
 Use type aliases in classes where possible if its helps readability and maintenance:
 ```
 class Student
 {
 public:
-  typedef std::vector<Teacher*> Teachers; // Good
+  using Teachers = std::vector<Teacher*>; // Good
   const Teachers& getTeachers();
 private:
   Teachers m_teachers;
 };
 ```
-The `typedef` makes it easier to read and makes future possible modifications to what is a collection of Teachers easier (for instance, changing `std::vector<>` to `std::list<>`)
+`using` makes it easier to read and makes future possible modifications to what is a collection of Teachers easier (for instance, changing `std::vector<>` to `std::list<>`)
 
 ## RAII
 * RAII guarantees that the resource is available to any function that may access the object (resource availability is a class invariant).
 * RAII guarantees that all resources are released when the lifetime of their controlling object ends, in reverse order of acquisition.
-* Never use malloc and free. Use C++'s "new" operator or smart pointers.
+* Never use malloc and free. Use C++'s smart pointers (preferably) or the `new` operator.
 
-# Inlining
-Use inline keyword (The inline keyword makes it easier for the compiler to apply this optimization, by allowing the function definition to be visible in multiple translation units, but using the keyword doesn't mean the compiler has to inline the function, and not using the keyword doesn't forbid the compiler from inlining the function).
-Stop inlining virtual methods: You can't inline virtual methods under most circumstances.
-Stop inlining constructors and destructors: Constructors and destructors are often significantly more complex than you think they are, especially if your class has any non-POD data members.
-
-Inline functions must be in a .h file. If your inline functions are very short, they should go directly into your .h file (Inline functions are declared in the header because, in order to inline a function call, the compiler must be able to see the function body. For a naive compiler to do that, the function body must be in the same translation unit as the call.).
-
-Functions declared in the header must be marked inline because otherwise, every translation unit which includes the header will contain a definition of the function.
-
-* Access functions are to be inline.
-* Forwarding functions are to be inline.
-* Constructors and destructors must *not* be inline.
-
-Move Inline Method Bodies Out of Class Definitions. Instead of inlining method bodies in a class definition, instead declare the method regularly and define it in the header file below the class definition with an inline specifier:
-
-```
-class foo
-{
-public:
- void bar();
-};
-
-inline void foo::bar()
-{
- /* do something */
-}
-```
+Functions defined in a header must be marked inline, otherwise every translation unit which includes the header will contain a definition of the function, which will fail to link [due to the One Definition Rule (ODR)](https://en.cppreference.com/w/cpp/language/definition).
 
 ## Naming variables
 Use lowerCamelCase for variable names.
@@ -644,58 +282,6 @@ class Tool; // Bad: Doesn't describe anything. A tool which does what?
 class AbstractTool; // Good
 class ToolInterface; // Good
 class DebugTool; // Good
-```
-
-Prefer class naming convention:
-* Abstract // (prefix) Class with virtual methods that can be overridden, and some code, but at least one pure virtual method that makes the class not instantiable
-* Interface // (suffix) Class with only pure virtual methods (i.e. without any code)
-* Writer
-* Reader
-* Handler
-* Helper
-* Container
-* Protocol
-* Controller
-* Converter
-* View
-* Factory
-* Entity
-* Attribute
-* Provider
-* Service
-* Element
-* Manager
-* Node
-* Option
-* Context
-* Item
-* Base
-* Editor
-* Designer
-
-```
-class ToolInterface
-{
-  public:
-  // Empty virtual destructor for proper cleanup
-  virtual ~ToolInterface() {}
-
-  virtual void Method1() = 0;
-  virtual void Method2() = 0;
-};
-
-
-class AbstractTool
-{
-  public:
-  virtual ~AbstractTool();
-
-  virtual void Method1();
-  virtual void Method2();
-  void Method3();
-
-  virtual void Method4() = 0; // make not instantiable
-};
 ```
 
 ## Inheritance
@@ -740,20 +326,6 @@ Data members of classes, both static and non-static, are named like ordinary non
 		bool m_Paused;
 ```
 
-## Constant Names
-Variables declared constexpr or const, and whose value is fixed for the duration of the program, are named with a leading "c_" followed by mixed case. All such variables with static storage duration (i.e. statics and globals, see Storage Duration for details) should be named this way. For example:
-
-```
-const int c_DaysInAWeek = 7;
-// In class:
-class FooClass {
-  public:
-    c_MyConstValue;
-  private:
-    mc_MyConstPrivateValue;
-};
-```
-
 ## Function Names
 Use lowerCamelCase
 
@@ -762,34 +334,14 @@ Use lowerCamelCase
 		void setTotalRunning(const Duration& duration);
 ```
 
-One of the reasons for this is the range-based for-loop (since C++11). If you want to make your class work with the range-for, you have to define functions called begin and end for that class. The names must be exactly begin and end, so e.g. Begin and End are not supported.
+Use the `override` specifier on all derived from a base class overriding functions.
 
-Function declaration order should match function definition order.
+You may use `final` keyword when overriding a `virtual` method and requiring that no further subclasses can override it.
 
-Use the override specifier on all derived from a base class overriding functions.
-
-You may use final keyword when overriding the virtual method and requiring that no further subclasses can override it.
-
-Don't annotate a method with more than one of the virtual, override, or final keywords.
-
-## Namespace Names
-Namespace names are all lowerCamelCase. Prefer lowercase namespaces by creating inner namespaces instead of longLowerCamelCaseNamespace.
-
-```
-namespace chronics; // Good
-namespace fastElectronics; // Good
-namespace exaTiming; // Bad, may split into "exa" and "timing".
-namespace exa { // Good
-namespace timing {
-}
-}
-```
-
-# Macro Names
-Macro should be named with all capitals and underscores.
+Don't annotate a method with more than one of the `virtual`, `override`, or `final` keywords.
 
 # Enumerator Names
-Enumerators (for both scoped and unscoped enums) should be named like macros.
+Enumerators (for both scoped and unscoped enums) should be named like classes.
 ```
 enum AlternateUrlTableErrors {
   OK = 0,
@@ -797,14 +349,16 @@ enum AlternateUrlTableErrors {
   MALFORMED_INPUT = 2,
 };
 ```
-Prefix is allowed, but prefer enum without prefix:
+
+Prefix is allowed, but prefer `enum class` instead:
 ```
 // Good, use as Color::RED etc
-enum Color {
+enum class Color {
   RED,
   GREEN,
   BLUE
 };
+
 // Allowed
 enum Color {
   COLOR_RED,
@@ -817,12 +371,6 @@ enum Color {
 Use either the ```//, /** **/ or /* */``` syntax, as long as you are consistent.
 Code that is not used (commented out) and not part of an explanation shall be deleted.
 
-## Output arguments
-Output arguments to methods / functions (i.e., variables that the function can modify) are passed by pointer, not by reference. E.g.:
-```
-int exampleMethod(FooThing input, BarThing* output);
-```
-
 ## Deprecation code
 You can use [[deprecated]] on separate line:
 
@@ -833,58 +381,7 @@ void foo() {
 }
 ```
 
-## ToDo code
-Use doxygen @todo comment style.
-
-## Function Argument Comments
-
-Prefer
-````
-ProductOptions options;
-options.setPrecision(7);
-options.setCache(ProductOptions::c_DontUseCache);
-const DecimalNumber product = calculateProduct(values, options, /*completion_callback=*/nullptr);
-````
-to
-````
-const DecimalNumber product = CalculateProduct(values, 7, false, nullptr); // Bad: What are these arguments?
-````
-
-## Indentation
-Use tab for Indentation.
-No whitespace at the end of a line.
-
 In all cases, prefer tabs to spaces in source files. People have different preferred indentation levels, and different styles of indentation that they like; this is fine. What isn’t fine is that different editors/viewers expand tabs out to different tab stops. This can cause your code to look completely unreadable, and it is not worth dealing with.
-
-## Line Length
-Each line of text in your code should be at most 100 characters long.
-Example 100 characters text generated with [blindtextgenerator](http://www.blindtextgenerator.com/lorem-ipsum):
-```
-Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.
-```
-## Classes
-Never specify public or protected member data in a class.
-Use getters and setters ([example snippet](https://gist.github.com/derofim/579bba8b7bfb28e1c107c9d3e0d3ddc5#file-encapsulate-cpp)).
-Visual Assist allows automatic creation of getters and setters (Refactor (VA X) -> Encapsulate Field). or can customize the format by modifying Refactor Encapsulate Field snippet. You can find more on customizing snippets [here](https://docs.wholetomato.com/default.asp?W171).
-
-[Useful VA snippets](https://gist.github.com/derofim/579bba8b7bfb28e1c107c9d3e0d3ddc5) and [snippet guide](https://docs.wholetomato.com/default.asp?W262).
-
-## Use compute, find, initialize in function names
-If function just calculates/changes something, then prefer compute as part of function name.
-```
-void computeDuration();
-valueSet->computeAverage();
-matrix->computeInverse()
-```
-If function just finds something, then prefer find as part of function name.
-```
-vertex.findNearestVertex();
-matrix.findMinElement();
-```
-If function just initializes something, then prefer initialize as part of function name.
-```
-engine.initialize();
-```
 
 ## Conditionals
 * Do not use any spaces inside parentheses
@@ -907,14 +404,14 @@ if ( x ) {
 }
 x = ( y * 0.5f + (y * 0.5f )); // Note padding for inner parentheses
 ```
-*
+
 ## Loops and Switch Statements
 * Proper space after Loop/Switch and before
 * Don’t use default labels in fully covered switches over enumerations.
-* Not fully covered switch statements should always have a default case.  If the default case should never execute, simply assert:
+* Not fully covered switch statements should always have a default case.  If the default case should never execute, simply `assert`:
 ```
 switch (var) {
-  case 0: {t
+  case 0: {
     ...
     break;
   }
@@ -924,6 +421,7 @@ switch (var) {
   }
   default: {
     assert(false);
+    // or assert(!"This code should never execute");
     break;
   }
 }
@@ -931,15 +429,6 @@ switch (var) {
 Every case must have a break (or return) statement at the end or a comment to indicate that there's intentionally no break, unless another case follows immediately.
 
 * Always prefer braces
-
-Prefer
-```
-while (condition) continue;
-```
-over
-```
-while (condition);
-```
 
 Prefer no spaces inside parentheses in loops.
 ```
@@ -967,58 +456,7 @@ int *pp;
 int *pt;
 ```
 
-## Boolean Expressions
-When you have a boolean expression that is longer than the standard line length, be consistent in how you break up the lines.
-Start operators at the beginning of the new lines. Commas go at the end of wrapped lines.
-```
-if (this_one_thing > this_other_thing
-    && a_third_thing == a_fourth_thing
-    && not_yet_another
-    && last_one) {
-  ...
-}
-```
-
-Prefer operators before statement inside condition:
-```
-// Bad: "&&" at the end, hard to read.
-if (this_one_thing > this_other_thing &&
-    a_third_thing == a_fourth_thing &&
-    not_yet_another &&
-    last_one == "itsString") {
-    call_function(a, b, c);
-}
-
-// Good: "&&" at the beginning
-if (this_one_thing > this_other_thing
-    && a_third_thing == a_fourth_thing
-    && not_yet_another
-    && last_one == "itsString") {
-    call_function(a, b, c);
-}
-
-// Best: condition split to meaningful "const bool" variables.
-const bool cb_OneBiggerOther = this_one_thing > this_other_thing;
-const bool cb_ThirdEqualsFourth = a_third_thing == a_fourth_thing;
-const bool cb_LastEqualsItsString = last_one == "itsString";
-// Also use "!yet_another" instead of "not_yet_another".
-const bool cb_OneThirdAnother = cb_OneBiggerOther && cb_ThirdEqualsFourth && !yet_another;
-const bool isCallAvailable = cb_OneThirdAnother && cb_LastEqualsItsString;
-if ( isCallAvailable ) {
-    call_function(a, b, c);
-}
-```
-
-
 ## Return Values
-Use parentheses in "return expr;" only where you would use them in "x = expr;".
-```
-return (some_long_condition &&
-        another_condition);
-return (now() - m_StartMark);
-return defaultDuration;
-```
-
 Don't use else after return. So use:
 ```
   if (foo) {
@@ -1034,6 +472,7 @@ instead of:
     return 2;
   }
 ```
+
 ## Preprocessor Directives
 The hash mark that starts a preprocessor directive should always be at the beginning of the line. Even when preprocessor directives are within the body of indented code, the directives should start at the beginning of the line!
 ```
@@ -1054,15 +493,14 @@ The hash mark that starts a preprocessor directive should always be at the begin
 ```
 
 ## Class Format
-* Any base class name should be on the same line as the subclass name, subject to the 80-column limit.
-* The public:, protected:, and private: keywords should be indented 2 space.
-* Except for the first instance, these keywords should be preceded by a blank line. This rule is optional in small classes.
+* The `public:`, `protected:`, and `private:` keywords should not be indented.
+* Except for the first instance, these keywords should be preceded by a blank line.
 * Do not leave a blank line after these keywords.
 * The public section should be first, followed by the protected and finally the private section (methods first, then members, see Declaration Order).
 
 ```
     class ChronoTimer : public ATimer<ticks> {
-     public:
+    public:
         ChronoTimer();
 
         ~ChronoTimer();
@@ -1076,23 +514,6 @@ The hash mark that starts a preprocessor directive should always be at the begin
         /** The duration elapsed when the timer was running and not paused **/
         duration m_TotalRunning;
     };
-```
-
-## Constructor Initializer Lists
-Prefer constructor initializer lists be all on one line when everything fits on one line.  When the list spans multiple lines, put each member on its own line and align them:
-```
-// When everything fits on one line:
-MyClass::MyClass(int var) : m_someVar(var) {
-  doSomething();
-}
-
-// When the list spans multiple lines, put each member on its own line and align them:
-MyClass::MyClass(int var)
-    : m_someVar(var),        // 4 space indent
-      m_otherVar(var + 1) {  // lined up
-  doSomething();
-}
-
 ```
 
 ## Namespace Formatting
@@ -1192,70 +613,19 @@ vector<char *> x;
 set<list<string>> x;        // Permitted in C++11 code.
 ```
 
-Avoid C-style casts when possible:
-```
-// Wrong
-char* blockOfMemory = (char* ) malloc(data.size());
-
-// Correct
-char *blockOfMemory = reinterpret_cast<char *>(malloc(data.size()));
-```
-
-## Windows and Visual Studio
-* Keep as close as you can to the underlying C++ types. For example, use "const TCHAR *" instead of "LPCTSTR".
-* When compiling with Microsoft Visual C++, set the compiler to warning level 3 or higher, and treat all warnings as errors.
-* "#pragma once" is pretty widely [supported](https://en.wikipedia.org/wiki/Pragma_once#Portability), you can use it.
-
-## Boolean variables
-Use "b" prefix for boolean variables.
-```
-        /**  Is timer running **/
-        bool mb_Running;
-
-        bool bError; // Don't use isError/isNotError
-```
-
-## Abbreviations
-Abbreviations must use lowerCamelCase (in the start of variable name) or UpperCamelCase (in the middle of variable name).
-```
-exportHtmlSource(); // Bad: exportHTMLSource();
-openDvdPlayer();    // Good: openDVDPlayer();
-dvdReader();         // Good
-```
-## Global variables
-Prefer :: prefix for global variables (refers to the global namespace).
-```
-::mainWindow.open()
-::applicationContext.getName()
-```
 ## Types to use
 * Do not use unsigned types to mean “this value should never be < 0”. For that, use assertions or run-time checks (as appropriate).
 * Use size_t for object and allocation sizes, object counts, array and pointer offsets, vector indexes, and so on. The signed types are incorrect and unsafe for these purposes (e.g. integer overflow behavior for signed types is undefined in the C and C++ standards, while the behavior is defined for unsigned types.) The C++ STL is a guide here: they use size_t and foo::size_type for very good reasons.
-* Use size_t directly in preference to std::string::size_type and similar.
 * In cases where the exact size of the type matters (e.g. a 32-bit pixel value, a bitmask, or a counter that has to be a particular width), use one of the sized types.
 
 ## Type name
 Prefer UpperCamelCase type names.
 
-## Paramater name
+## Parameter name
 Prefer lowerCamelCase for parameter name based on its type.
 ```
 void setTopic(Topic* topic)
 void connect(Database* database)
-```
-
-## Use "n, s and Id" in variable name where possible.
-```
-vector<Point>  points;
-int            values[];
-```
-
-```
-nPoints, nLines
-```
-
-```
-tableId, clientId
 ```
 
 ## Use  i, j, k... in loops where possible.
@@ -1267,11 +637,11 @@ for (int i = 0; i < nTables); i++) {
 ## Prefer "is" in boolean function name
 ```
         /** Is timer paused **/
-        inline const bool isPaused() const {
-            return  mb_Paused;
+        bool isPaused() const {
+            return paused;
         }
 ```
-If "is" not appropriate use has/an/should etc
+If "is" not appropriate use has/can/should etc
 ```
   bool hasLicense();
   bool canEvaluate();
@@ -1299,7 +669,7 @@ If "is" not appropriate use has/an/should etc
 
 ## Prefer full names
 ```
-int maximumAverage = computeAverage() / c_CurrentAverage;   // Don't use compAvg(), maxAvg or c_cntAvg
+int maximumAverage = computeAverage() / currentAverage;   // Don't use compAvg(), maxAvg or cntAvg
 ```
 cmd    <->    command
 cp     <->    copy
@@ -1315,7 +685,7 @@ Don't use that rule for abbreviations (html, CPU)
 Line* line; // Don't use Line* pLine; or Line* linePtr;
 
 ## Initialize variables
-* Prefer "char buffer[32] = {};" to "char buffer[32] = { 0 };"
+* Prefer `std::array<char, 32> buffer = {}` or `char buffer[32] = {}` over `char buffer[32] = {0}`
 * Always initialize variables
 ```
   char x, *y, z; // Bad
@@ -1344,13 +714,15 @@ almostEquals(T a, T b)
 ```
 [Usage example](https://gist.github.com/derofim/b03cb371688bccbb37cead77b5f8f053#file-source-cpp)
 
-## Avoid "using namespace std;" etc
-Use "using" only where its necessary.
+## Avoid `using namespace std;`
+Use `using` only where its necessary.
 
 # Include Units in Names
 If a variable represents time, weight, or some other unit then include the unit in the name so developers can more easily spot problems. For example:
+```
 uint32 x;
 uint32 y;
+```
 
 ## Avoid "magic numbers"
 Prefer constexpr or const variable to "magic number".
@@ -1361,6 +733,7 @@ double total = 0.0;    // Bad:  double total = 0;
 double speed = 3.0e8;  // Bad:  double speed = 3e8;
 double total = 0.5;    // Bad:  double total = .5;
 ```
+
 ## Containers
 Prefer 1D (one-dimensional approach) to 2D (two-dimensional approach) [for 2D array representation](http://stackoverflow.com/a/17260533). For dense matrices the 1D approach is likely to be faster since it offers better memory locality and less allocation and deallocation overhead. Dynamic-1D consumes less memory than the 2D approach. The latter also requires more allocations.
 
@@ -1421,36 +794,10 @@ Always write parentheses for the parameter list, even if the function does not t
 
 You have to explicitly specify the return type, if the lambda contains more than a single expression.
 
-## Braced Initializer Lists
-Act as-if the braces were parentheses in a function call.
-```
-foo({a, b, c}, {1, 2, 3});
-
-llvm::Constant *Mask[] = {
-    llvm::ConstantInt::get(llvm::Type::getInt32Ty(getLLVMContext()), 0),
-    llvm::ConstantInt::get(llvm::Type::getInt32Ty(getLLVMContext()), 1),
-    llvm::ConstantInt::get(llvm::Type::getInt32Ty(getLLVMContext()), 2)};
-```
-
-## Language and Compiler Issues
-* Treat Compiler Warnings Like Errors.
-Any Compiler warning that annoys you can be fixed by massaging the code appropriately:
-```
-if (V = getValue()) { // Bad: warning about == operator.
-  ...
-}
-if ((V = getValue())) { // Dood: no warning
-  ...
-}
-```
-On Visual C++, I use /W4 and /WX (treat warnings as errors). VC also has /Wall. Use some [set of extra-paranoid flags](http://stackoverflow.com/a/401276).
-
-* Write Portable Code
-* Do not use RTTI or Exceptions
 * Do not use Static Constructors.
 Static constructors and destructors (e.g. global variables whose types have a constructor or destructor) should not be added to the code base:
-    * Order of initialization is undefined between globals in different source files.
-    * ["static initialization order fiasco"](http://yosefk.com/c++fqa/ctors.html#fqa-10.12)
+** Order of initialization is undefined between globals in different source files.
+** ["static initialization order fiasco"](http://yosefk.com/c++fqa/ctors.html#fqa-10.12)
 * As a rule of thumb, struct should be kept to structures where all members are declared public.
 * Do not use Braced Initializer Lists to Call a Constructor
 * #include as Little as Possible
