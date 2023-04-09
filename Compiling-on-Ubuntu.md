@@ -4,7 +4,9 @@ The following command will install Git, CMake, a compiler and the libraries used
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
-	$ sudo apt install git cmake build-essential libluajit-5.1-dev libmysqlclient-dev libboost-system-dev libboost-iostreams-dev libboost-filesystem-dev libpugixml-dev libcrypto++-dev libfmt-dev
+Note: **boost-filesystem** is only needed from [4b800b2](https://github.com/otland/forgottenserver/commit/4b800b20558f24344c5024fb3cb9a4974ebad90e)  or older
+
+	$ sudo apt install git cmake build-essential libluajit-5.1-dev libmysqlclient-dev libboost-system-dev libboost-iostreams-dev libpugixml-dev libcrypto++-dev libfmt-dev
 
 Additional package for Ubuntu **20.04**:
 
