@@ -1,3 +1,5 @@
+**This page is a work in progress**
+
 #### 1. Download and install the required software
 
 To compile on Windows using the CMake solution, you will need to download and install:
@@ -10,6 +12,8 @@ You must install Visual Studio 2022 it with **at least** the following individua
 - C++ core features
 - C++ CMake tools for Windows
 
+You must also install the English language pack.
+
 It is **recommended** that you install the "Desktop development with C++" workload.
 
 #### 2. Set up vcpkg
@@ -18,11 +22,12 @@ Make sure to follow the install instructions for vcpkg on [Get started with vcpk
 
 #### 3. Set up Visual Studio
 
-Open Visual Studio and in the project launcher, click either "Clone a repository" (if you haven't cloned or downloaded the files it already) or "Open a local folder" (if you have downloaded the source code).
+Open Visual Studio and, in the project launcher, click either "Clone a repository" (if you haven't cloned or downloaded the files already) or "Open a local folder" (if you have downloaded the source code). Keep in mind that Visual Studio is slow and might take a very long time to finish loading.
 
 **Note:** There is no need to separately install dependencies using vcpkg. Visual Studio and CMake will take care of that automatically when you build the project.
 
 #### 4. Build
 
-Make sure you have selected the "ninja-vcpkg" configuration in the dropdown (the other option being "ninja"). To build The Forgotten Server, in the top bar click "Build", then "Build All" (or press F7).
+Make sure you have selected the "vcpkg" configuration in the dropdown (the default option is "default"). The configuration selector is to the right of the target machine selector, which will likely have "Local Machine" selected.
 
+To build The Forgotten Server, in the top bar click "Build", then "Build All" (or press F7).
