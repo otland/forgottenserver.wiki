@@ -11,6 +11,7 @@ To compile on Windows using the CMake solution, you will need to download and in
 You must install Visual Studio 2022 it with **at least** the following individual components enabled:
 - C++ core features
 - C++ CMake tools for Windows
+- Windows SDK for your Windows version
 
 You must also install the English language pack.
 
@@ -22,7 +23,7 @@ Make sure to follow the install instructions for vcpkg on [Get started with vcpk
 
 #### 3. Set up Visual Studio
 
-Open Visual Studio and, in the project launcher, click either "Clone a repository" (if you haven't cloned or downloaded the files already) or "Open a local folder" (if you have downloaded the source code). Keep in mind that Visual Studio is slow and might take a very long time to finish loading.
+Open Visual Studio and, in the project launcher, click either "Clone a repository" (if you haven't cloned or downloaded the files already) or "Open a local folder" (if you have downloaded the source code). Keep in mind that Visual Studio is slow and might take a very long time to finish loading and the interface to be ready.
 
 **Note:** There is no need to separately install dependencies using vcpkg. Visual Studio and CMake will take care of that automatically when you build the project.
 
