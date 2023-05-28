@@ -33,6 +33,7 @@ If your server crashes, you might want to [[compile debug binaries|Compiling-deb
 The scripting system is also supercharged with our [[Revscriptsys|Revscriptsys]] system. Which is like a mod file where you can use the above interfaces without registering the files through XML. You can also bundle multiple interfaces together into one file. 
 
 **Changelogs**: 
+* [[1.4|Changelog-1.4]]  
 * [[1.3|Changelog-1.3]]  
 * [[1.2|Changelog-1.2]]  
 * [[1.1|Changelog-1.1]]  
