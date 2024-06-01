@@ -8,7 +8,6 @@
 **[[Compiling]]**: Compile the source code into an executable file to run the server
 * [[Any Linux or Mac OS X (with vcpkg, recommended)|Compiling-on-Linux-&-Mac-OS-X-(vcpkg)]]
 * [[Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]]
-* [[Windows (with TFS SDK - until 2018-06-16 / 335e373)|Compiling-on-Windows]]
 
 **Using system packages**
 * [[Arch Linux|Compiling-on-Arch-Linux]]
