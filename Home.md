@@ -10,7 +10,7 @@
 * [[Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]]
 * [[Windows (with TFS SDK - until 2018-06-16 / 335e373)|Compiling-on-Windows]]
 
-**[[Using system packages]]**
+**Using system packages**
 * [[Arch Linux|Compiling-on-Arch-Linux]]
 * [[CentOS|Compiling-on-CentOS]]
 * [[Debian GNU/Linux|Compiling-on-Debian GNU-Linux]]
