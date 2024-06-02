@@ -1,13 +1,6 @@
 The Forgotten Server can be compiled on a variety of operating systems. We currently provide build instructions for the following systems:
-* [[Arch Linux|Compiling on Arch Linux]]
-* [[Debian GNU/Linux|Compiling on Debian GNU/Linux]]
-* [[Fedora|Compiling on Fedora]]
-* [[FreeBSD|Compiling on FreeBSD]]
-* [[Gentoo|Compiling on Gentoo]]
-* [[macOS|Compiling on Mac OS X]]
-* [[Ubuntu|Compiling on Ubuntu]]
+* [Any Linux or Mac OS X (with vcpkg)](https://github.com/otland/forgottenserver/wiki/Compiling-on-Linux-%26-Mac-OS-X-%28vcpkg%29)
 * [[Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]]
-* [[Windows (with TFS SDK - until 2018-06-16 / 335e373)|Compiling-on-Windows]]
 
 If your server crashes, you might want to [[compile debug binaries|Compiling-debug-binaries-in-cmake]] to retain symbols and figure out what happens behind a segmentation fault. 
 
