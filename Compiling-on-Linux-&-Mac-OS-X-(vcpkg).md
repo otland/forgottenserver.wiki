@@ -6,6 +6,7 @@ You need the following software installed before proceeding:
 
 - A Linux or Mac OS X system with a shell (terminal) access.
 - `git`
+- `pkg-config`
 - `cmake` >= 3.19
 - `g++` >= 10.5 or `clang++` >= 12.0
 
