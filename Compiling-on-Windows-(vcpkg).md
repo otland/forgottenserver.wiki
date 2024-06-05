@@ -7,7 +7,7 @@ To compile on Windows, you will need to download and install:
 
 #### 2. Set up vcpkg
 
-Make sure to follow full installation of vcpkg, per [Official Quickstart](https://github.com/Microsoft/vcpkg#quick-start) execute the following in _cmd_ or _Powershell_:
+Make sure to follow full installation of vcpkg, per [Official Quickstart](https://github.com/Microsoft/vcpkg?tab=readme-ov-file#getting-started) execute the following in _cmd_ or _Powershell_:
 
 To open Powershell navigate to your desired directory and choose `Open PowerShell window here` (shift + right click).
 
